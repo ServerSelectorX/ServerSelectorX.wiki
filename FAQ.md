@@ -18,7 +18,7 @@ Create a new menu in the menu folder by copying default-selector.yml. In this ex
 ```
 ServerSelectorX
 ├── menu/
-│   ├── default-selector.yml
+│   ├── default.yml
 │   └── skywars.yml
 └── config.yml
 ```
