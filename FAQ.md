@@ -1,5 +1,5 @@
 # It doesn't work!!11!
-Copy paste the contens of /logs/latest.log to hastebin and send me the link, along with your (paper/taco)spigot version.
+Copy paste the contents of /logs/latest.log to hastebin and send me the link, along with your (paper/taco)spigot version. Please also tell me what did not work. An option in the config? Opening the server selector? Does the plugin not load at all?
 
 # My item is stone
 Use the correct item name as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
