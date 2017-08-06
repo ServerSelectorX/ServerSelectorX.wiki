@@ -1,3 +1,6 @@
+# It doesn't work!!11!
+Copy paste the contens of /logs/latest.log to hastebin and send me the link, along with your (paper/taco)spigot version.
+
 # My item is stone
 Use the correct item name as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
 Common mistakes:
