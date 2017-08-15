@@ -6,7 +6,7 @@ Use the correct item name as listed [here](https://hub.spigotmc.org/javadocs/buk
 Common mistakes:
 * Clock - WATCH
 * Crafting table - WORKBENCH
-* Wooden shovel - WOOD_SPADE
+* Shovel - WOOD_SPADE
 * Slab - STEP
 * Snow - SNOW_BLOCK (SNOW is one layer)
 * Leather armor doesn't use special names (leather tunic - LEATHER_CHESTPLATE)
