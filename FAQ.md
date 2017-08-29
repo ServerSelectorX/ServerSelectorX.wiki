@@ -1,5 +1,12 @@
 # It doesn't work!!11!
-Copy paste the contents of /logs/latest.log to hastebin and send me the link, along with your (paper/taco)spigot version. Please also tell me what did not work. An option in the config? Opening the server selector? Does the plugin not load at all?
+Copy paste the contents of `/logs/latest.log`, `/plugins/ServerSelectorX/config.yml` and relevant files in `/plugins/ServerSelectorX/menu` to hastebin and send me the link, along with your (paper/taco)spigot version. Please also tell me what did not work. An option in the config? Opening the server selector? Does the plugin not load at all?
+
+Example:
+Using PaperSpigot 1.8.8
+My players don't get the server selector when they join
+Log: https://hastebin.com/something
+Config: https://hastebin.com/something
+Menu file: https://hastebin.com/something
 
 # My item is stone
 Use the correct item name as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
@@ -32,3 +39,8 @@ Add an item to your main menu, and configure it to open the skywars selector:
 ```
 action: 'sel:skywars'
 ```
+
+# My servers say offline after I updated, it did work in the previous version.
+Are you using localhost or an internal ip? That will no longer work in the new version by default. You can either
+1. Go to config.yml and set external-query to false to return to old behaviour
+2. Open up your server to the internet and use the new and improved API. Make sure to also properly restrict your server so players can't join the server. A plugin called IP Whitelist will do this for you. Allow api.minetools.eu to access your server.
