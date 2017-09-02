@@ -41,6 +41,6 @@ action: 'sel:skywars'
 ```
 
 # My servers say offline after I updated, it did work in the previous version.
-Are you using localhost or an internal ip? That will no longer work in the new version by default. You can either
+Are you using localhost or an internal ip? That will no longer work in the new version by default. This is because I now use an external website to ping servers because the old pinging code had a lot of problems which I did not know how to fix. You can either
 1. Go to config.yml and set external-query to false to return to old behaviour
 2. Open up your server to the internet and use the new and improved API. Make sure to also properly restrict your server so players can't join the server. A plugin called IP Whitelist will do this for you. Allow api.minetools.eu to access your server.
