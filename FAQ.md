@@ -9,7 +9,7 @@ Config: https://hastebin.com/something
 Menu file: https://hastebin.com/something
 
 # My item is stone
-Use the correct item name as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
+Use the correct item name as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Do not add the `minecraft:` prefix found in vanilla.
 Common mistakes:
 * Clock - WATCH
 * Crafting table - WORKBENCH
