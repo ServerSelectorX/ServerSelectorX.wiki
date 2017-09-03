@@ -2,10 +2,9 @@
 Copy paste the contents of `/logs/latest.log`, `/plugins/ServerSelectorX/config.yml` and relevant files in `/plugins/ServerSelectorX/menu` to hastebin and send me the link, along with your (paper/taco)spigot version. Please also tell me what did not work. An option in the config? Opening the server selector? Does the plugin not load at all?
 
 Example:
-Using PaperSpigot 1.8.8
-My players don't get the server selector when they join
-Log: https://hastebin.com/something
-Config: https://hastebin.com/something
+Using PaperSpigot 1.8.8. My players don't get the server selector when they join.<br>
+Log: https://hastebin.com/something<br>
+Config: https://hastebin.com/something<br>
 Menu file: https://hastebin.com/something
 
 # My item is stone
