@@ -18,6 +18,7 @@ Common mistakes:
 * Leather armor doesn't use special names (leather tunic - LEATHER_CHESTPLATE)
 * Mushroom blocks - HUGE_MUSHROOM_1 and HUGE_MUSHROOM_2
 * Pressure plates - e.g. STONE_PLATE, IRON_PLATE
+* Iron bars - IRON_FENCE
 <br>
 Can't you just add support for IDs? No. They have been deprecated for many years now, and will soon be removed entirely.
 
