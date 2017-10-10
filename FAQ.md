@@ -46,3 +46,11 @@ action: 'sel:skywars'
 Are you using localhost or an internal ip? That will no longer work in the new version by default. This is because I now use an external website to ping servers because the old pinging code had a lot of problems which I did not know how to fix. You can either
 1. Go to config.yml and set external-query to false to return to old behaviour
 2. Open up your server to the internet and use the new and improved API. Make sure to also properly restrict your server so players can't join the server. A plugin called IP Whitelist will do this for you. Allow api.minetools.eu to access your server.
+
+# Why do I have to reset my config for some updates?
+Adding more backwards compatibility
+* Makes code less readable
+* Can make the plugin slightly slower
+* Can more easily cause bugs
+* Will still not add new options to existing configs, you will need to add it yourself if you want something different than default.
+* Costs time (I am lazy)
