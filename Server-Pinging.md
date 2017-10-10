@@ -14,4 +14,5 @@ This page is for 3.3.0
 
 # Troubleshooting
 Make sure you aren't using localhost or an internal ip adress
+
 Add the spigot server to your server list (Minecraft client) and see if it works
