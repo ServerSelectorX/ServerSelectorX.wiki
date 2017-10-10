@@ -5,7 +5,7 @@ This page is for 3.3.0
 * It allows you to change the item depending on server online/offline and motd
 ## Disadvantages
 * It requires some setup
-* It is slower (server information will update less frequently)
+* It is slower. This does not mean lag, it means that server information in the menu will update less frequently)
 
 # Setup guide
 1. Make sure the server is accessible from the outside (port forwarded, firewall, etc.)
