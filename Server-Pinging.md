@@ -9,7 +9,7 @@ This page is for 3.3.0
 
 # Setup guide
 1. Make sure the server is accessible from the outside (port forwarded, firewall, etc.)
-2. If you do not have a proper firewall setup, you must install the plugin IPWhitelist on all your servers to prevent people from joining the server directly instead of through BungeeCord. If you don't do this, hackers can login with your username and destroy your server.
+2. VERY IMPORTANT: If you do not have a proper firewall setup, **you must install the plugin IPWhitelist on all your servers** to prevent people from joining the server directly instead of through BungeeCord. If you don't do this, hackers can login with your username and destroy your server.
 3. Enter your external IP and port and enable ping-server
 
 # Troubleshooting
