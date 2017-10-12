@@ -1,7 +1,7 @@
 This page is for 3.3.0
 
 # Why should I enable server pinging?
-* It enables {max}, {motd} and {ping} placeholders ({online} works without server pinging)
+* It enables `{max}`, `{motd}` and `{ping}` placeholders (`{online}` works without server pinging)
 * It allows you to change the item depending on server online/offline and motd
 ## Disadvantages
 * It requires some setup
