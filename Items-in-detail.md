@@ -13,11 +13,11 @@ lore:
   - Lorem ipsum
   - Dolor sit amet
 ```
-Item: See <link> for a list of item names
-Data: Used for e.g wool/glass colors and tool durability
-Enchanted: Gives the item a glow. Does not work for all items currently.
-Name: Name of the item with color codes
-Lore: Text displayed as description of the item
+Item: See <link> for a list of item names<br>
+Data: Used for e.g wool/glass colors and tool durability<br>
+Enchanted: Gives the item a glow. Does not work for all items currently.<br>
+Name: Name of the item with color codes<br>
+Lore: Text displayed as description of the item<br>
 
 # Placeholders
 Placeholders work in the item name and lore.
