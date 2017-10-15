@@ -13,7 +13,7 @@ lore:
   - Lorem ipsum
   - Dolor sit amet
 ```
-Item: See <link> for a list of item names<br>
+Item: See (link) for a list of item names<br>
 Data: Used for e.g wool/glass colors and tool durability<br>
 Enchanted: Gives the item a glow. Does not work for all items currently.<br>
 Name: Name of the item with color codes<br>
