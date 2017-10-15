@@ -13,4 +13,16 @@ lore:
   - Lorem ipsum
   - Dolor sit amet
 ```
-Item:
+Item: See <link> for a list of item names
+Data: Used for e.g wool/glass colors and tool durability
+Enchanted: Gives the item a glow. Does not work for all items currently.
+Name: Name of the item with color codes
+Lore: Text displayed as description of the item
+
+# Placeholders
+Placeholders work in the item name and lore.
+{online} - You can use this placeholder for all items that teleport the player to a server.
+
+{max} {ping} {motd} - You can use these placeholders if server pinging is enabled.
+
+You can also use any PlaceholderAPI placeholders.
