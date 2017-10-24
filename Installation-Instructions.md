@@ -1,6 +1,6 @@
-Put ServerSelectorX in your hub server. That's the only thing you need to do for basic functionality.
+Put ServerSelectorX in your hub server. That's the only thing you need to do for basic functionality. You won't be able to use placeholders and your servers will always be offline.
 
-## Enabling custom placeholders
+## Enabling custom placeholders and online/offline status
 1. Install SSX_Connector on all servers your compass connects to. Don't put the plugin in your hub server.
 2. Reload/restart/start the servers
 3. Stop the servers
