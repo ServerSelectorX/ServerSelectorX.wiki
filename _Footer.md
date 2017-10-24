@@ -1,0 +1,1 @@
+If something's unclear to you feel free to join the support discord https://discord.gg/fapHz4Z
