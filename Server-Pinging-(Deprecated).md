@@ -14,6 +14,3 @@
 * Make sure you aren't using localhost or an internal ip adress
 * Add the spigot server to your server list (Minecraft client) and see if it works
 * Go to https://api.minetools.eu/ping/ip/port (replace ip and port). If you get an error that should help you solve the issue. If the website works but the plugin doesn't, either there is a bug in the plugin (unlikely) or you/your host has configured something in a very weird way. I probably can't help you with that.
-
-
-If something's unclear to you feel free to join the support discord https://discord.gg/fapHz4Z
