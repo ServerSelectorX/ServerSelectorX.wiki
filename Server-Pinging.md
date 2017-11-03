@@ -2,7 +2,8 @@
 * It enables `{online}`, `{max}`, `{motd}` and `{ping}` placeholders
 * It allows you to change the item depending on server online/offline and motd
 ## Disadvantages
-* It requires some setup
+* It requires some setup and basic knowledge of networking
+* May not work on some server hosts, or you need to ask your hosting provider
 
 # Setup guide
 1. Make sure the server is accessible from the outside (port forwarded, firewall, etc.)
