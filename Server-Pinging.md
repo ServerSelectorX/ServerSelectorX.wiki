@@ -1,3 +1,5 @@
+Too hard? Use the premium version which has a way faster and easier system. Available in discord for €4,99
+
 # Why should I enable server pinging?
 * It enables `{online}`, `{max}`, `{motd}` and `{ping}` placeholders
 * It allows you to change the item depending on server online/offline and motd
