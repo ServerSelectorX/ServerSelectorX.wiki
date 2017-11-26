@@ -13,6 +13,6 @@
 3. Enter the (external) IP and port for that server and enable ping-server
 
 # Troubleshooting
-* Make sure you aren't using localhost or an internal ip adress
+* Make sure you aren't using localhost or an internal ip address
 * Add the spigot server to your server list (Minecraft client) and see if it works
 * Go to https://api.minetools.eu/ping/ip/port (replace ip and port). If you get an error that should help you solve the issue. If the website works but the plugin doesn't, either there is a bug in the plugin (unlikely) or you/your host has configured something in a very weird way. I probably can't help you with that.
