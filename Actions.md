@@ -1,0 +1,43 @@
+## Server
+Teleport player to server (must be linked to bungeecord)
+
+`action: 'srv:skywars'`
+
+## URL
+Send player a clickable message to open a URL.
+
+`action: 'url:https://example.com/'`
+
+## World
+Teleport player to world
+
+`action: 'world:skyblock'`
+
+## Command
+Execute a command. The player will need permission for this command. No / before the command.
+
+`action: 'cmd:gamemode 1'`
+
+### BungeeCord commands
+For bungeecord commands, add a bungee: prefix. This requires https://www.spigotmc.org/resources/commandsync.115/ to be installed. (Broken before 3.2.4)
+
+`action: 'bungeecmd:glist'`
+
+## Open submenu
+Open another selector (for submenus for example)
+
+`action: 'sel:uhc-servers'`
+
+`If you set the ip to 'submenu' and ping-server to true, {online} and {max} will be the combined number of players of all servers in the submenu.`
+
+## Send message
+
+`action: 'msg:&1This &2is &3a &4message'`
+
+## Close selector
+`action: 'close'`
+
+## Do nothing
+Server selector stays open
+
+`action: 'none'`
