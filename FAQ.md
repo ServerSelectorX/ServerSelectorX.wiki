@@ -54,3 +54,6 @@ Adding more backwards compatibility
 * Can more easily cause bugs
 * Will still not add new options to existing configs, you will need to add it yourself if you want something different than default.
 * Costs time (I am lazy)
+
+# Placeholders are not working
+In order to use placeholders you have to enable server pinging. See this: https://github.com/ServerSelectorX/ServerSelectorX/wiki/Server-Pinging
