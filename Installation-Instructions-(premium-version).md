@@ -6,7 +6,7 @@ Put ServerSelectorX in your hub server. That's the only thing you need to do for
 3. Stop the servers
 4. Download the latest .zip or .tar.gz with addons from https://github.com/ServerSelectorX/Connector-Addons/releases
 5. Extract in a new folder
-6. Put all addons you want in /plugins/SSX-Connector/addons
+6. Put all addons you want in `/plugins/SSX-Connector/addons`. Your SSX-Connector directory should now look like this:
 ```
 SSX-Connector
 └── addons
