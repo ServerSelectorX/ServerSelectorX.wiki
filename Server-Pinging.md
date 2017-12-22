@@ -5,7 +5,8 @@
 * It allows you to change the item depending on server online/offline and motd
 ## Disadvantages
 * It requires some setup and basic knowledge of networking
-* May not work on some server hosts, or you may need to ask your hosting provider
+* May not work on some server hosts (but works on 99% of them)
+* Does not work with SubServers (the premium version does work with SubServers)
 
 # Setup guide
 1. Make sure the server is accessible from the outside (port forwarded, firewall, etc.)
