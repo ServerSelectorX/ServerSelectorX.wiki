@@ -20,9 +20,9 @@ Name: Name of the item with color codes<br>
 Lore: Text displayed as description of the item<br>
 
 # Placeholders
-Placeholders work in the item name and lore.
-{online} - You can use this placeholder for all items that teleport the player to a server.
+You can use all PlaceholderAPI placeholders (assuming you have installed PlaceholderAPI and all required cloud addons). In addition, ServerSelectorX also adds a couple of placeholders:
+## Free version
+You can use the placeholders `{online}`, `{max}`, `{ping}` and `{motd}` in your lore (and item name?) if server pinging is enabled
+## Premium version
+You can use placeholders added by addons in your ServerSelectorX_Connector folder. See the premium installation instructions for more information.
 
-{max} {ping} {motd} - You can use these placeholders if server pinging is enabled.
-
-You can also use any PlaceholderAPI placeholders.
