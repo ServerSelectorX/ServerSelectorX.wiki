@@ -19,7 +19,7 @@ SSX-Connector
         └── info.yml
 ```
 7. Open `Hub/plugins/ServerSelectorX/config.yml` and set the port to a free port. You may need to contact your hosting.
-8. Open `Hub/plugins/ServerSelectorX/pingers.yml` and generate a key for every spigot server. You don't have to use the provided website, but it is an easy way to get very secure passwords. **You have to use a different key for every server and you must use the server name as in BungeeCord** (use /glist in game to see a list of server names)
+8. Open `Hub/plugins/ServerSelectorX/servers.yml` and generate a key for every spigot server. You don't have to use the provided website, but it is an easy way to get very secure passwords. **You have to use a different key for every server and you must use the server name as in BungeeCord** (use /glist in game to see a list of server names)
 9. Open `Every-Server/plugins/SSX-Connector/config.yml`. Set `ip` to the ip of your hub server, set `port` to the port you specified in `config.yml` and enter the generated key as well.
 10. Start all servers.
 11. You should see in the hub console that the servers have connected, and in the target server console that it has connected to the server.
