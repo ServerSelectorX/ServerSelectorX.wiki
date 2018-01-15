@@ -3,6 +3,7 @@
 # Why should I enable server pinging?
 * It enables `{online}`, `{max}`, `{motd}` and `{ping}` placeholders
 * It allows you to change the item depending on server online/offline and motd
+* It enables the change-item-count option
 ## Disadvantages
 * It requires some setup and basic knowledge of networking
 * May not work on some server hosts (but works on 99% of them)
