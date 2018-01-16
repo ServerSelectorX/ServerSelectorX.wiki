@@ -1,7 +1,7 @@
 Put ServerSelectorX in your hub server. That's the only thing you need to do for basic functionality. You won't be able to use placeholders and your servers will always be offline.
 
 ## Enabling custom placeholders and online/offline status
-This guide is for ServerSelectorX-Premium 1.2.0 with ServerSelectorX-Connector 1.1.0
+This guide is for ServerSelectorX-Premium 1.2.0 with ServerSelectorX-Connector 1.2.0
 1. Install SSX_Connector on all servers your compass connects to. Don't put the plugin in your hub server.
 2. Reload/restart/start the servers
 3. Stop the servers
@@ -20,6 +20,7 @@ SSX-Connector
 ```
 7. Open `Hub/plugins/ServerSelectorX/config.yml` and set the port to a free port. You may need to contact your hosting.
 8. Open `Hub/plugins/ServerSelectorX/servers.yml` and generate a key for every spigot server. You don't have to use the provided website, but it is an easy way to get very secure passwords. **You have to use a different key for every server and you must use the server name as in BungeeCord** (use /glist in game to see a list of server names)
-9. Open `Every-Server/plugins/SSX-Connector/config.yml`. Set `ip` to the ip of your hub server, set `port` to the port you specified in `config.yml` and enter the generated key as well.
-10. Start all servers.
-11. You should see in the hub console that the servers have connected, and in the target server console that it has connected to the server.
+9. Open `Every-Server/plugins/SSX-Connector/config.yml`. Add your hub servers to the list of addresses in ip:port format. ip is the ip of your hub server, port is the port you configured in ServerSelectorX config.yml.
+10. Set the generated key in config.yml
+11. Start all servers.
+12. You should see in the hub console that the servers have connected, and in the target server console that it has connected to the server.
