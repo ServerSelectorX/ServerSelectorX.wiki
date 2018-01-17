@@ -7,7 +7,7 @@ Log: https://hastebin.com/something<br>
 Config: https://hastebin.com/something<br>
 Menu file: https://hastebin.com/something
 
-# Item is incorrect??
+# Items not working
 Use the correct item name as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Do not add the `minecraft:` prefix found in vanilla.
 Common mistakes:
 * Clock - WATCH
