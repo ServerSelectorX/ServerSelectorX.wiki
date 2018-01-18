@@ -1,4 +1,4 @@
-**Too hard? Use the premium version which has a way faster system that does not use an external server. Available in discord for €4,99 https://discord.gg/fapHz4Z**
+**Not working or slow? Use the premium version which has a way faster system that does not use an external server. Available in discord for €4,99 https://discord.gg/fapHz4Z**
 
 # Why should I enable server pinging?
 * It enables `{online}`, `{max}`, `{motd}` and `{ping}` placeholders
