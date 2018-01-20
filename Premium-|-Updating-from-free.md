@@ -1,3 +1,5 @@
+If you didn't do much configuration it's recommended to delete everything and start over. Otherwise, follow the instructions below to manually update.
+
 1. Stop the hub server
 2. Remove ServerSelectorX free
 3. Put ServerSelectorX premium in your plugins folder
