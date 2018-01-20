@@ -1,4 +1,9 @@
+**Please read these instructions carefully, even if it's a small thing it can and probably will stop the plugin from working.**
+
+## Fresh install
 Put ServerSelectorX in your hub server. That's the only thing you need to do for basic functionality. You won't be able to use placeholders and your servers will always be offline.
+## Updating from the free version
+[Read this wiki page.](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Updating-from-free)
 
 ## Enabling custom placeholders and online/offline status
 This guide is for ServerSelectorX-Premium 1.2.0 with ServerSelectorX-Connector 1.2.0
