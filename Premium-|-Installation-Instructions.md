@@ -4,7 +4,8 @@
 Put ServerSelectorX-Premium-1.x.x in your hub server.
 ### Updating from the free version
 [Read this wiki page.](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Updating-from-free)
-
+### Updating from a previous ServerSelectorX Premium version
+[Read this wiki page.](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Update-instructions)
 ***
 
 ## Enabling custom placeholders and online/offline status
