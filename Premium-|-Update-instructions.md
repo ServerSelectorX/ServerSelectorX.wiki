@@ -1,4 +1,8 @@
-# ServerSelectorX-Premium-1.1.0 to ServerSelectorX-Premium-1.2.0
+# Connector
+## 1.0.x/1.1.x to 1.2.0
+Update addons and delete config.yml
+# ServerSelectorX
+## 1.1.0 to 1.2.0
 1. Stop all servers
 2. Go to your hub files and put in the new jar
 3. Go to the ServerSelectorX folder in your hub and delete config.yml (if want to manually convert your config.yml so you don't have to delete it contact me) and pingers.yml
