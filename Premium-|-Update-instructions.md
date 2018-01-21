@@ -1,0 +1,16 @@
+# ServerSelectorX-Premium-1.1.0 to ServerSelectorX-Premium-1.2.0
+1. Stop all servers
+2. Go to your hub files and put in the new jar
+3. Go to the ServerSelectorX folder in your hub and delete config.yml (if want to manually convert your config.yml so you don't have to delete it contact me) and pingers.yml
+4. Start your lobby
+5. Open Hub/plugins/ServerSelectorX/servers.yml and generate a key for every spigot server. You don't have to use the provided website, but it is an easy way to get very secure passwords. You have to use a different key for every server and you must use the server name as in BungeeCord (use /glist in game to see a list of server names).
+If you need to use a different port for the connector plugin, open config.yml and set one.
+6. Do /ssx reload in your lobby console
+Now for all servers do this:
+7. Install the new version of the connector plugin (remember: stop servers first). Do not start the server again after installing.
+8. Go to the ServerSelectorX-Connector folder and delete config.yml. You can leave the addons in there.
+9. Start the server
+10. Edit config.yml and enter the ip of your hub server and the key for this server. If you have changed the port in step 5 make sure to change it here as well.
+11. /ssxc reload
+12 . You should no longer see errors in the server console
+13. The hub console should now be full of spam. Turn this off in config.yml
