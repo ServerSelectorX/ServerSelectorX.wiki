@@ -29,6 +29,7 @@ Open another selector (for submenus for example)
 `action: 'sel:uhc-servers'`
 
 Premium version: You can use the {total} placeholder in the lore to display the total amount of players in all servers in the submenu
+
 Free version: If you set the ip to 'submenu' and ping-server to true, {online} and {max} will be the combined number of players of all servers in the submenu.`
 
 ## Send message
