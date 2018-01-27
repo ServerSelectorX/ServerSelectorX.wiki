@@ -1,5 +1,5 @@
 # Online/Offline/Dynamic
-By default, the "online" section is always used. You can remove the other sections to clean up your config. 
+By default, the "online" section is always used. You can remove the other sections to clean up your config. Please note that you need to keep the offline section if server pinging is enabled. You can always remove the dynamic section.
 
 If you want different items if your server is offline or depending on motd, you need to enable [server pinging](https://github.com/Derkades/ServerSelectorX/wiki/Server-Pinging).
 
@@ -20,9 +20,5 @@ Name: Name of the item with color codes<br>
 Lore: Text displayed as description of the item<br>
 
 # Placeholders
-You can use all PlaceholderAPI placeholders (assuming you have installed PlaceholderAPI and all required cloud addons). In addition, ServerSelectorX also adds a couple of placeholders:
-## Free version
-You can use the placeholders `{online}`, `{max}`, `{ping}` and `{motd}` in your lore (and item name?) if server pinging is enabled
-## Premium version
-You can use placeholders added by addons in your ServerSelectorX_Connector folder. See the premium installation instructions for more information.
+You can use all PlaceholderAPI placeholders (assuming you have installed PlaceholderAPI and all required cloud addons). In addition, ServerSelectorX also adds a couple of placeholders: You can use the placeholders `{online}`, `{max}`, `{ping}` and `{motd}` in your lore (and item name?) if server pinging is enabled
 
