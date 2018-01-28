@@ -2,6 +2,10 @@
 ## 1.0.x/1.1.x to 1.2.0
 Update addons and delete config.yml
 # ServerSelectorX
+## 1.2.0 to 1.3.0
+1. If you want to use the new options, delete config.yml. If you don't need the new options you can keep your config.
+2. Restart your server. You will notice that ServerSelectorX is red in /plugins
+3. Enter your discord username in /plugins/ServerSelectorX/
 ## 1.1.0 to 1.2.0
 1. Stop all servers
 2. Go to your hub files and put in the new jar
