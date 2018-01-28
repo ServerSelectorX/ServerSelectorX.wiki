@@ -1,4 +1,4 @@
-**Please read these instructions carefully, even if it's a small thing it can and probably will stop the plugin from working.**
+**Please read these instructions carefully, even if you miss a small thing it can and probably will stop the plugin from working.**
 
 ### Fresh install
 Put ServerSelectorX-Premium-1.x.x in your hub server.
