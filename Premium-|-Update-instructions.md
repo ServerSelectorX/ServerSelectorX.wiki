@@ -7,7 +7,7 @@ Update addons and delete config.yml
 2. Replace `ServerSelectorX-Premium-1.2.0.jar` with `ServerSelectorX-Premium-1.3.0.jar`
 3. If you want to use the new options, delete config.yml. If you don't need the new options you can keep your config.
 4. Restart your server. You will notice that ServerSelectorX is red in /plugins
-5. Enter your discord username in /plugins/ServerSelectorX/
+5. Enter your discord username in `/plugins/ServerSelectorX/discord_name.txt`
 6. /reload
 ## 1.1.0 to 1.2.0
 1. Stop all servers
