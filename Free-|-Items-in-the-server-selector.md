@@ -13,7 +13,7 @@ lore:
   - Lorem ipsum
   - Dolor sit amet
 ```
-Item: See (link) for a list of item names<br>
+Item: The name of this item. [Menu stops opening after changing the item name?](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ#items-not-working)<br>
 Data: Used for e.g wool/glass colors and tool durability<br>
 Enchanted: Gives the item a glow. Does not work for all items currently.<br>
 Name: Name of the item with color codes<br>
