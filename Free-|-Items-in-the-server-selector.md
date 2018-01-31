@@ -1,7 +1,7 @@
-# Online/Offline/Dynamic
-By default, the "online" section is always used. You can remove the other sections to clean up your config. Please note that you need to keep the offline section if server pinging is enabled. You can always remove the dynamic section.
+# Online/Offline
+By default, the `online` section is always used. If you set up [server pinging](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging), the `online` section is used when the server is online, and the `offline` section is used when the server is offline.
 
-If you want different items if your server is offline or depending on motd, you need to enable [server pinging](https://github.com/Derkades/ServerSelectorX/wiki/Server-Pinging).
+[You can also change the item depending on motd](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Dynamic-items)
 
 # Item basics
 ```
