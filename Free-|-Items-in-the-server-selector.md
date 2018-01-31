@@ -21,6 +21,3 @@ Lore: Text displayed as description of the item<br>
 
 # Placeholders
 You can use all PlaceholderAPI placeholders (assuming you have installed PlaceholderAPI and all required cloud addons). In addition, ServerSelectorX also adds a couple of placeholders: You can use the placeholders `{online}`, `{max}`, `{ping}` and `{motd}` in your lore (and item name?) if server pinging is enabled
-
-# Dynamic
-...
