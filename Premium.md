@@ -1,4 +1,5 @@
-[https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Differences](Differences with free version)
-[https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions](Installation instructions)
+[Differences with free version](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Differences)
 
-This plugin is available through [https://discord.gg/SughbDs](Discord) for €4,99. Additional payment information is in #premium in the discord server.
+[Installation instructions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions)
+
+This plugin is available through [Discord](https://discord.gg/SughbDs) for €4,99. Additional payment information is in #premium in the discord server.
