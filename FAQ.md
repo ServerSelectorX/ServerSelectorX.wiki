@@ -56,4 +56,4 @@ Adding more backwards compatibility
 * Costs time (I am lazy)
 
 # Placeholders are not working
-In order to use placeholders you have to enable server pinging. See this: https://github.com/ServerSelectorX/ServerSelectorX/wiki/Server-Pinging
+In order to use placeholders you have to set up [server pinging](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging)
