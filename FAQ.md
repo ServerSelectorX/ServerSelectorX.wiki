@@ -23,7 +23,12 @@ Common mistakes:
 Can't you just add support for IDs? No. They have been deprecated for many years now, and will soon be removed entirely.
 
 # How do I create submenus?
-Create a new server selector, set item and command to none.
+First create a new server selector as described below. Then, set the item to `NONE` and the command to `none`.
+
+Add an item to your main menu, and configure it to open the other selector, for example a submenu for skywars:
+```
+action: 'sel:skywars'
+```
 
 # How do I create a new server selector?
 Create a new menu in the menu folder by copying default-selector.yml. In this example I'll be calling it "skywars.yml". Your directory tree should look something like this:
@@ -35,12 +40,7 @@ ServerSelectorX
 └── config.yml
 ```
 
-Edit skywars.yml and add your skywars servers in there
-
-Add an item to your main menu, and configure it to open the skywars selector:
-```
-action: 'sel:skywars'
-```
+Make sure to change the title, item and command of this new server selector to avoid conflicts with the existing server selector(s).
 
 # My servers say offline after I updated (to 3.2.x +), it did work in the previous version.
 Are you using localhost or an internal ip? That will no longer work in the new version by default. This is because I now use an external website to ping servers because the old pinging code had a lot of problems which I did not know how to fix. You can either
