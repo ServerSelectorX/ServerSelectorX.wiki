@@ -1,4 +1,4 @@
-Comparison table: https://derkades.xyz/ssx-comparison.html
+Comparison table: https://derkades.xyz/ssx/comparison.html
 
 Differences:
 * Server pinging has been removed. Server information is now sent from other servers to your hub server with a plugin. Read more about it here: https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installation-Instructions and get addons here: https://github.com/ServerSelectorX/Connector-Addons. TLDR; updates every few seconds. (free version is really slow and gets even slower when you have many servers)
