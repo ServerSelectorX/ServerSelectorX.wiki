@@ -18,8 +18,8 @@ Execute a command. The player will need permission for this command. No / before
 
 `action: 'cmd:gamemode 1'`
 
-### BungeeCord commands
-For bungeecord commands, add a bungee: prefix. This requires https://www.spigotmc.org/resources/commandsync.115/ to be installed. (Broken before 3.2.4)
+### BungeeCord commands (ServerSelectorX 3.2.4+)
+For bungeecord commands, add a bungeecmd: prefix. This requires https://www.spigotmc.org/resources/commandsync.115/ to be installed. 
 
 `action: 'bungeecmd:glist'`
 
