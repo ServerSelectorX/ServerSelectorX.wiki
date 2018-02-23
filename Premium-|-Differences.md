@@ -9,7 +9,4 @@ Differences:
 * Configuration files are now stored in memory instead of loading from disk every time they are accessed. This means that you need to do /ssx reload when modifying files now.
 * Placeholders are updated while the menu is open.
 * Different teleportation message if server is offline (https://github.com/ServerSelectorX/ServerSelectorX/issues/58)
-* Invisibility and speed toggle
-
-Coming very soon:
-* Multiworld support (https://github.com/ServerSelectorX/ServerSelectorX/issues/40/
+* Invisibility and speed toggle actions
