@@ -19,7 +19,7 @@ Execute a command. The player will need permission for this command. No / before
 `action: 'cmd:gamemode 1'`
 
 ### Run command from console instead of from player
-Coming soon hopefully https://github.com/ServerSelectorX/ServerSelectorX/issues/81
+`action: 'consolecmd:gamemode 1 {player}'` (Premium version only)
 
 ### BungeeCord commands (ServerSelectorX 3.2.4+)
 For bungeecord commands, add a bungeecmd: prefix. This requires https://www.spigotmc.org/resources/commandsync.115/ to be installed. 
@@ -36,9 +36,13 @@ Premium version: You can use the {total} placeholder in the lore to display the 
 Free version: If you set the ip to 'submenu' and ping-server to true, {online} and {max} will be the combined number of players of all servers in the submenu.`
 
 ## Send message
-
 `action: 'msg:&1This &2is &3a &4message'`
-
+## Toggle speed effect
+`action: 'toggleSpeed'` (Premium version only)
+## Toggle invisibiliy effect
+`action: 'toggleInvis'` (Premium version only)
+## Hide other players
+`action: 'toggleHideOthers'` (Premium version only)
 ## Close selector
 `action: 'close'`
 
