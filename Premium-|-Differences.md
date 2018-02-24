@@ -1,7 +1,7 @@
 Comparison table: https://derkades.xyz/ssx/comparison.html
 
-Differences:
-* Server pinging has been removed. Server information is now sent from other servers to your hub server with a plugin. Read more about in the [installation instructions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions). TLDR; updates every few seconds. (free version is really slow and gets even slower when you have many servers)
+* No longer depends on an external server (api.minetools.eu) for getting server data
+* Uses a connector plugin to get data from servers
 * Addon support - You can now add custom placeholders using addons. This also means integration with game plugins to show game status (e.g. "Waiting for players" or "In deathmatch")
 * Fixed compatibility with some 1.7 servers
 * Added permission to /ssx reload
@@ -12,3 +12,5 @@ Differences:
 * Action for running a console command
 * Option to give players speed on join, with an item in a menu to toggle it
 * Menu item for showing and hiding players
+
+Note: The premium version takes longer to install. It won't be hard if you just follow the [installation instructions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions).
