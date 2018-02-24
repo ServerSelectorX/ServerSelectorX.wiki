@@ -9,4 +9,6 @@ Differences:
 * Configuration files are now stored in memory instead of loading from disk every time they are accessed. This means that you need to do /ssx reload when modifying files now.
 * Placeholders are updated while the menu is open.
 * Different teleportation message if server is offline (https://github.com/ServerSelectorX/ServerSelectorX/issues/58)
-* Invisibility and speed toggle actions
+* Action for running a console command
+* Option to give players speed on join, with an item in a menu to toggle it
+* Menu item for showing and hiding players
