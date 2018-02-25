@@ -8,6 +8,8 @@ Delete config.yml if you want the new options, otherwise just replace the jar.
 ## 1.2.1 to 1.3.0
 Remove PlayerCount addon
 # ServerSelectorX
+## 1.3.0 to 1.4.0
+Delete config.yml. Yes, that's it!
 ## 1.2.0 to 1.3.0
 1. Stop your server
 2. Replace `ServerSelectorX-Premium-1.2.0.jar` with `ServerSelectorX-Premium-1.3.0.jar`
