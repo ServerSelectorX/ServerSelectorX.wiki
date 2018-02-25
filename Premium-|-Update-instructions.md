@@ -1,6 +1,12 @@
+If you update multiple versions, follow all instructions in order. For example, from SSX 1.1.0 to 1.3.0, do 1.1.0 to 1.2.0 first, then 1.2.0 to 1.3.0.
+
 # Connector
 ## 1.0.x/1.1.x to 1.2.0
 Update addons and delete config.yml
+## 1.2.0 to 1.2.1
+Delete config.yml if you want the new options, otherwise just replace the jar.
+## 1.2.1 to 1.3.0
+Remove PlayerCount addon
 # ServerSelectorX
 ## 1.2.0 to 1.3.0
 1. Stop your server
