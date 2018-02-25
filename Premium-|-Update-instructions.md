@@ -25,10 +25,10 @@ If you need to use a different port for the connector plugin, open config.yml an
 6. Do /ssx reload in your lobby console
 
 Now for all servers do this:
-7. Install the new version of the connector plugin (remember: stop servers first). Do not start the server again after installing.
-8. Go to the ServerSelectorX-Connector folder and delete config.yml. You can leave the addons in there.
-9. Start the server
-10. Edit config.yml and enter the ip of your hub server and the key for this server. If you have changed the port in step 5 make sure to change it here as well.
-11. /ssxc reload
-12 . You should no longer see errors in the server console
-13. The hub console should now be full of spam. Turn this off in config.yml
+1. Install the new version of the connector plugin (remember: stop servers first). Do not start the server again after installing.
+2. Go to the ServerSelectorX-Connector folder and delete config.yml. You can leave the addons in there.
+3. Start the server
+4. Edit config.yml and enter the ip of your hub server and the key for this server. If you have changed the port in step 5 make sure to change it here as well.
+5. /ssxc reload
+
+You should no longer see errors in the server console. The hub console should now be full of spam. Turn this off in config.yml
