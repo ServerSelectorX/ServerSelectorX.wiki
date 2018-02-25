@@ -23,6 +23,7 @@ Remove PlayerCount addon
 5. Open Hub/plugins/ServerSelectorX/servers.yml and generate a key for every spigot server. You don't have to use the provided website, but it is an easy way to get very secure passwords. You have to use a different key for every server and you must use the server name as in BungeeCord (use /glist in game to see a list of server names).
 If you need to use a different port for the connector plugin, open config.yml and set one.
 6. Do /ssx reload in your lobby console
+
 Now for all servers do this:
 7. Install the new version of the connector plugin (remember: stop servers first). Do not start the server again after installing.
 8. Go to the ServerSelectorX-Connector folder and delete config.yml. You can leave the addons in there.
