@@ -7,7 +7,7 @@
 ## Disadvantages
 * It requires some setup and basic knowledge of networking
 * May not work on some server hosts (but works on 99% of them)
-* Does not work with SubServers (the premium version does work with SubServers)
+* Does not work with the plugin SubServers (the premium version does work with SubServers)
 
 # Setup guide
 1. Make sure the server is accessible from the outside (port forwarded, firewall, etc.)
