@@ -1,3 +1,13 @@
+## Quick links (not all questions)
+[My menu is not opening](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ#my-menu-is-no-longer-opening-after-making-config-changes)
+<br>[Placeholders are not working](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ#placeholders-are-not-working)
+<br>[My server is always offline](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ#my-server-is-always-offline)
+<br>[How do I create submenus?](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ#how-do-i-create-submenus)
+<br>[How do I create a second server selector?](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ#how-do-i-create-a-new-server-selector)
+
+***
+***
+
 ## It doesn't work!!11!
 Copy paste the contents of `/logs/latest.log`, `/plugins/ServerSelectorX/config.yml` and relevant files in `/plugins/ServerSelectorX/menu` to hastebin and send me the link, along with your (paper/taco)spigot version. Please also tell me what did not work. An option in the config? Opening the server selector? Does the plugin not load at all?
 
@@ -76,7 +86,7 @@ ServerSelectorX
 
 Make sure to change the title, item and command of this new server selector to avoid conflicts with the existing server selector(s).
 
-# My servers say offline after I updated to 3.2.x, it did work in the previous version.
+## My servers say offline after I updated to 3.2.x, it did work in the previous version.
 Are you using localhost or an internal ip? That will no longer work in the new version by default. This is because I now use an external website to ping servers because the old pinging code had a lot of problems which I did not know how to fix. You can either
 1. Go to config.yml and set external-query to false to return to old behaviour
 2. Open up your server to the internet and use the new and improved API. Make sure to also properly restrict your server so players can't join the server. A plugin called IP Whitelist will do this for you. Allow api.minetools.eu to access your server.
