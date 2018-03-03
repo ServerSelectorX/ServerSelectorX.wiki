@@ -15,6 +15,7 @@
 3. Enter the (external) IP and port for that server and enable ping-server
 
 # Troubleshooting
+* Menu not opening at all? Check for errors in your console, it is probably [one of these](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ#my-menu-is-no-longer-opening-after-making-config-changes).
 * Make sure you aren't using localhost or an internal ip address
 * Wait ~30 seconds after reloading
 * Add the spigot server to your server list (Minecraft client) and see if it works
