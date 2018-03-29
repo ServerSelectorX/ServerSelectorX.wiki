@@ -37,12 +37,16 @@ Free version: If you set the ip to 'submenu' and ping-server to true, {online} a
 
 ## Send message
 `action: 'msg:&1This &2is &3a &4message'`
+
 ## Toggle speed effect
 `action: 'toggleSpeed'` (Premium version only)
-## Toggle invisibiliy effect
+
+## Toggle invisibility effect
 `action: 'toggleInvis'` (Premium version only)
+
 ## Hide other players
 `action: 'toggleHideOthers'` (Premium version only)
+
 ## Close selector
 `action: 'close'`
 
