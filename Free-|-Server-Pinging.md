@@ -11,6 +11,11 @@
 
 # Setup guide
 Enter the (external) IP and port for that server and set `ping-server` to true
+```
+ping-server: true
+ip: 54.254.14.655
+port: 26542
+```
 
 ## Troubleshooting
 Not working? Try this (in no particular order):
