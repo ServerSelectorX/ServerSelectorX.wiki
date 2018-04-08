@@ -52,7 +52,11 @@ In order to use placeholders you have to set up [server pinging](https://github.
 Make sure you have set up [server pinging](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging) correctly. The [troubleshooting steps](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging#troubleshooting) at the bottom of the wiki page may help.
 
 ## Items not working
-Use the correct item name as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Do not add the `minecraft:` prefix found in vanilla. Also make sure to add data values in the data option below, instead of with a colon (wrong: `STONE:5`).
+Use the correct item name as listed here:
+* [Item list for 1.12.2](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
+* [Item list for 1.8](http://docs.codelanx.com/Bukkit/1.8/org/bukkit/Material.html)
+
+Do not add the `minecraft:` prefix found in vanilla. Also make sure to add data values in the data option below, instead of with a colon (wrong: `STONE:5`).
 Common mistakes:
 * Clock - WATCH
 * Crafting table - WORKBENCH
