@@ -1,5 +1,5 @@
 ## Server
-Teleport player to server (must be linked to bungeecord)
+Teleport player to server. The server name must match the server name in your BungeeCord config exactly.
 
 `action: 'srv:skywars'`
 
