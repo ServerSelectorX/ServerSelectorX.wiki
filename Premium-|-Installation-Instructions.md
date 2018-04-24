@@ -11,7 +11,7 @@ Put ServerSelectorX-Premium-1.x.x in your hub server.
 ***
 
 ## Enabling placeholders and online/offline status
-This guide is for ServerSelectorX-Premium 1.3.0/1.4.0-beta/1.4.1 with ServerSelectorX-Connector 1.3.0
+This guide is for ServerSelectorX-Premium 1.3.0/1.4.0-beta/1.4.1 with ServerSelectorX-Connector 1.3.x
 
 Download ServerSelectorX and SSX_Connector from `#files` in discord.
 1. Install SSX_Connector in all servers your compass connects to. Don't put the plugin in your hub server(s) unless you have your hub server(s) in your server selector.
