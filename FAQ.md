@@ -18,35 +18,7 @@ Config: https://hastebin.com/something<br>
 Menu file: https://hastebin.com/something
 
 ## My menu is no longer opening after making config changes
-Please check your console for errors. A few common errors are listed below. The important lines are highlighted with an arrow (`<----`).
-```
-[11:37:51 WARN]: [ServerSelectorX] Task #1511 for ServerSelectorX v3.2.4 generated an exception
-java.lang.ArrayIndexOutOfBoundsException: 11
-```
-This means that you are probably using a slot that is outside of your menu. For example, this might happen when you put an item in slot 12 while your menu only has 1 row. Set `rows` to a higher number (max 6) at the top of your config
-***
-```
-09.02 19:25:36 [Server] WARN [ServerSelectorX] Plugin ServerSelectorX v3.2.4 generated an exception while executing task 873
-09.02 19:25:36 [Server] INFO java.lang.NullPointerException: null
-09.02 19:25:36 [Server] INFO at xyz.derkades.derkutils.bukkit.ItemBuilder.name(ItemBuilder.java:66) ~[?:?] <----
-09.02 19:25:36 [Server] INFO at xyz.derkades.serverselectorx.SelectorMenu$1.run(SelectorMenu.java:207) ~[?:?]
-09.02 19:25:36 [Server] INFO at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:71) ~[spigot1122.jar:git-Spigot-3d850ec-809c399]
-```
-This usually occurs when using the item "AIR". You cannot use the item "AIR" in the menu. To remove an item, remove the whole section of the item (starting with the slot number)
-***
-```
-[12:16:56] [Craft Scheduler Thread - 3633/WARN]: [ServerSelectorX] Plugin ServerSelectorX v3.2.4 generated an exception while executing task 2690525
-java.lang.IllegalArgumentException: No enum constant org.bukkit.Material.SOMETHING <----
-    at java.lang.Enum.valueOf(Enum.java:238) ~[?:1.8.0_111]
-    at org.bukkit.Material.valueOf(Material.java:1) ~[spigot.jar:git-Spigot-5695bca-53fccdf]
-    at xyz.derkades.serverselectorx.SelectorMenu$1.run(SelectorMenu.java:200) ~[?:?]
-    at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:71) ~[spigot.jar:git-Spigot-5695bca-53fccdf]
-    at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52) [spigot.jar:git-Spigot-5695bca
-```
-You are using an invalid item name. Please see the [items not working](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ#items-not-working) section of the FAQ for more info.
-
-## Placeholders are not working
-In order to use placeholders you have to set up [server pinging](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging)
+Please check your console for errors. Some common errors are listed [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Common-errors)
 
 ## My server is always offline
 Make sure you have set up [server pinging](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging) correctly. The [troubleshooting steps](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging#troubleshooting) at the bottom of the wiki page may help.
