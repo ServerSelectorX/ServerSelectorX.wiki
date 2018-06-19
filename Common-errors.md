@@ -13,6 +13,7 @@ This means that you are probably using a slot that is outside of your menu. For 
 09.02 19:25:36 [Server] INFO at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:71) ~[spigot1122.jar:git-Spigot-3d850ec-809c399]
 ```
 This usually occurs when using the item "AIR". You cannot use the item "AIR" in the menu. To remove an item, remove the whole section of the item (starting with the slot number)
+
 Premium: To remove an item only when the server is online or offline, use `item: NONE`
 ***
 ```
