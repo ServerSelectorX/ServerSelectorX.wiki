@@ -61,4 +61,4 @@ You are using an invalid item name. Please see the [items not working](https://g
 ```
 You are using an old version of java. Update to the latest version of java 7 or 8. If you use shared hosting (control panel only) please forward this to your host.
 
-It's because older versions of java don't accept let's encrypt certificates. Update to Java 7u111 or 8u101
+It's because older versions of java don't accept let's encrypt certificates. Update to Java 7u111 or 8u101 (or newer)
