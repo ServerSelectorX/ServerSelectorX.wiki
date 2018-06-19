@@ -57,4 +57,4 @@ You are using an invalid item name. Please see the [items not working](https://g
 05.06 11:34:57 [Server] INFO ... 6 more
 05.06 11:34:57 [Server] INFO Caused by: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
 ```
-You are using an old version of java. Update to the latest version of java 7 or 8. If you use shared hosting (control panel only) please forward this to your host. (It's because older versions of java don't accept let's encyrypt certificates)
+You are using an old version of java. Update to the latest version of java 7 or 8. If you use shared hosting (control panel only) please forward this to your host. (It's because older versions of java don't accept let's encrypt certificates)
