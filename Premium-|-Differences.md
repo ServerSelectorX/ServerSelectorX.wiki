@@ -6,7 +6,7 @@ Comparison table: https://derkades.xyz/ssx/comparison.html
 * Added permission to /ssx reload
 * Permissions per icon/server in the selector
 * Configuration files are now stored in memory instead of loading from disk every time they are accessed. This means that you need to do /ssx reload when modifying files now.
-* Placeholders are updated while the menu is open.
+* Placeholders are updated while the menu is open. (every second!)
 * Different teleportation message if server is offline (https://github.com/ServerSelectorX/ServerSelectorX/issues/58)
 * Action for running a console command
 * Option to give players speed on join, with an item in a menu to toggle it
