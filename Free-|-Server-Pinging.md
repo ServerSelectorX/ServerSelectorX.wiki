@@ -19,7 +19,7 @@ port: 26542
 
 ## Troubleshooting
 Not working? Try this (in no particular order):
-* Menu not opening at all? Check for errors in your console, it is probably [one of these](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ#my-menu-is-no-longer-opening-after-making-config-changes).
+* Menu not opening at all? Check for errors in your console, it is probably [one of these](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Common-errors).
 * Make sure you aren't using localhost or an internal ip address
 * Wait ~30 seconds after reloading
 * Add the spigot server to your server list (Minecraft client) and see if it works
