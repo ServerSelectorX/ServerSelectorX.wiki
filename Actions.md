@@ -1,3 +1,17 @@
+# Action
+The `action` option specifies what the plugin should do when a player clicks an item. It consists of a prefix (e.g. `srv`), a colon (`:`) then text.
+## Multiple actions (premium only)
+Make the option a list:
+```
+action:
+ - 'sel:kitpvp'
+ - 'msg:You opened the kitpvp menu'
+```
+Important: You cannot have more than one `sel` or `srv` action. In addition, `sel` and `srv` actions must be put as first in the list.
+***
+
+# List of actions
+
 ## Server
 Teleport player to server. The server name must match the server name in your BungeeCord config exactly.
 
