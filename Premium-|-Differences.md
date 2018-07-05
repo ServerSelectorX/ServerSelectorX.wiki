@@ -2,7 +2,7 @@ Comparison table: https://derkades.xyz/ssx/comparison.html
 
 * No longer depends on an external server (api.minetools.eu) for getting server data
 * Uses a connector plugin to get data from servers
-* Addon support - You can now add custom placeholders using addons. This also means integration with game plugins to show game status (e.g. "Waiting for players" or "In deathmatch")
+* Addon support - You can add custom placeholders using addons. This also means integration with game plugins to show game status (e.g. "Waiting for players" or "In deathmatch")
 * Added permission to /ssx reload
 * Permissions per icon/server in the selector
 * Configuration files are now stored in memory instead of loading from disk every time they are accessed. This means that you need to do /ssx reload when modifying files now.
