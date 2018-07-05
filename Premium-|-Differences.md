@@ -12,5 +12,13 @@ Comparison table: https://derkades.xyz/ssx/comparison.html
 * Action for running a console command
 * Option to give players speed on join, with an item in a menu to toggle it
 * Menu item for showing and hiding players
+* Enchanted option is fixed
+* Fixed bug where players are able to take items out of the menu in some rare cases
+* 100% compatible with 1.7.10
+* Can run on older versions of java (free version requires Java 7u111+ or 8u101+)
+* Option to hide flags (hides useless text such as "x attack damage" for swords)
+* {player} placeholder to show player name
+* Web API to get server status (for developers)
+* Multiple actions support (coming soon)
 
-Note: The premium version takes longer to install. It won't be hard if you just follow the [installation instructions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions).
+Note: The premium version is a little more complicated to install. It won't be hard if you just follow the [installation instructions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions). Feel free to ask questions in the discord server.
