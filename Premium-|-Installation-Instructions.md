@@ -10,7 +10,7 @@ Put ServerSelectorX-Premium-1.x.x in your hub server.
 [Read this wiki page.](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Update-instructions)
 ***
 
-## Enabling placeholders and online/offline status
+## Enabling placeholders and online/offline status (optional but highly recommended)
 This guide is for ServerSelectorX-Premium 1.3.0/1.4.0-beta/1.4.1 with ServerSelectorX-Connector 1.3.x
 ![ServerSelectorX-Connector explanation diagram](https://i.imgur.com/6DRYTlA.png)
 
@@ -26,7 +26,7 @@ Download the latest version of SSX_Connector from `#files` in discord.
 9. You should see in the hub console that the servers have connected, and in the target server console that it has connected to the server.
 10. Now that you know that is working, you can disable these messages in your hub console to reduce spam. Set `log-pinger` to `false` in config.yml.
 
-## Installing addons for even more placeholders
+## Installing addons for even more placeholders (optional)
 1. Download https://github.com/ServerSelectorX/Connector-Addons/releases/tag/4
 2. Extract in a new folder
 3. Put all addons you want in `/plugins/SSX-Connector/addons`. Your SSX-Connector directory should look like this:
