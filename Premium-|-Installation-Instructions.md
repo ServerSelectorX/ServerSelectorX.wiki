@@ -27,7 +27,7 @@ Download the latest version of SSX_Connector from `#files` in discord.
 10. Now that you know that is working, you can disable these messages in your hub console to reduce spam. Set `log-pinger` to `false` in config.yml.
 
 ## Installing addons for even more placeholders (optional)
-1. Download https://github.com/ServerSelectorX/Connector-Addons/releases/tag/4
+1. Download the latest version (highest number) here: https://github.com/ServerSelectorX/Connector-Addons/releases
 2. Extract in a new folder
 3. Put all addons you want in `/plugins/SSX-Connector/addons`. Your SSX-Connector directory should look like this:
 ```
