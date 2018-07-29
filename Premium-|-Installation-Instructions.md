@@ -10,7 +10,7 @@ Put ServerSelectorX-Premium-1.x.x in your hub server.
 [Read this wiki page.](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Update-instructions)
 ***
 
-## Enabling placeholders and online/offline status (optional but highly recommended)
+## Enabling placeholders and online/offline status
 This guide is for ServerSelectorX-Premium 1.3.0/1.4.0-beta/1.4.1 with ServerSelectorX-Connector 1.3.x
 ![ServerSelectorX-Connector explanation diagram](https://i.imgur.com/6DRYTlA.png)
 
