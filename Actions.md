@@ -1,6 +1,6 @@
 # Action
 The `action` option specifies what the plugin should do when a player clicks an item. It consists of a prefix (e.g. `srv`), a colon (`:`) then text.
-## Multiple actions (premium only, coming soon)
+## Multiple actions (premium only, 1.4.3+)
 Make the option a list:
 ```
 action:
