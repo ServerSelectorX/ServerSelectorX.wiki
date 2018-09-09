@@ -11,7 +11,7 @@ Put ServerSelectorX-Premium-1.x.x in your hub server.
 ***
 
 ## Enabling placeholders and online/offline status
-This guide is for ServerSelectorX-Premium 1.3.0/1.4.0-beta/1.4.1 with ServerSelectorX-Connector 1.3.x
+This guide is for ServerSelectorX-Premium 1.3.0/1.4.0-beta/1.4.1/1.4.2 with ServerSelectorX-Connector 1.3.x
 ![ServerSelectorX-Connector explanation diagram](https://i.imgur.com/6DRYTlA.png)
 
 SSX-Connector is a plugin you install on all your servers. SSX-Connector sends information about the server to the hub server, so ServerSelectorX can display it.
