@@ -30,7 +30,7 @@ Download the latest version of SSX_Connector from `#files` in discord.
 
 ## Installing addons for even more placeholders (optional)
 Addons for SSX-Connector add more placeholders.
-1. Download the latest version (highest number) here: https://github.com/ServerSelectorX/Connector-Addons/releases (download source code zip)
+1. Download a zip file of all official addons here: https://github.com/ServerSelectorX/Connector-Addons/archive/master.zip
 2. Extract in a new folder
 3. Put all addons you want in `/plugins/SSX-Connector/addons`. Your SSX-Connector directory should look like this:
 ```
