@@ -51,7 +51,7 @@ action: 'sel:skywars'
 ```
 
 ## How do I create a new server selector?
-Create a new menu in the menu folder by copying default-selector.yml. In this example I'll be calling it "skywars.yml". Your directory tree should look something like this:
+Create a new menu in the menu folder by copying default.yml. In this example I'll be calling it "skywars.yml". Your directory tree should look something like this:
 ```
 ServerSelectorX
 ├── menu/
