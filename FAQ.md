@@ -60,7 +60,7 @@ ServerSelectorX
 └── config.yml
 ```
 
-Make sure to change the title, item and command of this new server selector to avoid conflicts with the existing server selector(s).
+**Make sure to change the title, item and command of this new server selector to avoid conflicts with the existing server selector(s).**
 
 ## My servers say offline after I updated to 3.2.x, it did work in the previous version.
 Are you using localhost or an internal ip? That will no longer work in the new version by default. This is because I now use an external website to ping servers because the old pinging code had a lot of problems which I did not know how to fix. You can either
