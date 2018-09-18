@@ -5,7 +5,7 @@
 
 # Premium version
 [About](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
-[Free vs Premium](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Changelog)<br>
+[Free vs Premium](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Differences)<br>
 
 ## Installation
 [Installation guide](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions)<br>
