@@ -5,6 +5,7 @@ Comparison table: https://derkades.xyz/ssx/comparison.html
 * Placeholders are updated every second, even while the menu is open.
 * Supports multiple actions
 
+<br><br>
 
 * Different teleportation message if server is offline
 * Many more actions, such as: console command, speed effect, invisibility effect, player hider
