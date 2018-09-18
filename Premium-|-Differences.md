@@ -4,9 +4,7 @@ Comparison table: https://derkades.xyz/ssx/comparison.html
 * Addon support - You can add custom placeholders using addons. This also means integration with game plugins to show game status (e.g. "Waiting for players" or "In deathmatch"). Addons: https://github.com/ServerSelectorX/Connector-Addons
 * Placeholders are updated every second, even while the menu is open.
 * Supports multiple actions
-
-<br><br>
-
+<br>
 * Different teleportation message if server is offline
 * Many more actions, such as: console command, speed effect, invisibility effect, player hider
 * Option to give players speed or invisibility on join
@@ -22,4 +20,5 @@ Comparison table: https://derkades.xyz/ssx/comparison.html
 * Permissions per icon/server in the selector
 * Configuration files are now stored in memory instead of loading from disk every time they are accessed. This means that you need to do /ssx reload when modifying files now.
 
+<br>
 Note: The premium version is a little more complicated to install. It won't be hard if you just follow the [installation instructions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions). Feel free to ask questions in the discord server.
