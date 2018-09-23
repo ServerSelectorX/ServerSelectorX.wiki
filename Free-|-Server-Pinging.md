@@ -31,4 +31,4 @@ This step is very important. Your servers should not be accessible outside of yo
 * On linux or freebsd, use a firewall application (e.g. [ufw](https://wiki.ubuntu.com/UncomplicatedFirewall) ([digitalocean article](https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server)) or [ipfw](https://www.freebsd.org/doc/handbook/firewalls-ipfw.html)) and allow requests from `api.minetools.eu`
 * Install the plugin IPWhitelist on all your servers (this will block players joining, but still allow pinging)
 
-If you don't do this, hackers can login with your username and destroy your server. (This is not a flaw with ServerSelectorX)
+If you don't do this, hackers can login with your username and will have all permissions (because they're you!), because your servers are in offline mode.
