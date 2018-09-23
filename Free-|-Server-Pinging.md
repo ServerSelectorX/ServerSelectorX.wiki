@@ -26,4 +26,9 @@ Not working? Try this (in no particular order):
 * Go to https://api.minetools.eu/ping/ip/port (replace ip and port). If you get an error that should help you solve the issue. If the website works but the plugin doesn't, either there is a bug in the plugin (unlikely) or you/your host has configured something in a very weird way. I probably can't help you with that.
 
 ## Securing
-This step is very important. If you do not have a proper firewall setup, **you must install the plugin IPWhitelist on all your servers** to prevent people from joining the server directly instead of through BungeeCord. If you don't do this, hackers can login with your username and destroy your server. (This is not a flaw with ServerSelectorX)
+This step is very important. Your servers should not be accessible outside of your network. Sadly, this requires it. Your servers need to be able to be pinged, without players being able to join. You can protect your server in many ways, here are some examples:
+
+* On linux or freebsd, use a firewall application (ufw / ipfw) and allow requests from `api.minetools.eu`
+* Install the plugin IPWhitelist on all your servers (this will block players joining, but still allow pinging)
+
+If you don't do this, hackers can login with your username and destroy your server. (This is not a flaw with ServerSelectorX)
