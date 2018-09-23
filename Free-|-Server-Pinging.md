@@ -28,7 +28,7 @@ Not working? Try this (in no particular order):
 ## Securing
 This step is very important. Your servers should not be accessible outside of your network. Sadly, this requires it. Your servers need to be able to be pinged, without players being able to join. You can protect your server in many ways, here are some examples:
 
-* On linux or freebsd, use a firewall application (ufw / ipfw) and allow requests from `api.minetools.eu`
+* On linux or freebsd, use a firewall application (e.g. [ufw](https://wiki.ubuntu.com/UncomplicatedFirewall) ([digitalocean article](https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server)) or [ipfw](https://www.freebsd.org/doc/handbook/firewalls-ipfw.html)) and allow requests from `api.minetools.eu`
 * Install the plugin IPWhitelist on all your servers (this will block players joining, but still allow pinging)
 
 If you don't do this, hackers can login with your username and destroy your server. (This is not a flaw with ServerSelectorX)
