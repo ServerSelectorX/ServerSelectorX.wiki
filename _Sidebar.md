@@ -20,6 +20,7 @@
 [Multiple actions: doing something before sending a player to a server](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Doing-something-before-sending-a-player-to-a-server)<br>
 
 # Free version
+[Features](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Features)<br>
 [Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Dynamic-items)<br>
 [Menu config explained](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Items-in-the-server-selector)<br>
 [Server Pinging](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging)<br>
