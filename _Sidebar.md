@@ -21,6 +21,7 @@
 
 # Free version
 [Features](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Features)<br>
+[Installation](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Installation)<br>
 [Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Dynamic-items)<br>
 [Menu config explained](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Items-in-the-server-selector)<br>
 [Server Pinging](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging)<br>
