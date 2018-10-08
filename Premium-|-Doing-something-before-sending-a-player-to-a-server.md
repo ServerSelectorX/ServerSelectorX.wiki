@@ -1,6 +1,6 @@
 You may wish to use a command to send a player to a server, for example if you have a queuing system. You of course still want ServerSelectorX to display server information (status, placeholders, etc.). That won't work if you use `action: 'cmd:something'`.
 
-From 1.5.0, you can use multiple actions. For ServerSelectorX to display server information, you have to put `srv:yourserver` as your first action.
+From version 1.4.4, you can use multiple actions. For ServerSelectorX to display server information, you have to put `srv:yourserver` as your first action.
 
 ```
 action:
