@@ -15,6 +15,7 @@
 [Connector addons](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation)<br>
 [Changelog](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Changelog)<br>
 [Connector changelog](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Connector-changelog)<br>
+[Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
 
 ## Miscellaneous
 [Multiple actions: doing something before sending a player to a server](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Doing-something-before-sending-a-player-to-a-server)<br>
