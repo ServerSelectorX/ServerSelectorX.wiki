@@ -31,7 +31,7 @@ Whether the menu should be opened when the item is clicked in the hotbar
 ## 2 title [string: color]
 Name of the item
 ## 2 lore [list: color]
-Lore of the item. If you don't want a lore, put 'none' in the first line.
+Lore of the item. If you don't want a lore, just remove this option.
 ## 2 material [string: material]
 Item material (type), as listed in the Material enum.
 ## 2 data [integer: 0 to 15]
@@ -49,8 +49,11 @@ Whether the menu should be opened when the player left clicks the item.
 # 0 commands
 List of commands that open the menu when executed. You can add as many or as little commands as you want. If you don't want any commands, just remove this option. After changing this option you need to fully restart your server, just doing /ssx reload is not enough.
 
-# 0 permission [boolean]
-Enable a permission for the menu. The permission is `ssx.open.<menu name>`, for example `ssx.click.default`. You can leave 
+# 0 permission: [section]
+## 2 use
+Enable a permission for the using the menu (clicking on an item or running a command). The permission is `ssx.open.<menu name>`, for example `ssx.click.default`. 
+## item
+Enable a permission for receiving the item. Players who do not have this permission will not be given an item when they join. The permission is `ssx.item.<menu name>`
 
 # 0 url-message [string]
 The message sent in chat when a player clicks on an item with `action: 'url:https://example.com'`. Minecraft can only open links from chat, so the plugin sends a link in chat after clicking on an item.
