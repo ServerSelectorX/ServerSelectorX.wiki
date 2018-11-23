@@ -7,7 +7,7 @@ action:
  - 'sel:kitpvp'
  - 'msg:You opened the kitpvp menu'
 ```
-Important: You cannot have more than one `sel` or `srv` action. In addition, `sel` and `srv` actions must be put as first in the list.
+You cannot have more than one `sel` or `srv` action. In addition, `sel` and `srv` actions must be put as first in the list.
 ***
 
 # List of actions
