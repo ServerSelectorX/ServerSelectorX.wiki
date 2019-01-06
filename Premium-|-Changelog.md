@@ -1,3 +1,8 @@
+# 1.4.4
+- Fixed players being able to bypass plugins like worldguard and use items/open chests when they were not supposed to
+- Only open server selector if item type and item name matches. A normal compass or a compass from another plugin will no longer open the menu. (only if the item name is the same as the item name in your config file)
+- Add glass/wool/clay color animation feature: set data value to -1 and it will choose a random data value every second.
+
 # 1.4.3-beta
 - Added option to cancel click event (e.g. to not equip armor if you are using it for your server selector item)
 - Added {globalOnline} placeholder (amount of players online in all servers combined)
