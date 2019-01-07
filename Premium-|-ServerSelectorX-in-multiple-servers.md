@@ -1,1 +1,3 @@
 ![Diagram](https://i.imgur.com/bin5gv4.png)
+
+Enter the IP addresses of all servers into all SSX-Connector configs, so that SSX-Connector sends data to all servers.
