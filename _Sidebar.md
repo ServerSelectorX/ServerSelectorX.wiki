@@ -20,7 +20,7 @@
 [SSX with Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)
 
 ## Miscellaneous
-[Multiple actions: doing something before sending a player to a server](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Doing-something-before-sending-a-player-to-a-server)<br>
+[Pinging a server without srv:](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Pinging-a-server-without-srv:)<br>
 
 # Free version
 [Features](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Features)<br>
