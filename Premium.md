@@ -2,4 +2,4 @@
 
 [Installation instructions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions)
 
-This plugin is available through [Discord](https://discord.gg/SughbDs) for €4,99. Additional payment information is in #premium in the discord server.
+Buy it here: https://www.spigotmc.org/resources/serverselectorx-premium.63855/
