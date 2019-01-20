@@ -8,6 +8,7 @@ First, we need to add an extra allocation to all servers with ServerSelectorX in
 7. Select your server
 8. Go to the "Build Configuration" tab.
 9. In the "Allocation Management" section, where it says "Assign Additional Ports", add the allocation you just created
-10. Open ServerSelectorX config.yml and make sure that the configured port matches the allocation port
+
+Now, open ServerSelectorX config.yml and make sure that the configured port matches the allocation port
 
 You do not need to do special configuration for servers with just SSX-Connector. However, you do need to make sure that it uses the correct IP. Entering `localhost` or `127.0.0.1` will not work. Use `172.18.0.1` or the server's internal ip address
