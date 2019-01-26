@@ -4,7 +4,7 @@ This guide is for ServerSelectorX-Premium 1.3.0/1.4.0-beta/1.4.1/1.4.2 with Serv
 
 SSX-Connector is a plugin you install on all your servers. SSX-Connector sends information about the server to the hub server, so ServerSelectorX can display it. (as illustrated in the diagram above)
 
-Download the latest version of SSX_Connector from `#files` in discord.
+Download the latest files from SpigotMC: https://www.spigotmc.org/resources/serverselectorx-premium.63855/
 1. Install SSX_Connector in all servers your compass connects to. Don't put the plugin in your hub server(s) unless you have your hub server(s) in your server selector.
 2. Reload/restart/start the servers
 3. Stop the servers
