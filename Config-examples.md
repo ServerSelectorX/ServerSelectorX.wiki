@@ -2,6 +2,6 @@ Feel free to add your own menus here, preferably with a screenshot. By adding yo
 
 ## Aboose's server selector [premium]
 Made by Aboose#7215
-* Server: https://www.glitch.network/DevShit/menu/server.yml
-* Hubs: https://www.glitch.network/DevShit/menu/hubs.yml
-* Staff: https://www.glitch.network/DevShit/menu/staffservers.yml
+* [server.yml](https://www.glitch.network/DevShit/menu/server.yml)
+* [hubs.yml](https://www.glitch.network/DevShit/menu/hubs.yml)
+* [staffservers.yml](https://www.glitch.network/DevShit/menu/staffservers.yml)
