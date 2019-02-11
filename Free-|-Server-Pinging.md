@@ -10,7 +10,7 @@
 * Does not work with the plugin SubServers (the premium version does work with SubServers)
 
 # Setup guide
-Enter the (external) IP and port for that server and set `ping-server` to true
+Enter the (external, NOT localhost!) IP and port for that server and set `ping-server` to true
 ```
 ping-server: true
 ip: 54.254.14.655
