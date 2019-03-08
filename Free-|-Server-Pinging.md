@@ -19,6 +19,8 @@ port: 26542
 
 ## Troubleshooting
 Not working? Try this (in no particular order):
+* Make sure that you did not enter localhost in the IP field.
+* Make sure that the port is open (port forwarded)
 * Menu not opening at all? Check for errors in your console, it is probably [one of these](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Common-errors).
 * Make sure you aren't using localhost or an internal ip address
 * Wait ~30 seconds after reloading
