@@ -13,4 +13,5 @@ Now, open ServerSelectorX config.yml and make sure that the configured port matc
 
 You do not need to do special configuration for servers with just SSX-Connector. However, you do need to make sure that it uses the correct IP. Entering `localhost` or `127.0.0.1` will not work. Use `172.18.0.1` or the server's internal ip address
 
+<br><br><br>
 \* if you know what you are doing feel free to set it to the correct interface, but I'm too lazy to look it up right now so 0.0.0.0 will work fine. If your server is exposed to the internet you maybe shouldn't use 0.0.0.0 though (even though ssx is sort of password protected)
