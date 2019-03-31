@@ -20,6 +20,7 @@ Comparison table: https://derkades.xyz/ssx/comparison.html
 * Added permission to /ssx reload
 * Permissions per icon/server in the selector
 * Configuration files are now stored in memory instead of loading from disk every time they are accessed. This means that you need to do /ssx reload when modifying files now.
+* More advanced dynamic sections: instead of only being able to change the item based on motd, you can now change the item based on any placeholder.
 
 <br>
 Note: The premium version is a little more complicated to install. It won't be hard if you just follow the [installation instructions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions). Feel free to ask questions in the discord server.
