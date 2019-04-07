@@ -2,7 +2,7 @@
 [Common errors (outdated)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Common-errors)<br>
 [FAQ (outdated)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ)<br>
 [YouTube tutorials](https://github.com/ServerSelectorX/ServerSelectorX/wiki/YouTube-tutorials)<br>
-[Community configuration files](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-examples)<br>
+[Config examples](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-examples)<br>
 
 # Premium version
 [About](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
