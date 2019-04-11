@@ -35,11 +35,6 @@ Execute a command. The player will need permission for this command. No / before
 ### Run command from console instead of from player
 `action: 'consolecmd:gamemode 1 {player}'` (Premium version only)
 
-### BungeeCord commands (ServerSelectorX 3.2.4+)
-For bungeecord commands, add a bungeecmd: prefix. This requires https://www.spigotmc.org/resources/commandsync.115/ to be installed. 
-
-`action: 'bungeecmd:glist'`
-
 ## Open submenu
 Open another selector (for submenus for example)
 
