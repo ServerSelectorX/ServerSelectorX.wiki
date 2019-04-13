@@ -20,3 +20,9 @@ Download the latest files from SpigotMC: https://www.spigotmc.org/resources/serv
 This is optional, but highly recommended. ServerSelectorX-Premium can integrate with many plugins on your server to provide detailed information such as game status.
 
 Please see [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation) wiki page.
+
+## Questions and answers
+### What is a free port?
+A free port is a port that is not used by a Minecraft server (or any other type of server). If you host the servers yourself, you can enter any random number between 1023 and 65535. It is recommended to use the default port when available. If you are using shared hosting (where you get access to a control panel) you need to ask your server host for an extra port, which they should give you for free. If you are using Pterodactyl panel, see [this wiki article](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)
+### What if I have multiple hub servers?
+See [this wiki article](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)
