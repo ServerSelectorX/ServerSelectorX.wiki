@@ -1,8 +1,3 @@
-Feel free to add your own menus here, preferably with a screenshot. By adding your server selector files, they will be in the [public domain](https://wiki.creativecommons.org/wiki/public_domain), and as a result will be free to use by anyone.
+Config files: https://cloud.derkades.xyz/s/e7BcXkPT5tD2FWx
 
-## Aboose's server selector [premium]
-Made by Aboose#7215
-* [Screenshots](https://glitch.network/portal/index.php?route=/SSMenu/)
-* [server.yml](https://glitch.network/portal/index.php?route=/SSMenu-Server/)
-* [hubs.yml](https://glitch.network/portal/index.php?route=/SSMenu-Hub/)
-* [staffservers.yml](https://glitch.network/portal/index.php?route=/SSMenu-Dev/)
+Please share your config files here: https://cloud.derkades.xyz/s/aRcQFw8tyKedDmT. Put your name or website in the filename so I can credit you. If you have multiple files, please upload as a zip (or tar, rar, 7z, whatever). By uploading you agree that the config files can be used by others for any purpose. Don't get mad if they steal your ideas.
