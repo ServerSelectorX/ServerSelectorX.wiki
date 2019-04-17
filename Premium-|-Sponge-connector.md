@@ -1,4 +1,4 @@
-SSX-Connector for Sponge is mostly the same as SSX-Connector for Spigot. Here's a few things you should now:
+SSX-Connector for Sponge is mostly the same as SSX-Connector for Spigot. Here's a few things you should know:
 * SSX-Connector for Sponge does currently not support [addons](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation)
 * SSX-Connector for Sponge only reports server status, and the two placeholders {online} and {offline}
 * SSX-Connector for Sponge is only supported on Sponge with api version 7.1.0, which is what SpongeForge 1.12.2 and SpongeVanilla 1.12.2 use. For more information, see the [Sponge API versions wiki page](https://docs.spongepowered.org/stable/en/plugin/api-versions.html). It may work on other versions, but it's not guaranteed.
