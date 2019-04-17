@@ -19,7 +19,7 @@
 [Changelog](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Changelog)<br>
 [Connector changelog](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Connector-changelog)<br>
 
-[Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)
+[Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)<br>
 [Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
 [SSX in multiple servers](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)<br>
 [SSX with Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)
