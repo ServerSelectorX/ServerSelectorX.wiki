@@ -17,6 +17,7 @@ Server items have an online and offline section, like this:
       lore:
        - 'The server is offline'
 ```
+For information about the dynamic section, see [Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)
 ## Other items
 Other items have no sections, like this:
 ```yml
@@ -27,3 +28,17 @@ Other items have no sections, like this:
     lore:
      - '&7Click to Join'
 ```
+# Options list
+Note: For non-server items all options are global.
+
+| Option name        | Type | Value                 | Required                  | Notes                                                                                                                               |
+|--------------------|-----------------------|-----------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| action             | global                | string or string list | Required                  | What happens when a player clicks on the item. See also: [Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions) |
+| item-count         | global                | integer (1-64)        | Optional (default: 1)     | Number of items                                                                                                                     |
+| hide-flags         | global                | boolean               | Optional (default: false) | Hide flags (e.g. attack damage)                                                                                                     |
+| dynamic-item-count | global                | boolean               | Optional (default: false) | Automatically update the item count with the player count. When enabled, `item-count` will be ignored.                              |
+| item               | section               | material              | Required                  |                                                                                                                                     |
+| data               | section               | int (0-15)            | Optional (default: 0)     |                                                                                                                                     |
+| enchanted          | section               | boolean               | Optional (default: false) | May not work                                                                                                                        |
+| name               | section               | string                | Required                  |                                                                                                                                     |
+| lore               | section               | string list           | Required                  |                                                                                                                                     |
