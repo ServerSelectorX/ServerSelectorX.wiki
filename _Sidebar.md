@@ -1,6 +1,4 @@
 [Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions)<br>
-[Common errors (outdated)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Common-errors)<br>
-[FAQ (outdated)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ)<br>
 [YouTube tutorials](https://github.com/ServerSelectorX/ServerSelectorX/wiki/YouTube-tutorials)<br>
 [Config examples](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-examples)<br>
 
