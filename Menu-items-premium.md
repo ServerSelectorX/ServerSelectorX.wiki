@@ -1,4 +1,4 @@
-Menu items have a different structure, depending on whether their (first) action is srv or something else.
+Menu items have a different structure depending on whether their (first) action is srv or something else.
 
 ## Server items
 Server items have an online and offline section, like this:
