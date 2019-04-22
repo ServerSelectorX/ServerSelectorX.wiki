@@ -21,7 +21,7 @@ port: 26542
 Not working? Try this (in no particular order):
 * Make sure that you did not enter localhost in the IP field.
 * Make sure that the port is open (port forwarded)
-* Menu not opening at all? Check for errors in your console, it is probably [one of these](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Common-errors).
+* If the menu does not open at all, you've made a configuration error unrelated to server pinging. 
 * Make sure you aren't using localhost or an internal ip address
 * Wait ~30 seconds after reloading
 * Add the spigot server to your server list (Minecraft client) and see if it works
