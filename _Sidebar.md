@@ -1,5 +1,7 @@
 [YouTube tutorials](https://github.com/ServerSelectorX/ServerSelectorX/wiki/YouTube-tutorials)<br>
 [Config examples](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-examples)<br>
+[Item names](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names)<br>
+[Creating a submenu or second menu](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Creating-a-second-menu-or-submenu)<br>
 
 # Premium version
 [About](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
@@ -26,6 +28,7 @@
 [Placeholders without srv action](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Pinging-a-server-without-srv:)<br>
 [Changelog](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Changelog)<br>
 [Connector changelog](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Connector-changelog)<br>
+[Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))
 
 # Free version
 [Features](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Features)<br>
