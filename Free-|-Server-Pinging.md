@@ -34,3 +34,8 @@ This step is very important. Your servers should not be accessible outside of yo
 * Install the plugin [IPWhitelist](https://www.spigotmc.org/resources/ipwhitelist.61/) on all your servers (this will block players joining, but still allow pinging). After installing the plugin, whitelist your Bungeecord server's IP address using `/ipwl addip <ip>`
 
 **If you don't do this, hackers can login with your username and will have all permissions (the server thinks they're you!)**, because your servers are in offline mode.
+
+Example command for ufw
+```
+sudo ufw allow from api.minetools.eu proto tcp to any port 25570
+```
