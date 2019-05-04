@@ -33,6 +33,7 @@
 # Free version
 [Features](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Features)<br>
 [Installation](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Installation)<br>
+[Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Items-in-the-server-selector)<br>
 [Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Dynamic-items)<br>
 [Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions)<br>
 [Menu config explained](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Items-in-the-server-selector)<br>
