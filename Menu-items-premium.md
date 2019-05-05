@@ -22,11 +22,11 @@ For information about the dynamic section, see [Dynamic items](https://github.co
 Other items have no sections, like this:
 ```yml
   10:
-    action: 'srv:prison'
+    action: 'cmd:say Hello'
     item: IRON_FENCE
-    name: '&7Prison Server'
+    name: '&7Hello'
     lore:
-     - '&7Click to Join'
+     - '&7Click to say hello'
 ```
 # Options list
 Section type means that the option has to be in an offline or online section. Global type means that it needs to be outside of the online and offline sections. For non-server items all options are global.
