@@ -2,6 +2,10 @@
 
 <br><br><br>Otherwise, follow the instructions below to manually update.
 
+# Premium 2.0.0 or higher
+Unfortunately there is no way to upgrade. Delete everything and start over.
+
+# Premium 1.4.4
 1. Stop the hub server
 2. Remove ServerSelectorX free
 3. Put ServerSelectorX premium in your plugins folder
