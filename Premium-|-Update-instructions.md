@@ -9,7 +9,7 @@ Delete config.yml if you want the new options, otherwise just replace the jar.
 Update addons and delete config.yml
 # ServerSelectorX
 ## 1.4.4 to 2.0.0-rc1
-Delete everything. Sorry :(
+Delete everything except `servers.yml`. Sorry :(
 ## 1.4.0 to 1.4.1, 1.4.1 to 1.4.2, 1.4.2 to 1.4.3, 1.4.3 to 1.4.4
 Nothing!
 ## 1.3.0 to 1.4.0
