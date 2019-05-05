@@ -29,7 +29,7 @@ Other items have no sections, like this:
      - '&7Click to Join'
 ```
 # Options list
-Note: For non-server items all options are global.
+Section type means that the option has to be in an offline or online section. Global type means that it needs to be outside of the online and offline sections. For non-server items all options are global.
 
 | Option name        | Type | Value                 | Required                  | Notes                                                                                                                               |
 |--------------------|-----------------------|-----------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
