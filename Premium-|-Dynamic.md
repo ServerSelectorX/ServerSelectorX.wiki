@@ -18,14 +18,43 @@ dynamic:
 
 # Examples
 ## Making the item red/orange/green depending on the number of players online
+This example only works on 1.14 (change the item names if you're using an older version). 
 ```
 dynamic:
   "online:18":
-    #orange
+    item: ORANGE_WOOL
+    name: 'KitPvP server'
   "online:19":
-    #orange
+    item: ORANGE_WOOL
+    name: 'KitPvP server'
   "online:20":
-    #red
+    item: RED_WOOL
+    name: 'KitPvP server'
 online:
-  #green
+  item: GREEN_WOOL
+  name: 'KitPvP server'
+```
+## Changing the item based on game state
+In this example the bedwars addon is used. Make sure you install the correct SSX-Connector addon depending on which game plugin you are using. This example only works on 1.14 (change the item names if you're using an older version). 
+```
+dynamic:
+  "bw-state:Waiting":
+    item: GREEN_WOOL
+    name: 'Bedwars'
+    enchanted: true
+    lore:
+     - 'Click to join!'
+  "bw-state:Playing":
+    item: RED_WOOL
+    name: 'Bedwars'
+    lore:
+     - 'You can't join right now, a game is in progress'
+online: #fallback for when bw-state is neither Waiting nor Playing
+  item: GREEN_WOOL
+  name: 'Bedwars'
+  lore: ['The server is online']
+offline:
+  item: RED_WOOL
+  name: 'Bedwars'
+  lore: ['The server is offline']
 ```
