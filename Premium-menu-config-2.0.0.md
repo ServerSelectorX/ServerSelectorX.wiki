@@ -1,17 +1,17 @@
-Menu File Configuration
-
-Integer:
+Data types:
+* Integer:
 ```
 option: 1
 ```
-String:
+* String:
 ```
 option: value
 option: 'value'
 option: "value"
 option: 'It''s a value.'
+option: "It's a value"
 ```
-List:
+* List:
 ```
 option:
 - value
@@ -62,19 +62,4 @@ The message sent in chat when a player clicks on an item with `action: 'url:http
 If enabled, the menu will be opened for all players that join the server. For obvious reasons, this should only be set to true for one menu.
 
 # menu [section]
-## \<slot number\> [section]
-### item-count [integer: 1 to 64]
-Not in the config by default. How many items are in the slot. If you remove this option it will default to 1.
-### dynamic-item-count [boolean]
-Not in the config by default. When set to true, the item count is set to the number of players on the server. When there are more than 64 players online, the item count is set to 1. When you set this option to true, you can remove `item-count`.
-### hide-flags [boolean]
-Not in the config by default. Set to true to hide all item flags (e.g. "+2 Attack Damage", "Unbreaking II"). May result in an error on some versions.
-### item [string: material]
-Item material (type), as listed in the Material enum
-### data [integer: 0 to 15]
-Not in the config by default. Data value of the item, for example for wool/glass/clay colors. For versions below 
-### enchanted [boolean]
-Make the item glow (without displaying an enchantment in the item lore)
-### name [string: color]
-Name of the item
-### lore: [list: color]
+See [Menu items (premium)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)
