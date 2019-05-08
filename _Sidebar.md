@@ -20,8 +20,8 @@
 
 ### Menu configuration
 [Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-actions)<br>
-[Menu items 1.4.4](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)<br>
-[Menu items 2.0.0](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-menu-items-2.0.0)<br>
+[Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)<br>
+[Menu config (v2.0.0)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-menu-config-2.0.0)<br>
 [Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
 
 ### Advanced
