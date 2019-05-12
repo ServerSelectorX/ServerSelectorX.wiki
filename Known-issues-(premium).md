@@ -1,4 +1,8 @@
 Note: there may be issues that are not (yet) listed here, especially just after a version has been released.
+# 2.0.0-rc2
+None so far
+# 2.0.0-rc1
+* Connector system does not work
 
 # 1.4.4
 * `cancel-click-event: true` prevents players from clicking on items half of the time (set it to false)
@@ -7,6 +11,7 @@ Note: there may be issues that are not (yet) listed here, especially just after 
 * You can't use any 1.13 items
 * The `open-on-join` option can't be used. If set to a menu, the player may be kicked on join and other plugins that make use of menus may stop working. 
 * This version does not work on 1.14
+* `item-count` does not work for non-server items
 
 # Older versions
 Older versions are not supported.
