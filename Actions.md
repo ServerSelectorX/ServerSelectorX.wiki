@@ -18,7 +18,7 @@ Teleport player to server. The server name must match the server name in your Bu
 `action: 'srv:skywars'`
 
 ## URL
-Send player a clickable message to open a URL.
+Send player a clickable message to open a URL. The clickable message can be changed by modifying `url-message` at the top of the config.
 
 `action: 'url:https://example.com/'`
 
