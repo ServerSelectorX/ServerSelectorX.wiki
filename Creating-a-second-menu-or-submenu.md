@@ -9,7 +9,7 @@ ServerSelectorX
 │   └── skywars.yml
 └── config.yml
 ```
-**Make sure to change the title, item and command** of this new server selector to avoid conflicts with the existing server selector(s).
+**V E R Y   I M P O R T A N T: Make sure to change the title, item and command** of this new server selector to avoid conflicts with the existing server selector(s).
 
 ## Opening the menu from another menu
 Create a new item, and set the action to `action: 'sel:skywars'`. 
