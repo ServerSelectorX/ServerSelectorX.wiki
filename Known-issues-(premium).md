@@ -1,6 +1,6 @@
 Note: there may be issues that are not (yet) listed here, especially just after a version has been released.
 # 2.0.0-rc2
-None so far
+* `enchanted` only works on some client and/or server versoins
 # 2.0.0-rc1
 * Connector system does not work
 
