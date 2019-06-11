@@ -9,7 +9,7 @@
 * Not only send players to servers, but you can also execute commands, execute bungeecord commands, open urls, teleport to worlds and send messages
 * Refresh placeholders while the menu is open*
 * Fast support on Discord
-* Compatible on 1.7-1.12.2
+* Compatible with 1.7.10 1.8.x 1.9.x 1.10.x 1.12.x 1.13.x 1.14.x
 * Open source
 
 For more features check out [ServerSelectorX Premium](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium).
