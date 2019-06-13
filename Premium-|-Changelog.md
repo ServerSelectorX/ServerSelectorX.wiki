@@ -1,3 +1,10 @@
+# 2.0.0 [in beta]
+- Proper 1.14 support (a legacy version is available)
+- [Improved per-icon permissions system](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)
+- Redesigned config file
+- Enchantments that finally actually work
+- General performance and 'user friendliness' improvements.
+
 # 1.4.4
 - Fixed players being able to bypass plugins like worldguard and use items/open chests when they were not supposed to
 - Only open server selector if item type and item name matches. A normal compass or a compass from another plugin will no longer open the menu. (only if the item name is the same as the item name in your config file)
