@@ -1,0 +1,31 @@
+This wiki page is for premium 2.0.0+
+
+Add the 'permission' option to your item, with any permission. 
+Copy one of your existing online, offline or dynamic sections, and call it 'no-permission'.
+
+For example:
+```10:
+    permission: 'ssx.vip'
+    action: 'srv:vipserver'
+    
+    online:
+      item: DIAMOND
+      name: 'VIP Server'
+      lore:
+       - 'Join now!'
+    offline:
+      item: DIAMOND
+      name: 'VIP Server'
+      lore:
+       - 'The server is offline'
+    no-permission:
+      item: DIAMOND
+      name: 'VIP Server'
+      lore:
+       - 'You do not have permission to go to the VIP server'```
+
+If you want to completely hide the item from players without the permission, set the item to NONE:
+```
+    no-permission:
+      item: NONE
+```
