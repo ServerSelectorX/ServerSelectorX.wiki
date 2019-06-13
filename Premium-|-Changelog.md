@@ -4,6 +4,7 @@
 - Redesigned config file
 - Enchantments that finally actually work
 - General performance and 'user friendliness' improvements.
+- Configuration file synchronization system
 
 # 1.4.4
 - Fixed players being able to bypass plugins like worldguard and use items/open chests when they were not supposed to
