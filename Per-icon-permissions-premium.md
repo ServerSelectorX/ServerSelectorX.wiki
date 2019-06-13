@@ -4,7 +4,8 @@ Add the 'permission' option to your item, with any permission.
 Copy one of your existing online, offline or dynamic sections, and call it 'no-permission'.
 
 For example:
-```10:
+```yaml
+  10:
     permission: 'ssx.vip'
     action: 'srv:vipserver'
     
@@ -23,9 +24,10 @@ For example:
       name: 'VIP Server'
       lore:
        - 'You do not have permission to go to the VIP server'```
+```
 
 If you want to completely hide the item from players without the permission, set the item to NONE:
-```
+```yaml
     no-permission:
       item: NONE
 ```
