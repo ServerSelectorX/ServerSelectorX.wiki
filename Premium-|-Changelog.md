@@ -2,7 +2,7 @@
 - Proper 1.14 support (a legacy version is available)
 - [Improved per-icon permissions system](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)
 - Redesigned config file
-- Enchantments that finally actually work
+- Enchantments that finally actually work (not yet for the legacy version)
 - General performance and 'user friendliness' improvements.
 - Configuration file synchronization system
 
