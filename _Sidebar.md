@@ -23,6 +23,7 @@
 [Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)<br>
 [Menu config (v2.0.0)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-menu-config-2.0.0)<br>
 [Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
+[Icon permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)
 
 ### Advanced
 [SSX in multiple servers](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)<br>
