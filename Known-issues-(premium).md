@@ -1,8 +1,15 @@
 Note: there may be issues that are not (yet) listed here, especially just after a version has been released.
+
+# 2.0.0-rc3
+* `enchanted` only works on some client and/or server versions
+* You can't use player heads with custom player names (head:Derkades won't work, but head:auto will)
+# 2.0.0-rc3-legacy
+* `enchanted` only works on some client and/or server versions
+
 # 2.0.0-rc2
 * `enchanted` only works on some client and/or server versions
-* Possibly some left over issues from 1.4.4 (though most should be fixed). If you encounter an issue, please let me know.
 # 2.0.0-rc1
+* `enchanted` only works on some client and/or server versions
 * Connector system does not work
 
 # 1.4.4
