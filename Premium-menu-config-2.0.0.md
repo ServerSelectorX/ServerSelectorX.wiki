@@ -50,10 +50,14 @@ Whether the menu should be opened when the player left clicks the item.
 List of commands that open the menu when executed. You can add as many or as little commands as you want. If you don't want any commands, just remove this option. After changing this option you need to fully restart your server, just doing /ssx reload is not enough.
 
 # permission [section]
-## enabled [boolean]
+## use [boolean]
 Enable or disable a permission for opening the menu. The permission is `ssx.open.<menu name>`, for example `ssx.open.default`.
 ## message [string]
 A message to send when the player does not have permission to open the menu. Remove the option to disable.
+## item [boolean]
+When set to true, require the permission `ssx.item.<menu name>` for receiving the item on join
+## debug [boolean]
+When set to true, the plugin will send log messages when players don't receive the menu on join because they don't have permission. This option can be used for figuring out why players don't get the server selector when you want them to.
 
 # url-message [string]
 The message sent in chat when a player clicks on an item with `action: 'url:https://example.com'`. Minecraft can only open links from chat, so the plugin sends a link in chat after clicking on an item.
