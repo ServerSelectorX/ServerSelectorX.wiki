@@ -78,3 +78,25 @@ menu:
     name: ' '
     lore: []
 ```
+# Add a new item
+Copy an existing item. An item looks like this:
+```yml
+3:
+  online:
+    ...
+  offline:
+    ...
+```
+`3` is the slot number. If you want to add another item in slot 5, copy it and change the slot number to 5:
+```yml
+3:
+  online:
+    ...
+  offline:
+    ...
+5:
+  online:
+    ...
+  offline:
+    ...
+```
