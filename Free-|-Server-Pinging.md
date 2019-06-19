@@ -8,7 +8,7 @@ With server pinging enabled, you will be able to use the `{online}`, `{max}`, `{
 ## Configuration
 Set ping-server to true, and enter your server ip and port. This is the ip and port of the server that the item sends players to, not your bungeecord server. Please note that you cannot use localhost or an internal ip address here, because ServerSelectorX uses an external service to ping the servers. That also means that your servers need to be port forwarded. The [premium version](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium) uses a different way to get server information that can work locally.
 
-## Common pitfalls / "wHY iT no wORk??"
+## Common pitfalls
 * Does not work with the plugin SubServers (the premium version does work with SubServers)
 * Make sure that you did not enter localhost (or any other ip address that is not accessible externally) in the IP field.
 * Make sure that the port is open (port forwarded)
