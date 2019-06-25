@@ -36,8 +36,8 @@ Placeholders in json format:
 ## Player data (2.0.0-rc3+)
 Optional. Player specific placeholders. Not yet sent by the current version of SSX-Connector. For example:
 ```
-[
+{
   "_uuid" : "09948878-fe20-44e3-a072-42c39869dd1f",
   "playtime" : "2 hours 3 minutes",
   "last-location" : "(235, 75, 1298)"
-]
+}
