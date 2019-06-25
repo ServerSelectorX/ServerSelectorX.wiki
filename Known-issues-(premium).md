@@ -4,6 +4,8 @@ Note: there may be issues that are not (yet) listed here, especially just after 
 * `enchanted` only works on some client and/or server versions
 * You can't use player heads with custom player names (head:Derkades won't work, but head:auto will)
 * The `open-on-join` option can't be used. If set to a menu, the player may be kicked on join and other plugins that make use of menus may stop working.
+* `clear-inv` doesn't work
+
 # 2.0.0-rc3-legacy
 * `enchanted` only works on some client and/or server versions
 * The `open-on-join` option can't be used. If set to a menu, the player may be kicked on join and other plugins that make use of menus may stop working. 
