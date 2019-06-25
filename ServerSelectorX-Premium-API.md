@@ -18,7 +18,7 @@ GET request to `http://hostname:port/config`. Returns configuration files as ver
 SSX-Connector makes a post request to `http://hostname:port/` with the following parameters:
 * key
 * data
-* player_data
+* player_data (optional)
 
 ## Key
 The key entered in servers.yml. Used for server identification and authentication.
