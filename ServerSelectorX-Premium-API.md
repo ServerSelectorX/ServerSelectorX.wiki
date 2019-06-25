@@ -25,11 +25,11 @@ The key entered in servers.yml. Used for server identification and authenticatio
 ## Data
 Placeholders in json format:
 ```json
-[
+{
   "online" : 2,
   "whitelisted" : true,
   "otherplaceholder" : "value"
-]
+}
 ```
 
 ## Player data (2.0.0-rc3+)
