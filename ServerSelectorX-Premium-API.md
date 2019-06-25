@@ -6,12 +6,12 @@ GET request to `http://hostname:port/config`. Returns configuration files as ver
 ```json
 {
   "global" : "global.yml file contents",
-  "servers", "servers.yml file contents",
+  "servers" : "servers.yml file contents",
   "menu" : {
     "default" : "menu/default.yml file contents",
     "staff" : "menu/staff.yml file contents",
   }
-}
+}```
 
 # Connector
 SSX-Connector makes a post request to `http://hostname:port/` with the following parameters:
