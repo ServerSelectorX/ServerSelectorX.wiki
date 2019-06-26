@@ -1,5 +1,5 @@
 # 2.0.0 [in beta]
-- Proper 1.14 support (a legacy version is available)
+- 1.14 support (a legacy version for 1.8-1.13 is available)
 - [Improved per-icon permissions system](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)
 - Redesigned config file
 - Enchantments that finally actually work
