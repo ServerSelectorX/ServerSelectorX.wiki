@@ -2,9 +2,10 @@
 - Proper 1.14 support (a legacy version is available)
 - [Improved per-icon permissions system](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)
 - Redesigned config file
-- Enchantments that finally actually work (not yet for the legacy version)
+- Enchantments that finally actually work
 - General performance and 'user friendliness' improvements.
 - Configuration file synchronization system
+- Support for per-player placeholders (not yet supported by SSX-Connector)
 
 # 1.4.4
 - Fixed players being able to bypass plugins like worldguard and use items/open chests when they were not supposed to
