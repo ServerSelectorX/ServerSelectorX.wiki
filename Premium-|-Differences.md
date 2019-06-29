@@ -1,4 +1,4 @@
-Comparison table: https://derkades.xyz/ssx/comparison.html
+Comparison table (outdated): https://derkades.xyz/ssx/comparison.html
 
 * No longer depends on an external server (api.minetools.eu) for getting server data, uses a connector plugin to get data from servers
 * Addon support - You can add custom placeholders using addons. This also means integration with game plugins to show game status (e.g. "Waiting for players" or "In deathmatch"). Addons: https://github.com/ServerSelectorX/Connector-Addons
