@@ -4,6 +4,7 @@ Comparison table: https://derkades.xyz/ssx/comparison.html
 * Addon support - You can add custom placeholders using addons. This also means integration with game plugins to show game status (e.g. "Waiting for players" or "In deathmatch"). Addons: https://github.com/ServerSelectorX/Connector-Addons
 * Placeholders are updated every second, even while the menu is open.
 * Supports multiple actions
+* Configuration synchronisation between servers (2.0.0+)
 <br>
 
 * Different teleportation message if server is offline
