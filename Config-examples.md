@@ -1,3 +1,3 @@
-Config files: https://cloud.derkades.xyz/s/e7BcXkPT5tD2FWx
+Config files (default and third party): https://cloud.derkades.xyz/s/e7BcXkPT5tD2FWx
 
 Please share your config files here: https://cloud.derkades.xyz/s/aRcQFw8tyKedDmT. Put your name or website in the filename so I can credit you. If you have multiple files, please upload as a zip (or tar, rar, 7z, whatever). By uploading you agree that the config files can be used by others for any purpose. Don't get mad if they steal your ideas.
