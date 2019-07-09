@@ -1,4 +1,4 @@
-This does not work in 3.4.0+
+This option was removed in version 3.4.0. If you need it on 1.14, buy the premium version.
 
 You can change the item depending on server MOTD by using the dynamic section like this:
 ```
