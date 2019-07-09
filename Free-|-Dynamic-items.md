@@ -1,3 +1,5 @@
+This does not work in 3.4.0+
+
 You can change the item depending on server MOTD by using the dynamic section like this:
 ```
     online:
