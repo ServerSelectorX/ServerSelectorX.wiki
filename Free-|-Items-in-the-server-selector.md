@@ -14,7 +14,7 @@ lore:
   - Dolor sit amet
 ```
 * item: The [name of this item](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names).
-* data: Used for e.g wool/glass colors and tool durability
+* data: Used for e.g wool/glass colors and tool durability. Not present in versions 3.4.0+
 * enchanted: Gives the item a glow. Does not work for all items currently.
 * name: Name of the item with color codes
 * lore: Text displayed as description of the item
