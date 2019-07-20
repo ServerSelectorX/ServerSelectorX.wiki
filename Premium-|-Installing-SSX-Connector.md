@@ -24,5 +24,6 @@ This is optional, but highly recommended. ServerSelectorX-Premium can integrate 
 Please see [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation) wiki page.
 
 ## Additional notes and troubleshooting tips
-* If you are using shared hosting (where you get access to a control panel) you need to ask your server host for an extra port, which they should give you for free. If you are using Pterodactyl panel, see [this wiki article](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)
+* If you are using shared hosting (where you get access to a control panel) you need to ask your server host for an extra port, which they should give you for free. 
+* If you are using Pterodactyl panel, see [this wiki article](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)
 * If you are using ServerSelectorX on more than one server and need more explanation than this wiki page, click [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)
