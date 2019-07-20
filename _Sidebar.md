@@ -9,8 +9,7 @@
 
 ## Installing ServerSelectorX
 [Installation guide](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions)<br>
-[Update from old version](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Update-instructions)<br>
-[Upgrade from free version](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Updating-from-free)<br>
+[Upgrading from free](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Updating-from-free)<br>
 
 ### Installing SSX-Connector
 [Installing SSX-Connector](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installing-SSX-Connector)<br>
