@@ -16,7 +16,7 @@
 [Installing SSX-Connector](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installing-SSX-Connector)<br>
 [SSX-Connector for Sponge](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Sponge-connector)<br>
 [Installing addons](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation)<br>
-[SSX With Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)
+[SSX With Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)<br>
 [SSX in multiple servers](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)<br>
 
 ### Menu configuration
