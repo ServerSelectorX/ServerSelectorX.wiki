@@ -1,8 +1,4 @@
-If you are updating from the free version or a previous version, you need to delete your existing configuration (the entire ServerSelectorX folder)
-
-Put the ServerSelectorX-Premium-*.jar file in every spigot server where you want to have a server selector. Usually this will be just your hub server. After doing that, you can move on to installing SSX-Connector onto the other servers, which provides ServerSelectorX with server status and other information.
-
-Make sure to check out the wiki pages for premium on the right for help with configuring the plugin!
-
-## Installing SSX-Connector
-See [Installing SSX-Connector](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installing-SSX-Connector)
+* If you are updating from the free version read [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Updating-from-free)
+* Put the ServerSelectorX-Premium-*.jar file in every spigot server where you want to have a server selector. Usually this is just your hub server.
+* ServerSelectorX Premium uses SSX-Connector to get server status. Read the [SSX-Connector installation instructions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installing-SSX-Connector).
+* If you need help with configuring the plugin, find a relevant wiki page in the sidebar to the right. If you can't figure it out, feel free to ask questions in the support discord linked below.
