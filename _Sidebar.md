@@ -1,13 +1,21 @@
+# Common
 [YouTube tutorials](https://github.com/ServerSelectorX/ServerSelectorX/wiki/YouTube-tutorials)<br>
 [Config examples](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-examples)<br>
 [Item names](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names)<br>
 [Creating a submenu or second menu](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Creating-a-second-menu-or-submenu)<br>
 
-# Premium version
+# Free
+[Features](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Features)<br>
+[Installation](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Installation)<br>
+[Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Items-in-the-server-selector)<br>
+[Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions)<br>
+[Server Pinging](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging)<br>
+
+# Premium
 [About](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
 [Free vs Premium](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Differences)<br>
 
-## Installing ServerSelectorX
+### Installing ServerSelectorX
 [Installation guide](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions)<br>
 [Upgrading from free](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Updating-from-free)<br>
 
@@ -31,10 +39,3 @@
 [Changelog](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Changelog)<br>
 [Connector changelog](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Connector-changelog)<br>
 [Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))
-
-# Free version
-[Features](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Features)<br>
-[Installation](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Installation)<br>
-[Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Items-in-the-server-selector)<br>
-[Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions)<br>
-[Server Pinging](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging)<br>
