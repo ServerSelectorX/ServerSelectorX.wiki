@@ -5,6 +5,7 @@
 * Remove all other plugins, and then add them back in one by one until the issue is back.
 ## The menu does not open
 This is caused by a configuration error. You should probably contact support, since it can be hard to track down the issue yourself. A few tips:
+* Make sure that you are using the correct version of ServerSelectorX for your Minecraft server version.
 * If you see `Caused by: java.lang.IllegalArgumentException: No enum constant org.bukkit.Material.SOMETHING` you have entered an invalid item name. See [item names](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names)
 * Check for invalid indentation and missing online/offline sections. See [Menu items (premium)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium) and [Menu items (free)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Items-in-the-server-selector)
 * If you are using a command to open the menu, remember that you need to fully restart the server (instead of using /ssx reload) after changing commands.
@@ -21,3 +22,9 @@ and/or
 sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
 `
 You are using an old version of java. Update to the latest version of java 7 or 8. (At least java 7u111 or java 8u101). If you use shared hosting (control panel only) please forward this to your host.
+
+## SSX Connector: Unexpected end of file from server
+This error appears when:
+* ServerSelectorX is still starting or has shut down during communication (you may see the error appear once or twice when stopping, starting, restarting or reloading the server)
+* You accidentally entered the Minecraft port instead of the ServerSelectorX port in your SSX-Connector config file. ServerSelectorX runs on its own port!
+* A Minecraft server is running on the port used by ServerSelectorX. Did you use a free port for ServerSelectorX? When using Pterodactyl Panel, make sure that the ServerSelectorX port is not set to primary in the allocations tab.
