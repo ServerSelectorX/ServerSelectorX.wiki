@@ -1,7 +1,7 @@
 Note: there may be issues that are not (yet) listed here, especially just after a version has been released.
 
 # 2.0.0-rc5 [unreleased]
-* You can't use player heads with custom player names (head:Derkades won't work, but head:auto will)
+* None yet!
 
 # 2.0.0-rc5-legacy [unreleased]
 * None yet!
