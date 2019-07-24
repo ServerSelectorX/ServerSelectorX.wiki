@@ -27,3 +27,4 @@ Please see [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premiu
 * If you are using shared hosting (where you get access to a control panel) you need to ask your server host for an extra port, which they should give you for free. 
 * If you are using Pterodactyl panel, see [this wiki article](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)
 * If you are using ServerSelectorX on more than one server and need more explanation than this wiki page, click [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)
+* Does SSX-Connector give an "unexpected end of file" error? Read [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Common-issues#ssx-connector-unexpected-end-of-file-from-server)
