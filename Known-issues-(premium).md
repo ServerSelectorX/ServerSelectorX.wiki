@@ -1,4 +1,4 @@
-Note: there may be issues that are not (yet) listed here, especially just after a version has been released.
+There may be issues that are not (yet) listed here, especially just after a version has been released. If you find a bug, please contact me instead of/before adding it to this wiki page. It can be an issue with your configuration or server.
 
 # 2.0.0-rc5 [unreleased]
 * None yet!
