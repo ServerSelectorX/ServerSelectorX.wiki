@@ -1,9 +1,13 @@
-You must use item names that are listed in the links below:
-* New version: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
-* Legacy version: http://docs.codelanx.com/Bukkit/1.8/org/bukkit/Material.html
-
-New version = Free-3.4.0+ or Premium-2.0.0+
-Legacy version = Free-3.1.1 or Premium-1.4.4
+| ServerSelectorX version                           | Minecraft version | Link                                                            |
+|---------------------------------------------------|-------------------|-----------------------------------------------------------------|
+| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-legacy | 1.8               | https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html  |
+| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-legacy | 1.9               | https://helpch.at/docs/1.9/index.html?org/bukkit/Material.html  |
+| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-legacy | 1.10              | https://helpch.at/docs/1.10/index.html?org/bukkit/Material.html |
+| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-legacy | 1.11              | https://helpch.at/docs/1.11/index.html?org/bukkit/Material.html |
+| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-legacy | 1.12              | https://helpch.at/docs/1.12/index.html?org/bukkit/Material.html |
+| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-legacy | 1.13              | https://helpch.at/docs/1.12/index.html?org/bukkit/Material.html |
+| Premium 2.0.0-rc5                                 | 1.13              | https://helpch.at/docs/1.13/index.html?org/bukkit/Material.html |
+| Free 3.4.0 / Premium 1.4.4 / Premium-2.0.0-legacy | 1.14              | https://helpch.at/docs/1.14/index.html?org/bukkit/Material.html |
 
 ## Player heads
 * Head of the player that the item is visible to: `head:auto`
