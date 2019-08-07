@@ -91,3 +91,7 @@ Copy an existing item. An item looks like this:
   offline:
     ...
 ```
+## Only opped players get the server selector
+* Premium only: Are permissions enabled? If so, you'll need to give your players the proper permission.
+* Premium only: Is `clear-inv` turned on, and are you using a version older than 2.0.0-rc4 or 2.0.0-rc4.1-legacy? There is a bug with this feature that it clears the players inventory after giving the server selector. Opped players have the bypass permission and keep their items. Disable `clear-inv` for now.
+* Remove all other plugins and try again. Some plugins clear the player's inventory on join. The inventory might not be cleared for opped players if the plugin has a bypass permission.
