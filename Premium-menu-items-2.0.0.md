@@ -1,0 +1,1 @@
+go here: https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-menu-config-2.0.0
