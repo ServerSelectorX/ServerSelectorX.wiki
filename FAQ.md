@@ -39,35 +39,30 @@ menu:
     item: STAINED_GLASS_PANE
     data: 15
     name: ' '
-    lore: []
 1:
   action: none
   online:
     item: STAINED_GLASS_PANE
     data: 0
     name: ' '
-    lore: []
 3:
   action: none
   online:
     item: STAINED_GLASS_PANE
     data: 0
     name: ' '
-    lore: []
 5:
   action: none
   online:
     item: STAINED_GLASS_PANE
     data: 0
     name: ' '
-    lore: []
 7:
   action: none
   online:
     item: STAINED_GLASS_PANE
     data: 0
     name: ' '
-    lore: []
 ```
 ## Add a new item
 Copy an existing item. An item looks like this:
