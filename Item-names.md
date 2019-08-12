@@ -1,3 +1,4 @@
+Click on the link for your Minecraft and ServerSelectorX version for a list of item names. Make sure to enter them in the config fully capitalized.
 | ServerSelectorX version | Minecraft version | Link |
 |---------------------------------------------------|-------------------|-----------------------------------------------------------------|
 | Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-legacy | 1.8 | https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html |
