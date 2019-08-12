@@ -12,3 +12,9 @@
 ## Player heads
 * Head of the player that the item is visible to: `head:auto`
 * Head of a different player: `head:PlayerName`. For Premium v2.0.0 on 1.14+, use a UUID instead of a username.
+## Colors
+To use colored items in Minecraft 1.7-1.13,  use data values. For example, for blue stained glass panes do
+```yaml
+item: STAINED_GLASS_PANE
+data: 11
+```
