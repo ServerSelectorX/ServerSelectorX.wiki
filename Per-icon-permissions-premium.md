@@ -23,7 +23,7 @@ For example:
       item: DIAMOND
       name: 'VIP Server'
       lore:
-       - 'You do not have permission to go to the VIP server'```
+       - 'You do not have permission to go to the VIP server'
 ```
 
 If you want to completely hide the item from players without the permission, set the item to NONE:
