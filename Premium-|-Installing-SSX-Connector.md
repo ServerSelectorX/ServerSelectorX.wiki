@@ -16,7 +16,7 @@ After installing SSX-Connector on all servers that it needs to be installed in, 
 In the config.yml file you should also enter the key for this server, as you have configured it in servers.yml.
 
 ## Testing
-Use `/ssx reload` and `/ssxc reload` to reload configuration files for ServerSelectorX and SSX-Connector respectively. You should see no console messages from SSX-Connector, and you should see messages from ServerSelectorX that it is receiving data from all your servers (assuming that `log-pinger` is still set to true in global.yml`).
+Use `/ssx reload` and `/ssxc reload` to reload configuration files for ServerSelectorX and SSX-Connector respectively. You should see no console messages from SSX-Connector, and you should see messages from ServerSelectorX that it is receiving data from all your servers (assuming that `log-pinger` is still set to true in global.yml).
 
 ## Installing addons for more placeholders
 This is optional, but highly recommended. ServerSelectorX-Premium can integrate with many plugins on your server to provide information such as game status for a skywars plugin.
