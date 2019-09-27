@@ -1,4 +1,4 @@
-* This guide is for ServerSelectorX-Premium 1.4.4/2.0.0 with ServerSelectorX-Connector 1.3.x. It may be inaccurate for older or newer versions. 
+* This guide is for ServerSelectorX-Premium 1.4.4/2.0.0-rc*(-legacy) with ServerSelectorX-Connector 1.3.x. It may be inaccurate for older or newer versions. 
 * Video walkthrough (no commentary): https://www.youtube.com/watch?v=b1XiVWF0j64
 * [Diagram](https://i.imgur.com/6DRYTlA.png)
 
@@ -24,7 +24,9 @@ This is optional, but highly recommended. ServerSelectorX-Premium can integrate 
 Please see [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation) wiki page.
 
 ## Additional notes and troubleshooting tips
-* If you are using shared hosting (where you get access to a control panel) you need to ask your server host for an extra port, which they should give you for free. 
+* The port you are using must not be used by anything else. Don't use your Minecraft server port.
+* In the connector config file, enter the SSX port, not the Minecraft server port
+* If you are using shared hosting (where you get access to a control panel only) you need to ask your server host for an extra port on every server with ServerSelectorX. SSX-Connector does not require a port, since it only connects to a port.
 * If you are using Pterodactyl panel, see [this wiki article](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)
 * If you are using ServerSelectorX on more than one server and need more explanation than this wiki page, click [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)
 * Does SSX-Connector give an "unexpected end of file" error? Read [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Common-issues#ssx-connector-unexpected-end-of-file-from-server)
