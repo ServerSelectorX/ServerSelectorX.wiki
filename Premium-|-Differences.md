@@ -1,3 +1,5 @@
+The Premium version contains all [free version features](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Features) and..
+
 # Server pinging
 The free version uses an external API to ping servers for server status, online players, and the motd. It does every server sequentially. The requests take time and it needs to wait in between requests to avoid overloading the API. 
 
