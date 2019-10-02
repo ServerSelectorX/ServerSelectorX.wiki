@@ -1,6 +1,6 @@
 * PlaceholderAPI support
 * Multiple menus (also menus in menus)
-* Server selector item(s) customizable
+* Server selector item(s) type, name, lore, slot customizable
 * Command to open server selector(s)
 * Disable players from dropping or moving the item
 * Show online players in the server selector
