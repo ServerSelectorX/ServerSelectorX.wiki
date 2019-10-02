@@ -91,9 +91,8 @@ Copy an existing item. An item looks like this:
 ```
 
 ## Only opped players get the server selector
-* Premium only: Are permissions enabled? If so, you'll need to give your players the proper permission.
-* Premium only: Is `clear-inv` turned on, and are you using a version older than 2.0.0-rc4 or 2.0.0-rc4.1-legacy? There is a bug with this feature that it clears the players inventory after giving the server selector. Opped players have the bypass permission and keep their items. Disable `clear-inv` for now.
-* Remove all other plugins and try again. Some plugins clear the player's inventory on join. The inventory might not be cleared for opped players if the plugin has a bypass permission.
+* Premium: Are permissions enabled? If so, you'll need to give your players the proper permission.
+* See [https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ#item-is-not-added-to-the-players-inventory](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ#item-is-not-added-to-the-players-inventory)
 
 ## Items do nothing when clicked and can be dragged out of the inventory
 * If you're using the free version, update to 3.3.0+
