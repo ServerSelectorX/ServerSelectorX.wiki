@@ -1,24 +1,42 @@
 # Server pinging
-The free version uses an external API to ping servers for server status, online players, and the motd. It does every server sequentially. The requests take time and it needs to wait in between requests to avoid overloading the API. The premium version works locally. It uses a connector plugin on all servers to send data directly to ServerSelectorX. All servers send data on a configurable interval to ServerSelectorX at the same time, so it stays fast even if you have a lot of servers. Because it is a plugin, it can send more information than the vanilla query provides. For example, it can send placeholderapi placeholders, the status of a bedwars game or a pvp leaderboard. The menu even updates while it is open. The interval is configurable, by default every 4 seconds, fastest possible every second.
+The free version uses an external API to ping servers for server status, online players, and the motd. It does every server sequentially. The requests take time and it needs to wait in between requests to avoid overloading the API. 
 
-# Other features (I'll write detailed explanations for everything soon)
-* No longer depends on an external server (api.minetools.eu) for getting server data, uses a connector plugin to get data from servers
-* Addon support - You can add custom placeholders using addons. This also means integration with game plugins to show game status (e.g. "Waiting for players" or "In deathmatch"). Addons: https://github.com/ServerSelectorX/Connector-Addons
-* Placeholders are updated every second, even while the menu is open.
-* Supports multiple actions
-* Configuration synchronisation between servers (2.0.0+)
-* Different teleportation message if server is offline
-* Many more actions, such as: console command, speed effect, invisibility effect, player hider
-* Option to give players speed or invisibility on join
-* Menu item for showing and hiding players
-* Added an option to make items glow (enchanted but without enchantments)
-* Fixed bug where players are able to take items out of the menu in some rare cases
-* 100% compatible with 1.7.10 - 1.12.2
-* Can run on older versions of java (free version requires Java 7u111+ or 8u101+)
-* Option to hide flags (hides useless text such as "x attack damage" for swords)
-* {player} placeholder to show player name
-* Web API to get server status (for developers)
-* Added permission to /ssx reload
-* Permissions per icon/server in the selector
-* Configuration files are now stored in memory instead of loading from disk every time they are accessed. This means that you need to do /ssx reload when modifying files now.
-* More advanced dynamic sections: instead of only being able to change the item based on motd, you can now change the item based on any placeholder.
+The premium version **works locally**. It uses a connector plugin on all servers to send data directly to ServerSelectorX. All servers send data on a configurable interval to ServerSelectorX at the same time, so it stays fast even if you have a lot of servers. The interval is configurable, by default every 4 seconds, **fastest possible every second**.
+
+Because it is a plugin, it can send **more information than the vanilla query provides**. For example, it can send PlaceholderAPI placeholders, the status of a bedwars game or a pvp leaderboard. The **menu updates while it is open**. 
+
+[Addon support](https://github.com/ServerSelectorX/Connector-Addons) - You can add custom placeholders using addons. This also means integration with game plugins to show game status (e.g. "Waiting for players" or "In deathmatch").
+
+# Actions
+* More [built-in actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-actions)
+* API to register more actions
+* Specify multiply actions
+* Add a hotbar item that runs a custom action instead of opening a menu
+* Run different actions for each section (online, offline, dynamic sections)
+
+# Configuration synchronisation
+The premium version can retrieve configuration files from other servers, so you don't have to update every config file manually every time you make a change.
+
+# Effects
+* Actions for speed, invisibility and a player hider
+* Options to set the above on join
+
+# Items
+* Enchanted items
+* Hide flags (hides text such as "x attack damage" for swords)
+
+# Version compatibility
+* Same Minecraft version compatibility as the free version, basically any version you'd want: 1.7.10, 1.8.x, 1.9.x, 1.10.x, 1.11.x, 1.12.x, 1.13.x, 1.14.x
+* Can run on older versions of Java (free version requires Java 8u101+). It won't run on versions lower than JRE8 though.
+
+# Developer APIs
+* Web API to get server status and placeholders
+* Java API to get server status and placeholders (coming soon)
+* Java Addon API for SSX-Connector
+* Java API to add custom actions
+
+# Permissions
+Set permissions for menus, or even individual icons. You can also change the item type, name, lore, etc. based on whether the player has a permission.
+
+# Dynamic items
+You can change the item (type, name, lore, enchanted, actions) based on permissions or any server placeholder!
