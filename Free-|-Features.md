@@ -1,5 +1,5 @@
 * PlaceholderAPI support
-* Multiple menus
+* Multiple menus (also menus in menus)
 * Server selector item(s) customizable
 * Command to open server selector(s)
 * Disable players from dropping or moving the item
