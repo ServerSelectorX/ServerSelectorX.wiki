@@ -17,19 +17,14 @@ rows: 1
 menu:
 -1:
   item: BLACK_STAINED_GLASS_PANE
-  name: ' '
 1:
   item: WHITE_STAINED_GLASS_PANE
-  name: ' '
 3:
   item: WHITE_STAINED_GLASS_PANE
-  name: ' '
 5:
   item: WHITE_STAINED_GLASS_PANE
-  name: ' '
 7:
   item: WHITE_STAINED_GLASS_PANE
-  name: ' '
 ```
 Example for free 3.3.1 on Minecraft 1.8.8
 ```yml
