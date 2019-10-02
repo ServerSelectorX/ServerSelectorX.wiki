@@ -1,17 +1,20 @@
 There may be issues that are not (yet) listed here, especially just after a version has been released. If you find a bug, please contact me instead of/before adding it to this wiki page. It can be an issue with your configuration or server.
 
-# 2.0.0-rc5 [unreleased]
+# 2.0.0 [unreleased]
 * None yet!
 
-# 2.0.0-rc5-legacy [unreleased]
+# 2.0.0-legacy [unreleased]
 * None yet!
 
 # 2.0.0-rc4
 * You can't use player heads with custom player names (head:Derkades won't work, but head:auto will)
+* dynamic sections are broken
 
 # 2.0.0-rc4-legacy
 * The `open-on-join` option can't be used. If set to a menu, the player may be kicked on join and other plugins that make use of menus may stop working. 
 * `clear-inv` doesn't work
+* enchanted items may not work (unconfirmed bug)
+* dynamic sections are broken
 
 # 2.0.0-rc3 [unsupported]
 * You can't use player heads with custom player names (head:Derkades won't work, but head:auto will)
