@@ -127,3 +127,9 @@ This error appears when:
 * ServerSelectorX is still starting or has shut down during communication (you may see the error appear once or twice when stopping, starting, restarting or reloading the server)
 * You accidentally entered the Minecraft port instead of the ServerSelectorX port in your SSX-Connector config file. ServerSelectorX runs on its own port!
 * A Minecraft server is running on the port used by ServerSelectorX. Did you use a free port for ServerSelectorX? When using Pterodactyl Panel, make sure that the ServerSelectorX port is not set to primary in the allocations tab.
+
+## Item is not added to the player's inventory
+- Make sure that the item name is valid
+- Check that giving the item on join is enabled
+- If you're using Premium-2.0.0-rc3, Premium-2.0.0-rc3-legacy or Premium-rc4-legacy, `clear-inv` must be disabled in `global.yml` because of a bug.
+- Another plugin might be clearing the player's inventory after ServerSelectorX has added the item. Some plugins do this depending on a permission, which is why sometimes only opped or non-opped players get the server selector. Disable the option for any plugins that do this. If it still doesn't work, remove all plugins one by one until it does. Keep in mind that plugins may have this behavior when they don't say they do, and even if it is disabled in the config (because of a bug).
