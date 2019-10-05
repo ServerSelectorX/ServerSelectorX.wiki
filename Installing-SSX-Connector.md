@@ -14,6 +14,7 @@ Use `/ssx reload` and `/ssxc reload` to reload configuration files for ServerSel
 
 ## Installing addons for more placeholders
 Currently there are no addons available for this version.
+
 ~~This is optional, but highly recommended. ServerSelectorX-Premium can integrate with many plugins on your server to provide information such as game status for a skywars plugin. Please see [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation) wiki page.~~
 
 ## Additional notes and troubleshooting tips
