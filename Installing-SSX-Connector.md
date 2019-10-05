@@ -13,9 +13,8 @@ After installing SSX-Connector on all servers that it needs to be installed in, 
 Use `/ssx reload` and `/ssxc reload` to reload configuration files for ServerSelectorX and SSX-Connector respectively. You should see no console messages from SSX-Connector, and you should see messages from ServerSelectorX that it is receiving data from all your servers (assuming that `log-pinger` is still set to true in global.yml).
 
 ## Installing addons for more placeholders
-This is optional, but highly recommended. ServerSelectorX-Premium can integrate with many plugins on your server to provide information such as game status for a skywars plugin.
-
-Please see [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation) wiki page.
+Currently there are no addons available for this version.
+~~This is optional, but highly recommended. ServerSelectorX-Premium can integrate with many plugins on your server to provide information such as game status for a skywars plugin. Please see [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation) wiki page.~~
 
 ## Additional notes and troubleshooting tips
 * The port you are using must not be used by anything else. Don't use your Minecraft server port.
