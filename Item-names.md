@@ -2,14 +2,14 @@ Click on the link for your Minecraft and ServerSelectorX version for a list of i
 
 | ServerSelectorX version | Minecraft version | Link |
 |---------------------------------------------------|-------------------|-----------------------------------------------------------------|
-| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-rc*-legacy | 1.8 | https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html |
-| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-rc*-legacy | 1.9 | https://helpch.at/docs/1.9/index.html?org/bukkit/Material.html |
-| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-rc*-legacy | 1.10 | https://helpch.at/docs/1.10/index.html?org/bukkit/Material.html |
-| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-rc*-legacy | 1.11 | https://helpch.at/docs/1.11/index.html?org/bukkit/Material.html |
-| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-rc*-legacy | 1.12 | https://helpch.at/docs/1.12/index.html?org/bukkit/Material.html |
+| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-rc*-legacy / Premium-2.0.0-beta-legacy | 1.8 | https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html |
+| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-rc*-legacy / Premium-2.0.0-beta-legacy | 1.9 | https://helpch.at/docs/1.9/index.html?org/bukkit/Material.html |
+| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-rc*-legacy / Premium-2.0.0-beta-legacy | 1.10 | https://helpch.at/docs/1.10/index.html?org/bukkit/Material.html |
+| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-rc*-legacy / Premium-2.0.0-beta-legacy | 1.11 | https://helpch.at/docs/1.11/index.html?org/bukkit/Material.html |
+| Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-rc*-legacy / Premium-2.0.0-beta-legacy | 1.12 | https://helpch.at/docs/1.12/index.html?org/bukkit/Material.html |
 | Free 3.3.1 / Premium 1.4.4 / Premium-2.0.0-rc*-legacy | 1.13 | https://helpch.at/docs/1.12/index.html?org/bukkit/Material.html |
-| Premium 2.0.0 (non rc!) | 1.13 | https://helpch.at/docs/1.13/index.html?org/bukkit/Material.html |
-| Free 3.4.0 / Premium 2.0.0-rc* | 1.14 | https://helpch.at/docs/1.14/index.html?org/bukkit/Material.html |
+| Premium 2.0.0-beta (non rc!) | 1.13 | https://helpch.at/docs/1.13/index.html?org/bukkit/Material.html |
+| Free 3.4.0 / Premium 2.0.0-rc* / Premium 2.0.0-beta | 1.14 | https://helpch.at/docs/1.14/index.html?org/bukkit/Material.html |
 
 ## Player heads
 * Head of the player that the item is visible to: `head:auto`
