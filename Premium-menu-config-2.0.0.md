@@ -1,4 +1,4 @@
-** Only use for v2 release candidate versions! For example Premium-v2.0.0-rc4 **
+**Only use for v2 release candidate versions! For example Premium-v2.0.0-rc4**
 
 Data types:
 * Integer:
