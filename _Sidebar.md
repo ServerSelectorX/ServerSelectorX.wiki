@@ -20,17 +20,21 @@
 [Upgrading from free](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Updating-from-free)<br>
 
 ### Installing SSX-Connector
-[Installing SSX-Connector](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installing-SSX-Connector)<br>
+[Installing SSX-Connector v1.3](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installing-SSX-Connector)<br>
+[Installing SSX-Connector v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector)<br>
 [SSX-Connector for Sponge](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Sponge-connector)<br>
 [Installing addons](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation)<br>
 [SSX-Connector with Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)<br>
 [SSX in multiple servers](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)<br>
 
 ### Menu configuration
-[Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-actions)<br>
-[Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)<br>
+[Actions v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-actions)<br>
+[Actions v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions-v2)<br>
+[Items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2)<br>
+[Menu items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)<br>
+[Menu items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2)<br>
 [Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
-[Icon permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)
+[Icon permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)<br>
 
 ### Advanced
 [Config sync](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync)<br>
