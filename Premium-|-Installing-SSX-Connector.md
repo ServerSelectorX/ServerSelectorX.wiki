@@ -1,6 +1,7 @@
 * This guide is for ServerSelectorX-Premium 1.4.4/2.0.0-rc*(-legacy) with ServerSelectorX-Connector 1.3.x. It may be inaccurate for older or newer versions. 
 * Video walkthrough (no commentary): https://www.youtube.com/watch?v=b1XiVWF0j64
 * [Diagram](https://i.imgur.com/6DRYTlA.png)
+* For installation instructions for v2.0.0-beta(-legacy) go [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector)
 
 ## Introduction
 To send players to a server when they click on an item, ServerSelectorX uses BungeeCord. BungeeCord does not provide advanced server information. To get detailed server status and information, ServerSelectorX uses the 'SSX-Connector' plugin. This plugin should be installed on all servers that players can teleport to using a menu. For example, if you have ServerSelectorX installed in your hub server with options to go to a survival and pvp server, SSX-Connector should be installed in the survival and pvp server.
