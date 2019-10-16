@@ -9,3 +9,23 @@ An item section can contain the following options:
 | `enchanted` | optional | `false` | Add an unbreaking enchantment to the item
 | `hide-flags` | optional | `false` | Hide item info such as attack damage and enchantments
 | `amount` | optional | `1` | Number of items in the slot. Value 1-64.
+
+# Examples
+Gray stained glass pane with no title or description
+```yaml
+material: GRAY_STAINED_GLASS_PANE
+```
+Grass block with custom title and description
+```yaml
+material: GRASS_BLOCK
+title: '&aColored title'
+lore:
+ - 'Lore with &6colors &rand'
+ - 'multiple lines!'
+```
+Enchanted sword, without showing attack damage
+```yaml
+material: IRON_SWORD
+enchanted: true
+hide-flags: true
+```
