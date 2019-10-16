@@ -28,7 +28,6 @@
 
 ### Menu configuration
 [Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-actions)<br>
-[Menu config](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-menu-config-2.0.0)<br>
 [Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)<br>
 [Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
 [Icon permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)
