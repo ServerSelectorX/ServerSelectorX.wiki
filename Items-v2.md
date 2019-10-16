@@ -1,4 +1,4 @@
-An item section can contain the following options:
+Items sections are universal across the plugin. Whether an item is in the hotbar or in a menu, the configuration is the same. An item section can contain the following options:
 
 | Name | Required? | Default value | Description
 | ---- | --------- | ------------- | -----------
