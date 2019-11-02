@@ -32,7 +32,8 @@
 [Items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2)<br>
 [Menu items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)<br>
 [Menu items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2)<br>
-[Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
+[Dynamic items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
+[Dynamic items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
 [Icon permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)<br>
 
 ### Advanced
