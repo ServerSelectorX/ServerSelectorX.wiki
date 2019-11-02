@@ -1,3 +1,8 @@
+What is the password option?
+* The password is required for all API requests
+* Setting a password is not necessary if your server is secured properly.
+* If you own a small server and you can't be bothered to set up a proper firewall, setting a password is a good solution to at least make it a lot harder for others to send API requests to ServerSelectorX. In any case, it is not possible for someone to destroy your server by hacking ServerSelectorX.
+
 How secure is the connector communication?
 * Not secure. The traffic is unencrypted (plain HTTP).
 * The keys should not be trusted for authentication. They can be easily obtained by getting the server.yml file (which can be done without a key). Because keys are basically pointless, the newer versions use server names because it's easier to configure.
