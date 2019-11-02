@@ -4,13 +4,13 @@
 To send players to a server when they click on an item, ServerSelectorX uses BungeeCord. BungeeCord does not provide advanced server information. To get detailed server status and information, ServerSelectorX uses the 'SSX-Connector' plugin. This plugin should be installed on all servers that players can teleport to using a menu. For example, if you have ServerSelectorX installed in your hub server with options to go to a survival and pvp server, SSX-Connector should be installed in the survival and pvp server.
 
 ## Configuring ServerSelectorX
-To receive data from SSX-Connector, ServerSelectorX needs a port for the network requests to go over. This port can be any port between 1024 and 65536, as long as it is not used by another application. That means that you cannot enter your Minecraft server port. Configure the port in ssx.yml. (config.yml for version 1.4.4)
+To receive data from SSX-Connector, ServerSelectorX needs a port for the network requests to go over. This port can be any port between 1024 and 65535, as long as it is not used by another application. That means that you cannot enter your Minecraft server port. Configure the port in ssx.yml. Use `/ssx reload` to reload the configuration file.
 
 ## Configuring SSX-Connector
-After installing SSX-Connector on all servers that it needs to be installed in, it needs to be configured to send data to your ServerSelectorX instance. Enter the address(es) of your ServerSelectorX instance(s) in config.yml. An address is an ip address, followed by a colon, followed by a port number. The ip address is the ip address of the server that it's installed in, the port is the port number that you have entered in ssx.yml.
+After installing SSX-Connector on all servers that it needs to be installed in, it needs to be configured to send data to your ServerSelectorX instance(s). Enter the address(es) of your ServerSelectorX instance(s) in config.yml. An address is an ip address, followed by a colon, followed by a port number (e.g. `127.0.0.1:9782`). The ip address is the ip address of the server that it's installed in, the port is the port number that you have entered in ssx.yml. Use `/ssxc reload` to reload the configuration file.
 
 ## Testing
-Use `/ssx reload` and `/ssxc reload` to reload configuration files for ServerSelectorX and SSX-Connector respectively. You should see no console messages from SSX-Connector, and you should see messages from ServerSelectorX that it is receiving data from all your servers (assuming that `log-pinger` is still set to true in global.yml).
+Check that SSX-Connector is sending data to ServerSelectorX using the `/ssxc status` command.
 
 ## Installing addons for more placeholders
 Addons provide more placeholders, mainly placeholders from other plugins. You should only install addons you'll actually use and remove addons if you no longer use them, to reduce performance impact.
