@@ -10,7 +10,7 @@ A simple item contains the standard [item options](https://github.com/ServerSele
   actions:
    - close
 ```
-Simple items support [item permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions-v2).
+Simple items support [item permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium).
 
 # Advanced
 Advanced items are divided into sections. The two required sections are `online:` and `offline:`. In addition, for advanced items you need to specify which server to use for placeholders and server status with the `connector` option. For example:
@@ -30,4 +30,4 @@ Advanced items are divided into sections. The two required sections are `online:
     material: WOODEN_SWORD
     title: '&cKitPvP Server'
 ```
-Advanced items support [item permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions-v2). As well as [dynamic sections](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Dynamic-sections-v2)
+Advanced items support [item permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium) as well as [dynamic sections](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Dynamic-sections-v2).
