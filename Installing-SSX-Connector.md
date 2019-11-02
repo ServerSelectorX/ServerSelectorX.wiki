@@ -10,7 +10,7 @@ To receive data from SSX-Connector, ServerSelectorX needs a port for the network
 After installing SSX-Connector on all servers that it needs to be installed in, it needs to be configured to send data to your ServerSelectorX instance(s). Enter the address(es) of your ServerSelectorX instance(s) in config.yml. An address is an ip address, followed by a colon, followed by a port number (e.g. `127.0.0.1:9782`). The ip address is the ip address of the server that it's installed in, the port is the port number that you have entered in ssx.yml. Use `/ssxc reload` to reload the configuration file.
 
 ## Testing
-Check that SSX-Connector is sending data to ServerSelectorX using the `/ssxc status` command.
+Check that SSX-Connector is sending data to ServerSelectorX using the `/ssxc status` command. If it doesn't work, check the troubleshooting steps [below](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector#additional-notes-and-troubleshooting-tips)
 
 ## Installing addons for more placeholders
 Addons provide more placeholders, mainly placeholders from other plugins. You should only install addons you'll actually use and remove addons if you no longer use them, to reduce performance impact.
