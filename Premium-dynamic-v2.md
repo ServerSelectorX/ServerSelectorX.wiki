@@ -1,0 +1,74 @@
+You can change the item based on any placeholder. For example, you can change the item based on the {motd} placeholder, like this:
+```yaml
+online:
+  item: IRON_SWORD
+  ..
+offline:
+  item: WOOD_SWORD
+  ..
+dynamic:
+  'motd:Something':
+    item: DIAMOND_SWORD
+    ..
+```
+* When the server motd is "Something" and the server is online, the item will be a diamond sword
+* When the server motd is not "Something" and the server is online, the item will be an iron sword
+* When the server is offline, the item will be a wooden sword
+
+# Player specific placeholders
+Player specific placeholders are placeholders that have a different value for each player. Global placeholders are the same for every player. Dynamic works for both:
+```yaml
+"whitelist:true": # If the global placeholder {whitelist} is true
+  item: STONE
+  name: "Whitelist is on!"
+
+"player-whitelisted:true": # If the player-specific placeholder {player-whitelisted} is true
+  item: STONE
+  name: "You are whitelisted!"
+```
+
+# Comparing numbers
+When the placeholder values are numbers you can use different comparison modes. For example, to change the wool color based on the number of players online:
+```yaml
+dynamic:
+
+  "online:18":
+    mode: more # Change item to red wool if there are more than 18 players online
+    item: RED_WOOL
+    name: 'KitPvP server'
+
+  "online:15":
+    mode: more # Change item to orange wool if there are more than 15 players online
+    item: ORANGE_WOOL
+    name: 'KitPvP server'
+
+online:
+  item: GREEN_WOOL
+  name: 'KitPvP server'
+```
+
+# Bedwars game state example
+In this example the bedwars addon is used. Make sure you install the correct SSX-Connector addon depending on which game plugin you are using. This example only works on 1.14 (change the item names if you're using an older version). 
+```yaml
+dynamic:
+  "bw-state:Waiting":
+    item: GREEN_WOOL
+    name: 'Bedwars'
+    enchanted: true
+    lore: ['Click to join!']
+
+  "bw-state:Playing":
+    item: RED_WOOL
+    name: 'Bedwars'
+    lore: ['You can't join right now, a game is in progress']
+
+online: #fallback for when bw-state is neither Waiting nor Playing
+  item: GREEN_WOOL
+  name: 'Bedwars'
+  lore: ['The server is online']
+
+offline:
+  item: RED_WOOL
+  name: 'Bedwars'
+  lore: ['The server is offline']
+```
