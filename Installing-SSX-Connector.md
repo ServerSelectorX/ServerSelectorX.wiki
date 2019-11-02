@@ -13,9 +13,14 @@ After installing SSX-Connector on all servers that it needs to be installed in, 
 Use `/ssx reload` and `/ssxc reload` to reload configuration files for ServerSelectorX and SSX-Connector respectively. You should see no console messages from SSX-Connector, and you should see messages from ServerSelectorX that it is receiving data from all your servers (assuming that `log-pinger` is still set to true in global.yml).
 
 ## Installing addons for more placeholders
-Currently there are no addons available for this version.
+Addons provide more placeholders, mainly placeholders from other plugins. You should only install addons you'll actually use and remove addons if you no longer use them, to reduce performance impact.
 
-~~This is optional, but highly recommended. ServerSelectorX-Premium can integrate with many plugins on your server to provide information such as game status for a skywars plugin. Please see [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation) wiki page.~~
+1. Download the [latest addons archive](https://github.com/ServerSelectorX/Connector-Addons/archive/v2.zip)
+2. Addons consist of a `.class` file and optionally a `.yml` file. Most addons in this zip file also include a `.java` file, so you can review the source code and make edits if you like. The `README.md` file contains information on how to write an addon.
+3. Look through the list of addons to see if you want to install any on your server. For those addons, drag the `.class` file, and `.yml` file if they have one, to the `plugins/SSX-Connector/addons` folder.
+4. Restart or reload the server
+5. Use `/ssxc addons` to check if the addons were installed successfully. Use `/ssxc placeholders <addon>` to see which placeholders the addon has added.
+6. Change configuration files for addons to your liking, and use `/ssxc reload` to reload.
 
 ## Additional notes and troubleshooting tips
 * The port you are using must not be used by anything else. Don't use your Minecraft server port.
