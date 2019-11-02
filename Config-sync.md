@@ -34,5 +34,6 @@ You may not want to sync all files. For example, if you have speed enabled in gl
 To disable items for a server, set `disable-items` to `true`. When items are disabled, it means that only the command will work to open the menu, even when an item is enabled for a menu. That way you can use the same menu file for your hub server and other servers, while only giving players in the hub server an item.
 
 # Additional notes
-* Don't forget to point your SSX-Connector instances to all ServerSelectorX instances! [Read more here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers).
-* If you are using pterodactyl, make sure to use the correct IP address, as described in the last paragraph of the [Using SSX-Connector with Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel) wiki page.
+* With ServerSelectorX on multiple servers, don't forget to point your SSX-Connector instances to all ServerSelectorX instances! [Read more here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers).
+* If you are using pterodactyl, make sure to use the correct IP address: `172.18.0.1`. Read more here: [Using SSX-Connector with Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel).
+* How often configuration files are synchronised depends on your ServerSelectorX version. In v2.0.0-rc*, configuration files are synced on server startup only. In v2.0.0+, they are synced on server startup and every hour.
