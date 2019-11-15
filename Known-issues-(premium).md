@@ -4,7 +4,7 @@ There may be issues that are not (yet) listed here, especially just after a vers
 * None yet. If you experience issues, make sure you are on the latest beta!
 
 # 2.0.0-beta-legacy
-* None yet. If you experience issues, make sure you are on the latest beta!
+* Enchanted items don't work (unconfirmed)
 
 # 2.0.0-rc4
 * You can't use player heads with custom player names (head:Derkades won't work, but head:auto will)
