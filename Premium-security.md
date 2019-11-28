@@ -1,5 +1,5 @@
 What is the password option?
-* The password is required for all API requests
+* The password is required for all API requests (which is why it's set to a default value, instead of being blank)
 * Setting a password is not necessary if your server is secured properly.
 * If you own a small server and you can't be bothered to set up a proper firewall, setting a password is a good solution to at least make it a lot harder for others to send API requests to ServerSelectorX. In any case, it is not possible for someone to destroy your server by hacking ServerSelectorX.
 
