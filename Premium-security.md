@@ -5,7 +5,7 @@ What is the password option?
 
 How secure is the connector communication?
 * Not secure. The traffic is unencrypted (plain HTTP).
-* The keys should not be trusted for authentication. They can be easily obtained by getting the server.yml file (which can be done without a key). Because keys are basically pointless, the newer versions use server names because it's easier to configure.
+* In older versions that still had keys, the keys should not be trusted for authentication. They can be easily obtained by getting the server.yml file (which can be done without a key). Because keys are basically pointless, the newer versions use server names because it's easier to configure.
 * The new password option introduced in v2 works for authentication, but hackers could still pretty easily intercept it by doing a MITM attack on the unencrypted traffic between the connector and ServerSelectorX.
 
 Is this bad?
