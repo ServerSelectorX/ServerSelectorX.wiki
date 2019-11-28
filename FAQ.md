@@ -1,6 +1,3 @@
-## Issues
-See [Common issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Common-issues)
-
 ## Teleport to spawn when going back to the hub server
 Use this plugin: https://www.spigotmc.org/resources/spawnx.46890/
 
@@ -127,3 +124,9 @@ This error appears when:
 - Check that giving the item on join is enabled
 - If you're using Premium-2.0.0-rc3, Premium-2.0.0-rc3-legacy or Premium-rc4-legacy, `clear-inv` must be disabled in `global.yml` because of a bug.
 - Another plugin might be clearing the player's inventory after ServerSelectorX has added the item. Some plugins do this depending on a permission, which is why sometimes only opped or non-opped players get the server selector. Disable the option for any plugins that do this. If it still doesn't work, remove all plugins one by one until it does. Keep in mind that plugins may have this behavior when they don't say they do, and even if it is disabled in the config (because of a bug).
+
+# MOTD placeholder in the premium version displays the motd in server.properties, not the one from my plugin
+Many plugins that claim to change the server more, don't actually don't this. They only modify the motd in the so called ServerListPingEvent, which is called when a player pings the server from the server list. It is not called by SSX-Connector, because it does not ping the server. You should probably be using an add-on specifically for your plugin: 
+* Connector 1.3: https://github.com/ServerSelectorX/Connector-Addons
+* Connector 2.0: https://github.com/ServerSelectorX/Connector-Addons/tree/v2
+* If no addon for your plugin is listed here, please request it.
