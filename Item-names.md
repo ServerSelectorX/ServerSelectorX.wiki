@@ -11,6 +11,8 @@ Click on the link for your Minecraft and ServerSelectorX version for a list of i
 | Premium 2.0.0-beta (non rc!) | **1.13** | https://helpch.at/docs/1.13/index.html?org/bukkit/Material.html |
 | Free 3.4.0 / Premium 2.0.0-rc* / Premium 2.0.0-beta | 1.14 | https://helpch.at/docs/1.14/index.html?org/bukkit/Material.html |
 
+If your SSX/Minecraft version combination is not listed here, you are probably using the wrong version of SSX for your Minecraft version.
+
 ## Player heads
 * Head of the player that the item is visible to: `head:auto`
 * Head of a different player: `head:PlayerName`. For Premium v2.0.0-beta on 1.13+, use a UUID instead of a username.
