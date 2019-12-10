@@ -34,11 +34,11 @@
 [Menu items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2)<br>
 [Dynamic items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
 [Dynamic items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
-[Icon permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)<br>
+[Icon permissions v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)<br>
 
 ### Advanced
 [Config sync v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync)<br>
-[Config sync v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)
+[Config sync v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
 [Connector without srv action](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Pinging-a-server-without-srv)<br>
 [Changelog](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Changelog)<br>
 [Connector changelog](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Connector-changelog)<br>
