@@ -23,7 +23,7 @@
 [Installing SSX-Connector v1.3](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installing-SSX-Connector)<br>
 [Installing SSX-Connector v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector)<br>
 [SSX-Connector for Sponge](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Sponge-connector)<br>
-[Installing addons (v2-rc)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation)<br>
+[Installing addons v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation)<br>
 [Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)<br>
 
 ### Menu configuration
@@ -37,7 +37,8 @@
 [Icon permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)<br>
 
 ### Advanced
-[Config sync](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync)<br>
+[Config sync v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync)<br>
+[Config sync v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)
 [Connector without srv action](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Pinging-a-server-without-srv)<br>
 [Changelog](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Changelog)<br>
 [Connector changelog](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Connector-changelog)<br>
