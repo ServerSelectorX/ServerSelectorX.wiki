@@ -3,7 +3,7 @@
 ## About
 When server pinging is turned on, ServerSelectorX will ping your servers for information such as whether it is online, the number of players online, and motd. It uses an external service (api.minetools.eu).
 
-With server pinging enabled, you will be able to use the `{online}`, `{max}`, `{motd}` and `{ping}` placeholders. It is required for the change-item-count option. Enabling server pinging will also mean that the plugin will use the online or offline section depending on whether your server is online or not, instead of always using the online section.
+With server pinging enabled, you will be able to use the `{online}`, `{max}`, `{motd}` and `{ping}` placeholders. It is required for the change-item-count option. Enabling server pinging will also mean that the plugin will use the online or offline section depending on whether your server is online or not.
 
 ## Configuration
 Set ping-server to true, and enter your server ip and port. This is the ip and port of the server that the item sends players to, not your bungeecord server. Please note that you cannot use localhost or an internal ip address here, because ServerSelectorX uses an external service to ping the servers. That also means that your servers need to be port forwarded. The [premium version](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium) uses a different way to get server information that can work locally.
