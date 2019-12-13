@@ -1,14 +1,14 @@
 You can change the item based on any placeholder. For example, you can change the item based on the {motd} placeholder, like this:
 ```yaml
 online:
-  item: IRON_SWORD
+  material: IRON_SWORD
   ..
 offline:
-  item: WOOD_SWORD
+  material: WOOD_SWORD
   ..
 dynamic:
   'motd:Something':
-    item: DIAMOND_SWORD
+    material: DIAMOND_SWORD
     ..
 ```
 * When the server motd is "Something" and the server is online, the item will be a diamond sword
@@ -19,11 +19,11 @@ dynamic:
 Player specific placeholders are placeholders that have a different value for each player. Global placeholders are the same for every player. Dynamic works for both:
 ```yaml
 "whitelist:true": # If the global placeholder {whitelist} is true
-  item: STONE
+  material: STONE
   name: "Whitelist is on!"
 
 "player-whitelisted:true": # If the player-specific placeholder {player-whitelisted} is true
-  item: STONE
+  material: STONE
   name: "You are whitelisted!"
 ```
 
@@ -34,12 +34,12 @@ dynamic:
 
   "online:18":
     mode: more # Change item to red wool if there are more than 18 players online
-    item: RED_WOOL
+    material: RED_WOOL
     name: 'KitPvP server'
 
   "online:15":
     mode: more # Change item to orange wool if there are more than 15 players online
-    item: ORANGE_WOOL
+    material: ORANGE_WOOL
     name: 'KitPvP server'
 
 online:
@@ -52,23 +52,23 @@ In this example the bedwars addon is used. Make sure you install the correct SSX
 ```yaml
 dynamic:
   "bw-state:Waiting":
-    item: GREEN_WOOL
+    material: GREEN_WOOL
     name: 'Bedwars'
     enchanted: true
     lore: ['Click to join!']
 
   "bw-state:Playing":
-    item: RED_WOOL
+    material: RED_WOOL
     name: 'Bedwars'
     lore: ['You can't join right now, a game is in progress']
 
 online: #fallback for when bw-state is neither Waiting nor Playing
-  item: GREEN_WOOL
+  material: GREEN_WOOL
   name: 'Bedwars'
   lore: ['The server is online']
 
 offline:
-  item: RED_WOOL
+  material: RED_WOOL
   name: 'Bedwars'
   lore: ['The server is offline']
 ```
