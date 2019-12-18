@@ -2,7 +2,7 @@
 Use this plugin: https://www.spigotmc.org/resources/spawnx.46890/
 
 ## "Nothing to pass through" in chat or teleporting when clicking the item
-Edit the WorldEdit config and set navigation wand item to -1.
+Edit the WorldEdit config and set navigation wand item to -1. You may need to do `/tool none` to unbind the tool from your item afterwards.
 
 ## Creating glass patterns
 By default, the config contains an item with the slot set to -1. That means that it will fill every slot that is not occupied by another item. If you want to, for example, create a checkerboard pattern with white and black stained glass, set the -1 item to one of the two colors, and add glass panes for the other color manually.
