@@ -120,10 +120,18 @@ This error appears when:
 * A Minecraft server is running on the port used by ServerSelectorX. Did you use a free port for ServerSelectorX? When using Pterodactyl Panel, make sure that the ServerSelectorX port is not set to primary in the allocations tab.
 
 ## Item is not added to the player's inventory
-- Make sure that the item name is valid
-- Check that giving the item on join is enabled
+- Is giving the item on join enabled?
+- Are you using the [correct item name](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names)?
 - If you're using Premium-2.0.0-rc3, Premium-2.0.0-rc3-legacy or Premium-rc4-legacy, `clear-inv` must be disabled in `global.yml` because of a bug.
 - Another plugin might be clearing the player's inventory after ServerSelectorX has added the item. Some plugins do this depending on a permission, which is why sometimes only opped or non-opped players get the server selector. Disable the option for any plugins that do this. If it still doesn't work, remove all plugins one by one until it does. Keep in mind that plugins may have this behavior when they don't say they do, and even if it is disabled in the config (because of a bug).
+
+If another plugin clears the player's inventory and you can't disable it, you can add a give delay (Premium v2+)
+In the item config file:
+```yaml
+give:
+  join: true
+  delay: 1 # Delay giving the item 1 tick
+```
 
 # MOTD placeholder in the premium version displays the motd in server.properties, not the one from my plugin
 Many plugins that claim to change the server more, don't actually don't this. They only modify the motd in the so called ServerListPingEvent, which is called when a player pings the server from the server list. It is not called by SSX-Connector, because it does not ping the server. You should probably be using an add-on specifically for your plugin: 
