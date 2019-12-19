@@ -28,21 +28,20 @@
 
 ### Configuration
 [Actions v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-actions)<br>
+[Menu items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)<br>
+[Dynamic items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
+[Icon permissions v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)<br>
+[Config sync v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync)<br>
+[Menus in multiple servers v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)<br>
+[Connector without srv v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Pinging-a-server-without-srv)<br>
+
 [Actions v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions-v2)<br>
 [Items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2)<br>
-[Menu items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)<br>
 [Menu items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2)<br>
-[Dynamic items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
 [Dynamic items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
-[Icon permissions v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)<br>
-
 [Commands v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Commands)<br>
-
-[Config sync v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync)<br>
 [Config sync v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
 
-[Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
-[Menus in multiple servers v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)<br>
-[Security](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-security)<br>
-[Connector without srv action v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Pinging-a-server-without-srv)<br>
 
+[Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
+[Security](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-security)<br>
