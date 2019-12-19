@@ -42,6 +42,5 @@
 [Commands v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Commands)<br>
 [Config sync v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
 
-
 [Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
 [Security](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-security)<br>
