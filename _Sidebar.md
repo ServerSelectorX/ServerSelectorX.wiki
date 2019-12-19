@@ -35,12 +35,12 @@
 [Menus in multiple servers v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)<br>
 [Connector without srv v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Pinging-a-server-without-srv)<br>
 
-[Actions v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions-v2)<br>
-[Items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2)<br>
-[Menu items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2)<br>
-[Dynamic items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
-[Commands v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Commands)<br>
-[Config sync v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
+[Actions v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions-v2)<br>
+[Items v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2)<br>
+[Menu items v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2)<br>
+[Dynamic items v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
+[Commands v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Commands)<br>
+[Config sync v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
 
 [Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
 [Security](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-security)<br>
