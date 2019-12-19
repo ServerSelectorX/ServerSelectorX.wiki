@@ -26,7 +26,7 @@
 [Installing addons v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation)<br>
 [Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)<br>
 
-### Menu configuration
+### Configuration
 [Actions v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-actions)<br>
 [Actions v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions-v2)<br>
 [Items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2)<br>
@@ -35,6 +35,8 @@
 [Dynamic items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
 [Dynamic items v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
 [Icon permissions v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)<br>
+
+[Commands v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Commands)<br>
 
 ### Advanced
 [Config sync v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync)<br>
