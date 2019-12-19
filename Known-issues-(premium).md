@@ -9,6 +9,7 @@ There may be issues that are not (yet) listed here, especially just after a vers
 # 2.0.0-rc4
 * You can't use player heads with custom player names (head:Derkades won't work, but head:auto will)
 * Dynamic sections are broken
+* Players can take items out of the menu in some cases
 
 # 2.0.0-rc4-legacy
 * The `open-on-join` option can't be used. If set to a menu, the player may be kicked on join and other plugins that make use of menus may stop working. 
@@ -16,25 +17,30 @@ There may be issues that are not (yet) listed here, especially just after a vers
 * dynamic sections are broken
 * enchanted items may not work (unconfirmed bug)
 * Right clicking with the item on a block may break the menu (unconfirmed bug)
+* Players can take items out of the menu in some cases
 
 # 2.0.0-rc3 [unsupported]
 * You can't use player heads with custom player names (head:Derkades won't work, but head:auto will)
 * The `open-on-join` option can't be used. If set to a menu, the player may be kicked on join and other plugins that make use of menus may stop working.
+* Players can take items out of the menu in some cases
 
 # 2.0.0-rc3-legacy [unsupported]
 * The `open-on-join` option can't be used. If set to a menu, the player may be kicked on join and other plugins that make use of menus may stop working. 
 * `clear-inv` doesn't work
+* Players can take items out of the menu in some cases
 
 # 2.0.0-rc2 [unsupported]
 * `enchanted` only works on some client and/or server versions
 * The `open-on-join` option can't be used. If set to a menu, the player may be kicked on join and other plugins that make use of menus may stop working.
 * `clear-inv` doesn't work
+* Players can take items out of the menu in some cases
 
 # 2.0.0-rc1 [unsupported]
 * `enchanted` only works on some client and/or server versions
 * Connector system does not work
 * The `open-on-join` option can't be used. If set to a menu, the player may be kicked on join and other plugins that make use of menus may stop working. 
 * `clear-inv` doesn't work
+* Players can take items out of the menu in some cases
 
 # 1.4.4
 * `cancel-click-event: true` prevents players from clicking on items half of the time (set it to false)
@@ -45,7 +51,8 @@ There may be issues that are not (yet) listed here, especially just after a vers
 * This version does not work on 1.14
 * `item-count` does not work for non-server items
 * Using placeholders in the hotbar item name breaks the server selector
-* Using head:auto or head:Player for the hotbar item breaks the server selector 
+* Using head:auto or head:Player for the hotbar item breaks the server selector
+* Players can take items out of the menu in some cases 
 
 # Older versions
 Older versions are not supported.
