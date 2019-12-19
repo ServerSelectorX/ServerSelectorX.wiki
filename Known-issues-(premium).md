@@ -19,23 +19,23 @@ There may be issues that are not (yet) listed here, especially just after a vers
 * Right clicking with the item on a block may break the menu (unconfirmed bug)
 * Players can take items out of the menu in some cases
 
-# 2.0.0-rc3 [unsupported]
+# 2.0.0-rc3
 * You can't use player heads with custom player names (head:Derkades won't work, but head:auto will)
 * The `open-on-join` option can't be used. If set to a menu, the player may be kicked on join and other plugins that make use of menus may stop working.
 * Players can take items out of the menu in some cases
 
-# 2.0.0-rc3-legacy [unsupported]
+# 2.0.0-rc3-legacy
 * The `open-on-join` option can't be used. If set to a menu, the player may be kicked on join and other plugins that make use of menus may stop working. 
 * `clear-inv` doesn't work
 * Players can take items out of the menu in some cases
 
-# 2.0.0-rc2 [unsupported]
+# 2.0.0-rc2
 * `enchanted` only works on some client and/or server versions
 * The `open-on-join` option can't be used. If set to a menu, the player may be kicked on join and other plugins that make use of menus may stop working.
 * `clear-inv` doesn't work
 * Players can take items out of the menu in some cases
 
-# 2.0.0-rc1 [unsupported]
+# 2.0.0-rc1
 * `enchanted` only works on some client and/or server versions
 * Connector system does not work
 * The `open-on-join` option can't be used. If set to a menu, the player may be kicked on join and other plugins that make use of menus may stop working. 
