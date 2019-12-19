@@ -55,4 +55,4 @@ There may be issues that are not (yet) listed here, especially just after a vers
 * Players can take items out of the menu in some cases 
 
 # Older versions
-Older versions are not supported.
+No idea. Why would you use them?
