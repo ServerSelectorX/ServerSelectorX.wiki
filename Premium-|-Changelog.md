@@ -1,11 +1,4 @@
-# 2.0.0 [in beta]
-- 1.14 support (a legacy version for 1.8-1.13 is available)
-- [Improved per-icon permissions system](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)
-- Redesigned config file
-- Enchantments that finally actually work
-- General performance and 'user friendliness' improvements.
-- Configuration file synchronization system
-- Support for per-player placeholders (not yet supported by SSX-Connector)
+This wiki page is outdated and does not contain newer versions. For newer versions go here: https://www.spigotmc.org/resources/serverselectorx-premium.63855/updates
 
 # 1.4.4
 - Fixed players being able to bypass plugins like worldguard and use items/open chests when they were not supposed to
