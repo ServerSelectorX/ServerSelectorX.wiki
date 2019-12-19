@@ -1,3 +1,6 @@
+# This wiki page is outdated and should not be used until it is updated
+
+
 # API
 GET request to `http://hostname:port/`. Returns a json object with all placeholders and more info about SSX.
 
