@@ -7,7 +7,7 @@ actions:
  - 'message:&aThis is a message'
  - 'consolecommand:say {player} clicked on an item'
  - 'close'
- - 'toggleinvis'
+ - 'togglehideothers'
 ```
 
 ## List of actions
