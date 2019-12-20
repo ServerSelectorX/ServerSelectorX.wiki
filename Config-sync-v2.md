@@ -4,7 +4,7 @@ Using config sync, ServerSelectorX can files and directories from other servers.
 Config sync is one way. That means there should be one 'master' server where you edit configuration files. The other servers ('slaves') pull configuration files from this master server.
 
 # Configuration
-To enable config sync, set `enabled` to true and set the address to the address of the 'master' ServerSelectorX instance. (so for example the ip address of the hub server and the port specified in `/Hub/plugins/ServerSelectorX/ssx.yml`)
+The configuration file is located in `plugins/ServerSelectorX/config/sync.yml`. To enable config sync, set `enabled` to true and set the address to the address of the 'master' ServerSelectorX instance. (so for example the ip address of the hub server and the port specified in `/Hub/plugins/ServerSelectorX/api.yml`)
 
 ## Choosing which files to sync
 Add all files you want to sync to the `files:` list, and directories where you want to sync all files to the `directories:` list. Examples:
