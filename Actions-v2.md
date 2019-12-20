@@ -21,7 +21,7 @@ playercommand | Command without prefix | Execute a command as the player | `play
 server | Server name from BungeeCord config | Teleport a player to a server | `server:skywars1`    
 teleport | Location `worldname!x!y!z!yaw!pitch` | Teleport player to a location | `teleport:world!0.5!65!0.5!180!0`
 togglehideothers | - | Toggle player hider | `togglehideothers`
-toggleeffect | Effect name (from effects.yml) | Toggle effect | `toggleinvis`
+toggleeffect | Effect name (from effects.yml) | Toggle effect | `toggleefect:SPEED`
 url | URL | Send clickable message to open URL in browser | `url:https://example.com`
 
        
