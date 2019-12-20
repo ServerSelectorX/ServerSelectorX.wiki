@@ -2,6 +2,7 @@
 [FAQ](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ)<br>
 [Config examples](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-examples)<br>
 [Item names](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names)<br>
+[Sound names](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sound-names)<br>
 [Creating a submenu or second menu](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Creating-a-second-menu-or-submenu)<br>
 
 # Free
