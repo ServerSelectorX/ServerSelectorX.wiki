@@ -1,0 +1,9 @@
+* latest: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
+* 1.14: https://helpch.at/docs/1.14/org/bukkit/potion/PotionEffectType.html
+* 1.13: https://helpch.at/docs/1.13.2/org/bukkit/potion/PotionEffectType.html
+* 1.12: https://helpch.at/docs/1.12.2/org/bukkit/potion/PotionEffectType.html
+* 1.11: https://helpch.at/docs/1.11.2/org/bukkit/potion/PotionEffectType.html
+* 1.10: https://helpch.at/docs/1.10.2/org/bukkit/potion/PotionEffectType.html
+* 1.9: https://helpch.at/docs/1.9.4/org/bukkit/potion/PotionEffectType.html
+* 1.8: https://helpch.at/docs/1.8.8/org/bukkit/potion/PotionEffectType.html
+* 1.7: https://helpch.at/docs/1.7.10/org/bukkit/potion/PotionEffectType.html
