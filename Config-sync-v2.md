@@ -10,7 +10,7 @@ The configuration file is located in `plugins/ServerSelectorX/config/sync.yml`. 
 Add all files you want to sync to the `files:` list, and directories where you want to sync all files to the `directories:` list. Examples:
 ```yaml
 files:
- - 'global.yml' # sync global.yml file
+ - 'config/effects.yml' # sync effects.yml file
  - 'menu/default.yml' # sync default.yml file in menu directory
  - 'item/default.yml' # sync default.yml file in item directory
  - '../../spigot.yml' # sync spigot.yml file
