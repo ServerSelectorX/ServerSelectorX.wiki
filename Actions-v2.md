@@ -21,7 +21,7 @@ openmenu | Menu name (file name without extension) | Open a menu | `openmenu:lob
 playercommand | Command without prefix | Execute a command as the player | `playercommand:home` 
 server | Server name from BungeeCord config | Teleport a player to a server | `server:skywars1`    
 teleport | Location `worldname!x!y!z!yaw!pitch` | Teleport player to a location | `teleport:world!0.5!65!0.5!180!0`
-toggleeffect | Effect name (from effects.yml) | Toggle effect | `toggleefect:SPEED`
+toggleeffect | Effect name (from effects.yml) | Toggle effect | `toggleeffect:SPEED`
 togglehideothers | - | Toggle player hider | `togglehideothers`
 url | URL | Send clickable message to open URL in browser | `url:https://example.com`
 
