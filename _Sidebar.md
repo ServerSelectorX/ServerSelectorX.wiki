@@ -42,6 +42,8 @@
 [Dynamic items v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
 [Commands v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Commands)<br>
 [Config sync v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
+[Effects v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects)<br>
+[Sounds v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sounds)<br>
 
 [Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
 [Security](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-security)<br>
