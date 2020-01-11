@@ -28,4 +28,4 @@ join:
 to the config which will give players speed III on join. Note that they won't get jump boost on join, but jump boosts is available to the `toggleeffect` action
 
 ## show-particles
-On 1.8+, particles can be disabled completely. This is the default. On 1.7.10, this is not yet supported. If you're using this on 1.7, set `show-particles` to true. It will show particles, but more transparent, like particles from beacon effects.
+On 1.8+, particles can be disabled completely. This is the default. On 1.7.10, this is not supported. If you're using this on 1.7, set `show-particles` to true. It will show particles, but more transparent, like particles from beacon effects.
