@@ -21,7 +21,7 @@ directories:
 ```
 
 # Additional notes
-* With ServerSelectorX on multiple servers, don't forget to point your SSX-Connector may require [some extra setup](https://github.com/ServerSelectorX/ServerSelectorX/wiki/ServerSelectorX-in-multiple-servers-v2).
+* With ServerSelectorX on multiple servers, don't forget to point your SSX-Connector may require [some extra setup](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menus-in-multiple-servers-premium).
 
 * If you are using pterodactyl, make sure to use the correct IP address: `172.18.0.1`. Read more here: [Using SSX-Connector with Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel).
 
