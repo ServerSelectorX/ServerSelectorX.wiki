@@ -44,7 +44,7 @@
 [Config sync v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
 [Effects v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects)<br>
 [Sounds v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sounds)<br>
-[PlaceholderAPI v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/PlaceholderAPI-(premium))
+[PlaceholderAPI v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/PlaceholderAPI-(premium))<br>
 [Menus in multiple servers v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menus-in-multiple-servers-premium)<br>
 
 [Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
