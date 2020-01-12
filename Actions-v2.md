@@ -17,7 +17,7 @@ close | - | Close the menu | `close`
 consolecommand | Command without prefix | Execute a command from the console | `consolecommand:economy deposit {player} 100`
 delay | Delay in ticks and action separated by `:` | Execute another action with a delay | `delay:30:message:This message is sent 1.5 seconds later`
 message | Text (colors supported) | Send a chat message | `message:&4Hello`
-multiserver | Server names separated by `:` | Send a player to the first available server | `multiserver:skyblock1:skyblock2:skyblock3`
+firstavailableserver | Server names separated by `:` | Send a player to the first available server | `firstavailableserver:skyblock1:skyblock2:skyblock3`
 openmenu | Menu name (file name without extension) | Open a menu | `openmenu:lobbies`
 playercommand | Command without prefix | Execute a command as the player | `playercommand:home`
 randomserver | Server names separated by `:` | Send a player to a random server | `randomserver:skyblock1:skyblock2:skyblock3`
