@@ -16,8 +16,8 @@ Now, open ServerSelectorX config.yml or ssx.yml and make sure that the configure
 In SSX-Connector, use the IP address of the `pterodacyl0` interface. (Usually `172.18.0.1`). 
 
 # Troubleshooting
+* **Did you enter 127.0.0.1 for the allocation and 172.18.0.1 in the config? (Note the 127/172!)**
 * Did you enter the same port in the allocation and the config files for ServerSelectorX and ServerSelectorX-Connector?
-* Did you enter 127.0.0.1 for the allocation and 172.18.0.1 in the config? (Note the 127/172!)
 * Are all servers on the same machine? If not, these instructions will not work for you.
 * Is the allocation assigned to the server with ServerSelectorX?
 * Is the port not used anywhere else?
