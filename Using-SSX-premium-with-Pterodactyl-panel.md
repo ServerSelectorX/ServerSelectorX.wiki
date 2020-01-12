@@ -22,5 +22,4 @@ In SSX-Connector, use the IP address of the `pterodacyl0` interface. (Usually `1
 * Is the allocation assigned to the server with ServerSelectorX?
 * Is the port not used anywhere else?
 * Is the allocation set as secondary? The primary port is what the Minecraft server runs on.
-* As a last resort, you can try 0.0.0.0 for the allocation and your external/internal IP in the config. This is not very secure, SSX communication is unencrypted.
 * Is your `pterodactyl0` interface using a network different from `172.18.0.0/24`?
