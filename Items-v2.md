@@ -9,6 +9,7 @@ Items sections are universal across the plugin. Whether an item is in the hotbar
 | `enchanted` | optional | `false` | Add an unbreaking enchantment to the item
 | `hide-flags` | optional | `false` | Hide item info such as attack damage and enchantments
 | `amount` | optional | `1` | Number of items in the slot. Value 1-64.
+| `nbt` | optional | - | Custom item NBT, see below for an example
 
 # Examples
 Gray stained glass pane with no title or description
@@ -28,4 +29,11 @@ Enchanted sword, without showing attack damage
 material: IRON_SWORD
 enchanted: true
 hide-flags: true
+```
+Hide enchantments and unbreakable using NBT (you probably should just use `hide-flags: true`)
+```yaml
+material: IRON_SWORD
+enchanted: true
+nbt: 
+  HideFlags: 5
 ```
