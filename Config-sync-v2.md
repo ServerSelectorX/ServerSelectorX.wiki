@@ -1,5 +1,5 @@
 # Introduction
-Using config sync, ServerSelectorX can files and directories from other servers. For example, ServerSelectorX in your survival server can retrieve menu files from ServerSelectorX in your hub server. This is useful if, for example, you want to have a /server command to open a menu with servers to go to on all servers, without copying config files to all servers every time you make an edit.
+Using config sync, ServerSelectorX can retrieve files and directories from other servers. For example, ServerSelectorX in your survival server can retrieve menu files from ServerSelectorX in your hub server. This is useful if, for example, you want to have a /server command to open a menu with servers to go to on all servers, without copying config files to all servers every time you make an edit.
 
 Config sync is one way. That means there should be one 'master' server where you edit configuration files. The other servers ('slaves') pull configuration files from this master server.
 
