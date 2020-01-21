@@ -5,6 +5,7 @@ There may be issues that are not (yet) listed here, especially just after a vers
 
 # 2.0.0-beta-legacy
 * Enchanted items don't work (unconfirmed)
+* When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down).
 
 # 2.0.0-rc4
 * You can't use player heads with custom player names (head:Derkades won't work, but head:auto will)
