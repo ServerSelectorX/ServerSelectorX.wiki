@@ -2,6 +2,8 @@
 You can use any PlaceholderAPI placeholder in basically any string in ServerSelectorX, such as item names and lores. If you would like to use placeholders anywhere it is not currently possible, please [open an issue](https://github.com/ServerSelectorX/ServerSelectorX/issues/new).
 
 # In other plugins
+Do **not** use `/papi ecloud download ServerSelectorX`! This expansion was not made by me and it only supports older versions of ServerSelectorX. The PlaceholderAPI expansion is built into the plugin.
+
 You can use any ServerSelectorX server placeholder in other plugins that support PlaceholderAPI:
 ```
 %serverselectorx_server_<servername>_<placeholdername>%
