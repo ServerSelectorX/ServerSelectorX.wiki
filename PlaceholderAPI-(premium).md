@@ -8,4 +8,6 @@ You can use any ServerSelectorX server placeholder in other plugins that support
 ```
 To get the server status use `status`
 
-For example `%serverselectorx_server_smp_whitelist%` or `%serverselectorx_server_creative_status%`
+Examples:
+- {whitelist} placeholder from smp: `%serverselectorx_server_smp_whitelist%`
+- creative server status: `%serverselectorx_server_creative_status%`
