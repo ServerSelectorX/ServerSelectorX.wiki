@@ -15,7 +15,7 @@ Check that SSX-Connector is sending data to ServerSelectorX using the `/ssxc sta
 ## Installing addons for more placeholders
 Addons provide more placeholders, mainly placeholders from other plugins. You should only install addons you'll actually use and remove addons if you no longer use them, to reduce performance impact.
 
-1. Download the [latest addons archive](https://github.com/ServerSelectorX/Connector-Addons/archive/v2.zip)
+1. Download the [latest addons archive](https://github.com/ServerSelectorX/Connector-Addons/archive/v2.zip) (spigot only)
 2. Addons consist of a `.class` file and optionally a `.yml` file. You can ignore any other files, unless you know what they are for and need them. The `README.md` file contains information on how to write an addon.
 3. Look through the list of addons to see if you want to install any on your server. For those addons, drag the `.class` file, and `.yml` file if they have one, to the `plugins/SSX-Connector/addons` folder.
 4. Restart or reload the server
@@ -29,3 +29,7 @@ Addons provide more placeholders, mainly placeholders from other plugins. You sh
 * If you are using Pterodactyl panel, see [this wiki article](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)
 * If you are using ServerSelectorX on more than one server and need more explanation than this wiki page, click [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)
 * Does SSX-Connector give an "unexpected end of file" error? Read [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Common-issues#ssx-connector-unexpected-end-of-file-from-server)
+
+## Sponge version
+* The Sponge version was made to be as similar to the spigot version as possible. You should be able to follow this guide for setting it up, except for a few minor differences such as HOCON vs YAML configuration format.
+* Addons made for Spigot will not work on Sponge.
