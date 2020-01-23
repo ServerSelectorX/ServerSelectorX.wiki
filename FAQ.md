@@ -7,7 +7,7 @@ Edit the WorldEdit config and set navigation wand item to -1. If you still get t
 ## Creating glass patterns
 By default, the config contains an item with the slot set to -1. That means that it will fill every slot that is not occupied by another item. If you want to, for example, create a checkerboard pattern with white and black stained glass, set the -1 item to one of the two colors, and add glass panes for the other color manually.
 
-Example for premium v2.0.0 on Minecraft 1.14:
+Example for Premium v2.0.0 on Minecraft 1.13+:
 ```yml
 rows: 1
 
@@ -23,38 +23,38 @@ menu:
 7:
   item: WHITE_STAINED_GLASS_PANE
 ```
-Example for free 3.3.1 on Minecraft 1.8.8
+Example for free 3.5.3 on Minecraft 1.8.8
 ```yml
 rows: 1
 
 menu:
 -1:
   action: none
-  online:
+  offline:
     item: STAINED_GLASS_PANE
     data: 15
     name: ' '
 1:
   action: none
-  online:
+  offline:
     item: STAINED_GLASS_PANE
     data: 0
     name: ' '
 3:
   action: none
-  online:
+  offline:
     item: STAINED_GLASS_PANE
     data: 0
     name: ' '
 5:
   action: none
-  online:
+  offline:
     item: STAINED_GLASS_PANE
     data: 0
     name: ' '
 7:
   action: none
-  online:
+  offline:
     item: STAINED_GLASS_PANE
     data: 0
     name: ' '
