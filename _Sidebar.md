@@ -40,7 +40,7 @@
 [Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
 [Security](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-security)<br>
 
-# Old versions
+## Outdated (for rc versions)
 [Actions v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-actions)<br>
 [Menu items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)<br>
 [Dynamic items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
