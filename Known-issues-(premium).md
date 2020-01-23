@@ -1,5 +1,10 @@
 There may be issues that are not (yet) listed here, especially just after a version has been released. If you find a bug, please contact me instead of/before adding it to this wiki page. It can be an issue with your configuration or server.
 
+# 2.0.1 (in development)
+
+# 2.0.1-legacy (in development)
+* When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down).
+
 # 2.0.0
 * Menu file has the wrong name. Rename `default.yml to `serverselector.yml` and in the command config change `openmenu:default` to `openmenu:serverselector`
 
