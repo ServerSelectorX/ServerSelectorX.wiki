@@ -21,13 +21,26 @@
 [Upgrading from free](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Updating-from-free)<br>
 
 ### Installing SSX-Connector
-[Installing SSX-Connector v1.3](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installing-SSX-Connector)<br>
-[Installing SSX-Connector v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector)<br>
+[Installing SSX-Connector](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector)<br>
 [SSX-Connector for Sponge](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Sponge-connector)<br>
-[Installing addons v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation)<br>
 [Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)<br>
 
 ### Configuration
+[Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions-v2)<br>
+[Items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2)<br>
+[Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2)<br>
+[Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
+[Commands](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Commands)<br>
+[Config sync](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
+[Effects](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects)<br>
+[Sounds](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sounds)<br>
+[PlaceholderAPI](https://github.com/ServerSelectorX/ServerSelectorX/wiki/PlaceholderAPI-(premium))<br>
+[Menus in multiple servers](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menus-in-multiple-servers-premium)<br>
+
+[Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
+[Security](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-security)<br>
+
+# Old versions
 [Actions v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-actions)<br>
 [Menu items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)<br>
 [Dynamic items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
@@ -35,17 +48,5 @@
 [Config sync v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync)<br>
 [Menus in multiple servers v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)<br>
 [Connector without srv v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Pinging-a-server-without-srv)<br>
-
-[Actions v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions-v2)<br>
-[Items v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2)<br>
-[Menu items v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2)<br>
-[Dynamic items v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
-[Commands v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Commands)<br>
-[Config sync v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
-[Effects v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects)<br>
-[Sounds v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sounds)<br>
-[PlaceholderAPI v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/PlaceholderAPI-(premium))<br>
-[Menus in multiple servers v2-beta](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menus-in-multiple-servers-premium)<br>
-
-[Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
-[Security](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-security)<br>
+[Installing SSX-Connector v1.3](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installing-SSX-Connector)<br>
+[Installing addons v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation)<br>
