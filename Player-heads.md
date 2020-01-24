@@ -4,6 +4,8 @@ material: 'head:auto'
 ```
 
 # Other player
+Note: These heads may load slow. I recommend using a custom texture instead (see below).
+
 Legacy version:
 ```yaml
 material: 'head:Derkades'
