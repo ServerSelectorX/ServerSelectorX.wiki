@@ -3,6 +3,7 @@ There may be issues that are not (yet) listed here, especially just after a vers
 # 2.0.1
 
 # 2.0.1-legacy
+* Enchanted items don't work (unconfirmed)
 * When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down).
 * Head using playername or head:auto doesn't work (custom texture heads do work)
 
