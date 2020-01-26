@@ -1,11 +1,17 @@
 There may be issues that are not (yet) listed here, especially just after a version has been released. If you find a bug, please contact me instead of/before adding it to this wiki page. It can be an issue with your configuration or server.
 
+# 2.0.2 (in development)
+
+# 2.0.2-legacy (in development)
+* Enchanted items don't work (unconfirmed)
+* When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down). To work around this issue, set `disable-updates: true` in the menu file.
+
 # 2.0.1
 * Color codes don't work in cooldown message
 
 # 2.0.1-legacy
 * Enchanted items don't work (unconfirmed)
-* When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down).
+* When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down). To work around this issue, set `disable-updates: true` in the menu file.
 * Head using playername or head:auto doesn't work (custom texture heads do work)
 * Color codes don't work in cooldown message
 
@@ -15,7 +21,7 @@ There may be issues that are not (yet) listed here, especially just after a vers
 
 # 2.0.0-legacy
 * Enchanted items don't work (unconfirmed)
-* When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down).
+* When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down). To work around this issue, set `disable-updates: true` in the menu file.
 * Menu file has the wrong name. Rename `default.yml to `serverselector.yml` and in the command config change `openmenu:default` to `openmenu:serverselector`
 * Head using playername or head:auto doesn't work (custom texture heads do work)
 * Color codes don't work in cooldown message
