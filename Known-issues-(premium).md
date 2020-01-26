@@ -1,20 +1,24 @@
 There may be issues that are not (yet) listed here, especially just after a version has been released. If you find a bug, please contact me instead of/before adding it to this wiki page. It can be an issue with your configuration or server.
 
 # 2.0.1
+* Color codes don't work in cooldown message
 
 # 2.0.1-legacy
 * Enchanted items don't work (unconfirmed)
 * When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down).
 * Head using playername or head:auto doesn't work (custom texture heads do work)
+* Color codes don't work in cooldown message
 
 # 2.0.0
 * Menu file has the wrong name. Rename `default.yml to `serverselector.yml` and in the command config change `openmenu:default` to `openmenu:serverselector`
+* Color codes don't work in cooldown message
 
 # 2.0.0-legacy
 * Enchanted items don't work (unconfirmed)
 * When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down).
 * Menu file has the wrong name. Rename `default.yml to `serverselector.yml` and in the command config change `openmenu:default` to `openmenu:serverselector`
 * Head using playername or head:auto doesn't work (custom texture heads do work)
+* Color codes don't work in cooldown message
 
 # 2.0.0-rc4
 * You can't use player heads with custom player names (head:Derkades won't work, but head:auto will)
