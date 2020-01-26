@@ -15,3 +15,8 @@ To get the server status use `status`
 Examples:
 - {whitelist} placeholder from smp: `%serverselectorx_server_smp_whitelist%`
 - creative server status: `%serverselectorx_server_creative_status%`
+
+# Displaying total online count of multiple servers
+Using the [Math](https://api.extendedclip.com/expansions/math/) PlaceholderAPI expansion, you display the sum of multiple placeholders. Use the PlaceholderAPI placeholders as described above. Example, total online count of `server1` and `server2:
+```
+%math_{serverselectorx_server_server1_online}+{serverselectorx_server_server2_online}%
