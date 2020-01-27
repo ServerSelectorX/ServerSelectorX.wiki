@@ -3,28 +3,33 @@ There may be issues that are not (yet) listed here, especially just after a vers
 # 2.0.2 (in development)
 
 # 2.0.2-legacy (in development)
-* Heads cannot be enchanted
+* Heads cannot be enchanted.
 * When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down). To work around this issue, set `disable-updates: true` in the menu file.
+* Config sync deletes all directories, even when deletion is disabled.
 
 # 2.0.1
-* Color codes don't work in cooldown message
+* Color codes don't work in cooldown message.
+* Config sync deletes all directories, even when deletion is disabled.
 
 # 2.0.1-legacy
 * Heads cannot be enchanted
 * When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down). To work around this issue, set `disable-updates: true` in the menu file.
 * Head using playername or head:auto doesn't work (custom texture heads do work)
-* Color codes don't work in cooldown message
+* Color codes don't work in cooldown message.
+* Config sync deletes all directories, even when deletion is disabled.
 
 # 2.0.0
 * Menu file has the wrong name. Rename `default.yml to `serverselector.yml` and in the command config change `openmenu:default` to `openmenu:serverselector`
-* Color codes don't work in cooldown message
+* Color codes don't work in cooldown message.
+* Config sync deletes all directories, even when deletion is disabled.
 
 # 2.0.0-legacy
 * Heads cannot be enchanted
 * When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down). To work around this issue, set `disable-updates: true` in the menu file.
 * Menu file has the wrong name. Rename `default.yml to `serverselector.yml` and in the command config change `openmenu:default` to `openmenu:serverselector`
 * Head using playername or head:auto doesn't work (custom texture heads do work)
-* Color codes don't work in cooldown message
+* Color codes don't work in cooldown message.
+* Config sync deletes all directories, even when deletion is disabled.
 
 # 2.0.0-rc4
 * You can't use player heads with custom player names (head:Derkades won't work, but head:auto will)
