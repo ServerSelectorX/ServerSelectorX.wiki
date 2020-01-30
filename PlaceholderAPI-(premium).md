@@ -4,7 +4,7 @@ You can use any PlaceholderAPI placeholder in basically any string in ServerSele
 If a placeholder is not working, first check if it's really an SSX issue by trying to parse it using `/papi parse`. Make sure the proper expansions are installed.
 
 # In other plugins
-Do **not** use `/papi ecloud download ServerSelectorX`! This expansion was not made by me and it only supports older versions of ServerSelectorX. The PlaceholderAPI expansion is built into the plugin.
+Do **not** use `/papi ecloud download ServerSelectorX`! This expansion was not made by me and it only supports older versions of ServerSelectorX. You don't need to download anything to be able to use SSX with PAPI.
 
 You can use any ServerSelectorX server placeholder in other plugins that support PlaceholderAPI:
 ```
