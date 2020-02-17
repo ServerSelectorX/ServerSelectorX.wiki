@@ -14,7 +14,7 @@ Non-legacy version:
 ```yaml
 material: 'head:09948878-fe20-44e3-a072-42c39869dd1f'
 ```
-If you don't know the UUID, look it up on [mcuuid.net](https://mcuuid.net)
+If you don't know the UUID, look it up on [mcuuid.net](https://mcuuid.net). Make sure you use the UUID with dashes.
 
 # Custom texture (recommended)
 To get a texture from an existing player, go to `http://slicedlime.tv/util/getskin.cgi?username=PlayerName` (replace PlayerName with the username)
