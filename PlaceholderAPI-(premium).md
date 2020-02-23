@@ -16,6 +16,12 @@ Examples:
 - {whitelist} placeholder from smp: `%serverselectorx_server_smp_whitelist%`
 - creative server status: `%serverselectorx_server_creative_status%`
 
+# Sending PlaceholderAPI placeholders from other servers to SSX
+- Install SSX-Connector on the other server if you haven't already done so
+- [Install the PlaceholderAPI addon](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector#installing-addons-for-more-placeholders)
+- Configure the PlaceholderAPI addon to send the placeholders you want
+- Use those placeholders like regular SSX placeholders in the menu
+
 # Displaying total online count of multiple servers
 Using the [Math](https://api.extendedclip.com/expansions/math/) PlaceholderAPI expansion, you display the sum of multiple placeholders. Use the PlaceholderAPI placeholders as described above. Example, total online count of `server1` and `server2`:
 ```
