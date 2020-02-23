@@ -3,6 +3,12 @@ You can use any PlaceholderAPI placeholder in basically any string in ServerSele
 
 If a placeholder is not working, first check if it's really an SSX issue by trying to parse it using `/papi parse`. Make sure the proper expansions are installed.
 
+## Sending PlaceholderAPI placeholders from other servers to SSX
+- Install SSX-Connector on the other server if you haven't already done so
+- [Install the PlaceholderAPI addon](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector#installing-addons-for-more-placeholders)
+- Configure the PlaceholderAPI addon to send the placeholders you want
+- Use those placeholders like regular SSX placeholders in the menu (using {}, not %%)
+
 # In other plugins
 Do **not** use `/papi ecloud download ServerSelectorX`! This expansion was not made by me and it only supports older versions of ServerSelectorX. You don't need to download anything to be able to use SSX with PAPI.
 
@@ -15,12 +21,6 @@ To get the server status use `status`
 Examples:
 - {whitelist} placeholder from smp: `%serverselectorx_server_smp_whitelist%`
 - creative server status: `%serverselectorx_server_creative_status%`
-
-# Sending PlaceholderAPI placeholders from other servers to SSX
-- Install SSX-Connector on the other server if you haven't already done so
-- [Install the PlaceholderAPI addon](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector#installing-addons-for-more-placeholders)
-- Configure the PlaceholderAPI addon to send the placeholders you want
-- Use those placeholders like regular SSX placeholders in the menu
 
 # Displaying total online count of multiple servers
 Using the [Math](https://api.extendedclip.com/expansions/math/) PlaceholderAPI expansion, you display the sum of multiple placeholders. Use the PlaceholderAPI placeholders as described above. Example, total online count of `server1` and `server2`:
