@@ -28,7 +28,7 @@ Player specific placeholders are placeholders that have a different value for ea
 ```
 
 # Comparing numbers
-When the placeholder values are numbers you can use different comparison modes. For example, to change the wool color based on the number of players online:
+When the placeholder values are numbers you can use different comparison modes `more`, `less`, `equal` (default). For example, to change the wool color based on the number of players online:
 ```yaml
 dynamic:
 
