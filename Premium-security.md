@@ -1,4 +1,4 @@
-TL;DR: Just make sure that the ServerSelectorX port is only accessible locally, just like your spigot servers, so you won't have to worry about all this below.
+TL;DR: Just make sure that the ServerSelectorX port is only accessible locally, just like your spigot servers, so you won't have to worry about all this below. Don't touch the password option.
 
 What is the password option?
 * The password is required for all API requests (which is why it's set to a default value, instead of being blank)
