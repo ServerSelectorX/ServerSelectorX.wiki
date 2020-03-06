@@ -25,4 +25,6 @@ Examples:
 # Displaying total online count of multiple servers
 Using the [Math](https://api.extendedclip.com/expansions/math/) PlaceholderAPI expansion, you display the sum of multiple placeholders. Use the PlaceholderAPI placeholders as described above. Example, total online count of `server1` and `server2`:
 ```
-%math_{serverselectorx_server_server1_online}+{serverselectorx_server_server2_online}%
+%math_{ssx_server_server1_online}+{ssx_server_server2_online}[precision:0]%
+```
+In versions older than 2.1.0, use `serverselectorx` instead of `ssx`
