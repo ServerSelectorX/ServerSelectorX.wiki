@@ -34,7 +34,6 @@
 [Effects](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects)<br>
 [Sounds](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sounds)<br>
 [PlaceholderAPI](https://github.com/ServerSelectorX/ServerSelectorX/wiki/PlaceholderAPI-(premium))<br>
-[Menus in multiple servers](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menus-in-multiple-servers-premium)<br>
 
 [Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
 [Security](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-security)<br>
