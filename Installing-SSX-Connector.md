@@ -16,7 +16,7 @@ SSX-Connector needs to be configured to send data to your ServerSelectorX instan
 * If you host all servers on the same machine, use `localhost`. For example if SSX is set to port 9782, add `localhost:9782` to the `addresses:` list in the SSX-Connector configuration file.
 * If you use shared hosting (where you only get access to a control panel, not to a full linux machine), you need to ask your server host for an extra port to use for ServerSelectorX. When you have one, add the hub IP address with the SSX port to the SSX-Connector configuration file.
 * If you use Pterodactyl panel, see [this wiki page](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel).
-* If you use docker-compose, use the service name as a hostname.
+* If you use docker-compose, use the service name as a hostname. You're using docker-compose, you know how this stuff works.
 * If ServerSelectorX is installed on more than one server, you will need to add multiple addresses to the SSX-Configuration file.
 
 Finally, set the server name option (this must match the BungeeCord server name *exactly*) and use `/ssxc reload` to reload the configuration file.
