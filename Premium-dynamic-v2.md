@@ -12,7 +12,7 @@ dynamic:
     ..
 ```
 * Diamond sword if the server is online and whitelisted (placeholder `whitelist` is equal to `true`)
-* Iron sword if the server is online and not whitelisted (placeholder `whitelist` is not equal to `true)
+* Iron sword if the server is online and not whitelisted (placeholder `whitelist` is not equal to `true`)
 * Wooden sword if the server is offline
 
 # Player specific placeholders
