@@ -4,16 +4,16 @@ online:
   material: IRON_SWORD
   ..
 offline:
-  material: WOOD_SWORD
+  material: WOODEN_SWORD
   ..
 dynamic:
-  'motd:Something':
+  'whitelist:true':
     material: DIAMOND_SWORD
     ..
 ```
-* When the server motd is "Something" and the server is online, the item will be a diamond sword
-* When the server motd is not "Something" and the server is online, the item will be an iron sword
-* When the server is offline, the item will be a wooden sword
+* Diamond sword if the server is online and whitelisted (placeholder `whitelist` is equal to `true`)
+* Iron sword if the server is online and not whitelisted (placeholder `whitelist` is not equal to `true)
+* Wooden sword if the server is offline
 
 # Player specific placeholders
 Player specific placeholders are placeholders that have a different value for each player. Global placeholders are the same for every player. Dynamic works for both:
