@@ -19,7 +19,8 @@ If your SSX/Minecraft version combination is not listed here, you are probably u
 If you are using the premium version [go here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads).
 * Head of the player that the item is visible to: `head:auto`
 * Head of a different player: `head:PlayerName`.
-## Colors
+
+## Colors in <1.13
 To use colored items in legacy versions,  use data values. For example, for blue stained glass panes do
 ```yaml
 item: STAINED_GLASS_PANE
