@@ -14,7 +14,7 @@ actions:
 | Name | Value | Description | Example | 
 | ---- | ----- | ----------- | ------- |
 close | - | Close the menu | `close`
-consolecommand | Command without prefix | Execute a command from the console | `consolecommand:economy deposit {player} 100`
+consolecommand | Command without prefix. Use `{player}` for player name. | Execute a command from the console | `consolecommand:economy deposit {player} 100`
 delay | Delay in ticks and action separated by `:` | Execute another action with a delay | `delay:30:message:This message is sent 1.5 seconds later`
 message | Text (colors supported) | Send a chat message | `message:&4Hello`
 firstavailableserver | Server names separated by `:` | Send a player to the first available server | `firstavailableserver:skyblock1:skyblock2:skyblock3`
