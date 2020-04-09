@@ -1,4 +1,4 @@
-The `actions` option specifies what the plugin should do when a player clicks an item. An action consists of a prefix (e.g. message), a colon (:) then text. Some actions don't have a value, in which case you only put the action without a colon.
+The `actions` option specifies what the plugin should do when a player clicks an item. An action consists of an action type (e.g. `server`), a colon (:) then text. Some actions don't have a value, in which case you only put the action without a colon.
 
 ## Examples
 ```yaml
