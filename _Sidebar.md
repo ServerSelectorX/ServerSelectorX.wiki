@@ -15,7 +15,6 @@
 
 # Premium
 [About](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
-[Features](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-Features)<br>
 
 ### Installing ServerSelectorX
 [Installation guide](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions)<br>
