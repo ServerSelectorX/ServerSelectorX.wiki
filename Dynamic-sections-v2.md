@@ -1,1 +1,1 @@
-Go [https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2](here) instead
+Go [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2) instead
