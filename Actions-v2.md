@@ -1,3 +1,5 @@
+This wiki page is for SSX Premium v2.0.2-v2.1.0
+
 The `actions` option specifies what the plugin should do when a player clicks an item. An action consists of an action type (e.g. `server`), a colon (:) then text. Some actions don't have a value, in which case you only put the action without a colon.
 
 ## Examples
