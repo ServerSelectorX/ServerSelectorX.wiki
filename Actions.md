@@ -23,9 +23,6 @@ Execute a command. The player will need permission for this command. No / before
 
 `action: 'cmd:gamemode 1'`
 
-### Run command from console instead of from player
-`action: 'consolecmd:gamemode 1 {player}'` (Premium version only)
-
 ## Open submenu
 Open another selector (for submenus for example)
 
