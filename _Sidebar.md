@@ -36,16 +36,3 @@
 
 [Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
 [Security](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-security)<br>
-
-## Outdated (for rc versions)
-[Actions v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-actions)<br>
-[Menu items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-premium)<br>
-[Dynamic items v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Dynamic)<br>
-[Icon permissions v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium)<br>
-[Config sync v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync)<br>
-[Menus in multiple servers v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-ServerSelectorX-in-multiple-servers)<br>
-[Connector without srv v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Pinging-a-server-without-srv)<br>
-[Installing SSX-Connector v1.3](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installing-SSX-Connector)<br>
-[Installing addons v2-rc](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Addon-installation)<br>
-[SSX-Connector for Sponge](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Sponge-connector)<br>
-[Upgrading from free](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Updating-from-free)<br>
