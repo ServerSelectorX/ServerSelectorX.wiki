@@ -33,7 +33,7 @@ If you set the ip to 'submenu' and ping-server to true, {online} and {max} will 
 ## Send message
 `action: 'msg:&1This &2is &3a &4message'`
 
-## Close selector
+## Close menu
 `action: 'close'`
 
 ## Do nothing
