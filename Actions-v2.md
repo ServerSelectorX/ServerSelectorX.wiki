@@ -27,7 +27,7 @@ roundrobinserver | Server names separated by `:` | Send a player to a server in 
 server | Server name from BungeeCord config | Teleport a player to a server | `server:skywars1`
 sound | [Sound name](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sounds) | Play sound | `sound:ENTITY_PLAYER_LEVELUP`
 teleport | Location `worldname!x!y!z!yaw!pitch` | Teleport player to a location | `teleport:world!0.5!65!0.5!180!0`
-toggleeffect | Effect name (from effects.yml) | Toggle effect | `toggleeffect:SPEED`
+toggleeffect | Effect name, amplifier and optionally duration | Toggle effect | `toggleeffect:SPEED:1` | `toggleeffect:JUMP:1:60`
 togglehideothers | - | Toggle player hider | `togglehideothers`
 url | URL | Send clickable message to open URL in browser | `url:https://example.com`
 
