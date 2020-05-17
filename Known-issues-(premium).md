@@ -6,3 +6,7 @@ There may be issues that are not (yet) listed here, especially just after a vers
 # Legacy
 * Heads cannot be enchanted.
 * When opening a menu with an item, the item use animation plays every second while the menu is open (the compass in the corner of the screen moves up and down). To work around this issue, set `disable-updates: true` in the menu file.
+
+# Connector
+
+# Sponge connector
