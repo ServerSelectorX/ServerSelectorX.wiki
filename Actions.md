@@ -19,9 +19,11 @@ Teleport player to world
 `action: 'world:skyblock'`
 
 ## Command
-Execute a command. The player will need permission for this command. No / before the command.
+Execute a command. The command is ran by the player using the menu, the player will need permission for this command. No / prefix.
 
 `action: 'cmd:gamemode 1'`
+
+There is no way to run commands as console in the free version for now
 
 ## Open submenu
 Open another selector (for submenus for example)
