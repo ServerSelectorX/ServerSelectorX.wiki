@@ -23,7 +23,10 @@ Execute a command. The command is ran by the player using the menu, the player w
 
 `action: 'cmd:gamemode 1'`
 
-There is no way to run commands as console in the free version for now
+## Console command (3.6.0+)
+Run a command from the console. No slash prefix. Use the `{player}` placeholder for player name.
+
+`action: 'consolecmd:kick {player}`
 
 ## Open submenu
 Open another selector (for submenus for example)
