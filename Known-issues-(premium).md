@@ -10,3 +10,4 @@ There may be issues that are not (yet) listed here, especially just after a vers
 # Connector
 
 # Sponge connector
+* Does not work. Use this older version for now: https://cloud.derkad.es/s/6s2LsiFREEXG7sS
