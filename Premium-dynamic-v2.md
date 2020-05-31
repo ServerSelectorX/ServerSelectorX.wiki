@@ -43,8 +43,11 @@ dynamic:
     name: 'KitPvP server'
 
 online:
-  item: GREEN_WOOL
+  material: GREEN_WOOL
   name: 'KitPvP server'
+
+offline:
+  material: RED_WOOL
 ```
 
 # Bedwars game state example
