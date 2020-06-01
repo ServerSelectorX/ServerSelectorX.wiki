@@ -5,4 +5,4 @@ What is the password option?
 * Changing the password is not necessary if your server is secured properly.
 * If you own a small server (why have you paid money for a plugin?) and you can't be bothered to set up a proper firewall, setting a password significantly increases the difficulty for non authorized users to send API requests to ServerSelectorX.
 
-Please note that traffic between SSX-Connector and SSX is unencrypted. If you own a very large network and need to scale to multiple physical machines, use a reverse proxy like nginx.
+Please note that traffic between SSX-Connector and SSX is unencrypted. If you own a very large network and need to scale to multiple physical machines, use VPN or reverse proxy like nginx.
