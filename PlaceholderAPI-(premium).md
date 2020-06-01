@@ -14,8 +14,10 @@ Do **not** use `/papi ecloud download ServerSelectorX`! This expansion was not m
 
 You can use any ServerSelectorX server placeholder in other plugins that support PlaceholderAPI:
 ```
-%serverselectorx_server_<servername>_<placeholdername>%
+%ssx_server_<servername>_<placeholdername>%
 ```
+In versions older than 2.1.0, use `serverselectorx` instead of `ssx`.
+
 To get the server status use `status`
 
 Examples:
@@ -27,4 +29,3 @@ Using the [Math](https://api.extendedclip.com/expansions/math/) PlaceholderAPI e
 ```
 %math_{ssx_server_server1_online}+{ssx_server_server2_online}[precision:0]%
 ```
-In versions older than 2.1.0, use `serverselectorx` instead of `ssx`
