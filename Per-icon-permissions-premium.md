@@ -5,7 +5,6 @@ For example:
 ```yaml
   10:
     permission: 'ssx.vip'
-    action: 'srv:vipserver'
     
     online:
       item: DIAMOND
