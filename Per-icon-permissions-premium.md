@@ -7,24 +7,24 @@ For example:
     permission: 'ssx.vip'
     
     online:
-      item: DIAMOND
-      name: 'VIP Server'
+      material: DIAMOND
+      title: 'VIP Server'
       lore:
        - 'Join now!'
     offline:
-      item: DIAMOND
-      name: 'VIP Server'
+      material: DIAMOND
+      title: 'VIP Server'
       lore:
        - 'The server is offline'
     no-permission:
-      item: DIAMOND
-      name: 'VIP Server'
+      material: DIAMOND
+      title: 'VIP Server'
       lore:
        - 'You do not have permission to go to the VIP server'
 ```
 
-If you want to completely hide the item from players without the permission, set the item to NONE:
+If you want to completely hide the item from players without the permission, set the material to NONE:
 ```yaml
     no-permission:
-      item: NONE
+      material: NONE
 ```
