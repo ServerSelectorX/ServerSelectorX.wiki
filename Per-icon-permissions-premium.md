@@ -7,6 +7,7 @@ For example:
     permission: 'ssx.vip'
     
     online:
+      actions: ['server:something']
       material: DIAMOND
       title: 'VIP Server'
       lore:
