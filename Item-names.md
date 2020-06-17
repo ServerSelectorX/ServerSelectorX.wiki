@@ -2,16 +2,15 @@ Click on the link for your Minecraft and ServerSelectorX version for a list of i
 
 | ServerSelectorX version | Minecraft version | Link |
 | - | - | - |
-| Free 3.5.3-legacy / Premium 2.0.2-legacy | 1.7.10 | https://helpch.at/docs/1.7.10/index.html?org/bukkit/Material.html
-| Free 3.5.3-legacy / Premium 2.0.2-legacy | 1.8 | https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html |
-| Free 3.5.3-legacy / Premium 2.0.2-legacy | 1.9 | https://helpch.at/docs/1.9/index.html?org/bukkit/Material.html |
-| Free 3.5.3-legacy / Premium 2.0.2-legacy | 1.10 | https://helpch.at/docs/1.10/index.html?org/bukkit/Material.html |
-| Free 3.5.3-legacy / Premium 2.0.2-legacy | 1.11 | https://helpch.at/docs/1.11/index.html?org/bukkit/Material.html |
-| Free 3.5.3-legacy / Premium 2.0.2-legacy | 1.12 | https://helpch.at/docs/1.12/index.html?org/bukkit/Material.html |
-| Premium-2.0.0-rc4-legacy | **1.13** | https://helpch.at/docs/1.12/index.html?org/bukkit/Material.html |
-| Free 3.5.3 / Premium 2.0.2 | **1.13** | https://helpch.at/docs/1.13/index.html?org/bukkit/Material.html |
-| Free 3.5.3 / Premium 2.0.2 | 1.14 | https://helpch.at/docs/1.14/index.html?org/bukkit/Material.html |
-| Free 3.5.3 / Premium 2.0.2 | 1.15 | https://helpch.at/docs/1.15/index.html?org/bukkit/Material.html
+| legacy | 1.7.10 | https://helpch.at/docs/1.7.10/index.html?org/bukkit/Material.html
+| legacy | 1.8 | https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html |
+| legacy | 1.9 | https://helpch.at/docs/1.9/index.html?org/bukkit/Material.html |
+| legacy | 1.10 | https://helpch.at/docs/1.10/index.html?org/bukkit/Material.html |
+| legacy | 1.11 | https://helpch.at/docs/1.11/index.html?org/bukkit/Material.html |
+| legacy | 1.12 | https://helpch.at/docs/1.12/index.html?org/bukkit/Material.html |
+| non-legacy | 1.13 | https://helpch.at/docs/1.13/index.html?org/bukkit/Material.html |
+| non-legacy | 1.14 | https://helpch.at/docs/1.14/index.html?org/bukkit/Material.html |
+| non-legacy | 1.15 | https://helpch.at/docs/1.15/index.html?org/bukkit/Material.html
 
 If your SSX/Minecraft version combination is not listed here, you are probably using the wrong version of SSX for your Minecraft version.
 
