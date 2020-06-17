@@ -5,6 +5,7 @@
 [Sound names](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sound-names)<br>
 [Creating a submenu or second menu](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Creating-a-second-menu-or-submenu)<br>
 [Slot numbers](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Slot-numbers)<br>
+[Player heads](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads)<br>
 
 # Free
 [Features](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Features)<br>
