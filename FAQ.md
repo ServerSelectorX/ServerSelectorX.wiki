@@ -133,10 +133,10 @@ give:
   delay: 1 # Delay giving the item 1 tick
 ```
 
-# Motd placeholder shows motd from server.properties
+## Motd placeholder shows motd from server.properties
 Read [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Motd-with-SSX-Connector)
 
-# Use special characters in item name / lore
+## Use special characters in item name / lore
 Use the unicode escape sequence. First, look up the unicode ID for your character on [wikipedia](https://en.wikipedia.org/wiki/List_of_Unicode_characters). For example: `U+00B1` for `±`. Then, in the config use `\u00b1`. Make sure to use double quotes for strings where you use these characters! Example:
 ```yaml
 lore:
