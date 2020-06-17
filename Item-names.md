@@ -13,9 +13,7 @@ Click on the link for your Minecraft and ServerSelectorX version for a list of i
 | non-legacy | 1.15 | https://helpch.at/docs/1.15/index.html?org/bukkit/Material.html
 
 ## Player heads
-If you are using the premium version [go here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads).
-* Head of the player that the item is visible to: `head:auto`
-* Head of a different player: `head:PlayerName`.
+Go [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads)
 
 ## Colors in <1.13
 To use colored items in legacy versions,  use data values. For example, for blue stained glass panes do
