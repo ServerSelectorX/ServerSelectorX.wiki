@@ -12,8 +12,6 @@ Click on the link for your Minecraft and ServerSelectorX version for a list of i
 | non-legacy | 1.14 | https://helpch.at/docs/1.14/index.html?org/bukkit/Material.html |
 | non-legacy | 1.15 | https://helpch.at/docs/1.15/index.html?org/bukkit/Material.html
 
-If your SSX/Minecraft version combination is not listed here, you are probably using the wrong version of SSX for your Minecraft version.
-
 ## Player heads
 If you are using the premium version [go here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads).
 * Head of the player that the item is visible to: `head:auto`
