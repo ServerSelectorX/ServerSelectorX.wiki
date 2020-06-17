@@ -133,11 +133,8 @@ give:
   delay: 1 # Delay giving the item 1 tick
 ```
 
-# MOTD placeholder in the premium version displays the motd in server.properties, not the one from my plugin
-Many plugins that claim to change the server more, don't actually don't this. They only modify the motd in the so called ServerListPingEvent, which is called when a player pings the server from the server list. It is not called by SSX-Connector, because it does not ping the server. You should probably be using an add-on specifically for your plugin: 
-* Connector 1.3: https://github.com/ServerSelectorX/Connector-Addons
-* Connector 2.0: https://github.com/ServerSelectorX/Connector-Addons/tree/v2
-* If no addon for your plugin is listed here, please request it.
+# Motd placeholder shows motd from server.properties
+Read [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Motd-with-SSX-Connector)
 
 # Use special characters in item name / lore
 Use the unicode escape sequence. First, look up the unicode ID for your character on [wikipedia](https://en.wikipedia.org/wiki/List_of_Unicode_characters). For example: `U+00B1` for `±`. Then, in the config use `\u00b1`. Make sure to use double quotes for strings where you use these characters! Example:
