@@ -4,61 +4,6 @@ Use this plugin: https://www.spigotmc.org/resources/spawnx.46890/
 ## "Nothing to pass through" in chat or teleporting when clicking the item
 Edit the WorldEdit config and set navigation wand item to -1. If you still get teleported, you may need to do `/tool none` while holding the compass item in your hand to unbind the tool from your item.
 
-## Creating glass patterns
-By default, the config contains an item with the slot set to -1. That means that it will fill every slot that is not occupied by another item. If you want to, for example, create a checkerboard pattern with white and black stained glass, set the -1 item to one of the two colors, and add glass panes for the other color manually.
-
-Example for Premium v2.0.0 on Minecraft 1.13+:
-```yml
-rows: 1
-
-menu:
--1:
-  item: BLACK_STAINED_GLASS_PANE
-1:
-  item: WHITE_STAINED_GLASS_PANE
-3:
-  item: WHITE_STAINED_GLASS_PANE
-5:
-  item: WHITE_STAINED_GLASS_PANE
-7:
-  item: WHITE_STAINED_GLASS_PANE
-```
-Example for free 3.5.3 on Minecraft 1.8.8
-```yml
-rows: 1
-
-menu:
--1:
-  action: none
-  offline:
-    item: STAINED_GLASS_PANE
-    data: 15
-    name: ' '
-1:
-  action: none
-  offline:
-    item: STAINED_GLASS_PANE
-    data: 0
-    name: ' '
-3:
-  action: none
-  offline:
-    item: STAINED_GLASS_PANE
-    data: 0
-    name: ' '
-5:
-  action: none
-  offline:
-    item: STAINED_GLASS_PANE
-    data: 0
-    name: ' '
-7:
-  action: none
-  offline:
-    item: STAINED_GLASS_PANE
-    data: 0
-    name: ' '
-```
 ## Add a new item
 Copy an existing item. An item looks like this:
 ```yml
