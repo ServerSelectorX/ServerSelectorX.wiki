@@ -13,7 +13,7 @@ Copy an existing item. An item looks like this:
   offline:
     ...
 ```
-`3` is the slot number. If you want to add another item in slot 5, copy it and change the slot number to 5:
+`3` is the slot number. If you want to add another item in slot `5`, copy it and change the slot number to `5`:
 ```yml
 3:
   online:
