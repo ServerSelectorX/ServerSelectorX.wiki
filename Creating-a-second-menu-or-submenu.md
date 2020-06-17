@@ -1,4 +1,4 @@
-These instructions apply to both the free and premium version.
+**These instructions are out of date!**
 
 ## Creating a second menu
 Create a new menu in the menu folder by copying default.yml. In this example I'll be calling it "skywars.yml". Your directory tree should look something like this:
