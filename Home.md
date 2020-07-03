@@ -1,1 +1,1 @@
-Click on one of the pages on the right for information.
+Click on one of the pages on the right for information. To avoid confusion, make sure to look at only the wiki pages corresponding to your version (free/premium).
