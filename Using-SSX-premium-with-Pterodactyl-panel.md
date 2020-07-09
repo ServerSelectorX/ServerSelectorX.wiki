@@ -1,4 +1,4 @@
-This guide assumes that you are the panel administrator. If not, contact your server host. After they have given you a port, skip the next paragraph and follow the instructions below to set up SSX.
+This guide assumes that you are the panel administrator. If not, contact your server host. 
 
 First, we need to add an extra allocation to all servers with ServerSelectorX installed (usually just your hub server). 
 1. Go to the admin control panel
