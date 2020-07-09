@@ -5,7 +5,7 @@ First, we need to add an extra allocation to all servers with ServerSelectorX in
 2. Go to Nodes
 3. Select your node
 4. Go to the Allocation tab.
-5. On the right, assign a new allocation with the IP address `127.0.0.1` and port 9782 (or something else). You can set the alias to "internal", so you know that this port is not accessible externally. (So do not port forward this port!)
+5. On the right, assign a new allocation with the IP address `127.0.0.1` and port 9782 (or something else). You can set the alias to "internal", so you know that this port is not accessible externally.
 6. Still in the admin control panel, go to Servers
 7. Select the server with ServerSelectorX (usually the hub server)
 8. Go to the "Build Configuration" tab.
