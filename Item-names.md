@@ -11,6 +11,7 @@ Click on the link for your Minecraft and ServerSelectorX version for a list of i
 | non-legacy | 1.13 | https://helpch.at/docs/1.13/index.html?org/bukkit/Material.html |
 | non-legacy | 1.14 | https://helpch.at/docs/1.14/index.html?org/bukkit/Material.html |
 | non-legacy | 1.15 | https://helpch.at/docs/1.15/index.html?org/bukkit/Material.html
+| non-legacy | latest | https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 
 ## Player heads
 Go [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads)
