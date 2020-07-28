@@ -1,4 +1,7 @@
-**Not working or slow? Use the premium version which has a way faster system that does not use an external server. Available on SpigotMC buy it here: https://www.spigotmc.org/resources/serverselectorx-premium.63855/**
+## IMPORTANT: This wiki page is for older versions of SSX free (<3.6.0). For newer versions, enter the IP, port, turn on server pinging and it'll work without additional setup.
+
+***
+
 
 ## About
 When server pinging is turned on, ServerSelectorX will ping your servers for information such as whether it is online, the number of players online, and motd. It uses an external service (api.minetools.eu).
