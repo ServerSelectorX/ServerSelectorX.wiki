@@ -1,4 +1,3 @@
-[YouTube tutorials](https://github.com/ServerSelectorX/ServerSelectorX/wiki/YouTube-tutorials)<br>
 [FAQ](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ)<br>
 [Config examples](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-examples)<br>
 [Item names](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names)<br>
@@ -7,6 +6,7 @@
 [Player heads](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads)<br>
 
 # Free
+[YouTube tutorials](https://github.com/ServerSelectorX/ServerSelectorX/wiki/YouTube-tutorials)<br>
 [Features](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Features)<br>
 [Installation](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Installation)<br>
 [Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Items-in-the-server-selector)<br>
