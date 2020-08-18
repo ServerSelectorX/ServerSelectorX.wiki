@@ -11,7 +11,6 @@
 [Installation](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Installation)<br>
 [Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Items-in-the-server-selector)<br>
 [Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions)<br>
-[Server Pinging](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging)<br>
 
 # Premium
 [About](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
