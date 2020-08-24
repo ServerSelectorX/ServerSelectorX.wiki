@@ -91,3 +91,6 @@ output:
 ```
 Some number: 30 ± 5%
 ```
+
+## Non-latin characters show as squares and question marks
+LINREUISHIAN#7435 solved this by adding `--Dfile.encoding=utf-8` to the server start parameters
