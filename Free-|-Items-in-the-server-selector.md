@@ -5,17 +5,15 @@ By default, the `online` section is always used. If you set up [server pinging](
 ```
 item: DIAMOND_SWORD
 data: 0
-enchanted: true
 name: '&aKitPvP Server'
 lore:
   - Lorem ipsum
   - Dolor sit amet
 ```
 * item: The [name of this item](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names).
-* data: Used for e.g wool/glass colors and tool durability. Not present in versions 3.4.0+
-* enchanted: Gives the item a glow. Does not work for all items currently.
+* data: Item data value for <1.13
 * name: Name of the item with color codes
 * lore: Text displayed as description of the item
 
 # Placeholders
-You can use all PlaceholderAPI placeholders (assuming you have installed PlaceholderAPI and all required cloud addons). In addition, ServerSelectorX also adds a couple of placeholders: You can use the placeholders `{online}`, `{max}`, `{ping}` and `{motd}` in your lore (and item name?) if server pinging is enabled
+You can use all PlaceholderAPI placeholders (assuming you have installed PlaceholderAPI and all required cloud addons). In addition, ServerSelectorX also adds a couple of placeholders: You can use the placeholders `{online}`, `{max}` and `{motd}` in your lore (and item name?) if server pinging is enabled
