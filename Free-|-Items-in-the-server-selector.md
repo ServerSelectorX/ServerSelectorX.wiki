@@ -1,7 +1,7 @@
 # Online/Offline
-By default, the `online` section is always used. If you set up [server pinging](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging), the `online` section is used when the server is online, and the `offline` section is used when the server is offline.
+By default, the `offline` section is always used. If you enable server pinging , the `online` section is used when the server is online, and the `offline` section is used when the server is offline.
 
-# Item basics
+# Item options
 ```
 item: DIAMOND_SWORD
 data: 0
