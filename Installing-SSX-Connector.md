@@ -6,7 +6,7 @@ SSX-Connector is responsible for sending information about a server to ServerSel
 It should be installed on all servers visible in a menu. For example, if you have ServerSelectorX installed on your hub server with a plotworld and survival server in the menu, install SSX-Connector on plotworld and survival, and configure them to send data to ServerSelectorX in the hub server.
 
 ## Configuring ServerSelectorX
-To receive data from SSX-Connector, ServerSelectorX needs a network port. This port is configurable in `api.yml`. By default it's set to 9782, but it can be set to any other free port. If you use ServerSelectorX on more than one server, every instance of ServerSelectorX needs its own port.
+To receive data from SSX-Connector, ServerSelectorX needs a network port. This port is configurable in `api.yml`. By default it's set to 9782, but it can be set to any other free port. If you use ServerSelectorX on more than one server, every instance of ServerSelectorX needs its own port. If you are using shared hosting you need to ask your host which port you can use.
 
 After changing the port, use `/ssx reload` to reload the configuration file.
 
