@@ -11,7 +11,7 @@ First, we need to add an extra allocation to all servers with ServerSelectorX in
 8. Go to the "Build Configuration" tab.
 9. In the "Allocation Management" section, where it says "Assign Additional Ports", add the allocation you just created
 
-Now, open ServerSelectorX config.yml or ssx.yml and make sure that the configured port matches the allocation port
+Now, open `config/api.yml` in ServerSelectorX and make sure that the configured port matches the allocation port. If you are using version 2.1.2+, change `host` to `0.0.0.0` here as well.
 
 In SSX-Connector, use the IP address of the `pterodacyl0` interface. (Usually `172.18.0.1`). 
 
