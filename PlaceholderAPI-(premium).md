@@ -29,3 +29,4 @@ Using the [Math](https://api.extendedclip.com/expansions/math/) PlaceholderAPI e
 ```
 %math_{ssx_server_server1_online}+{ssx_server_server2_online}[precision:0]%
 ```
+In `misc.yml`, change `placeholders.offline` from `-` to `0` so the placeholder works even when a server is offline
