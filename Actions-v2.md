@@ -15,6 +15,7 @@ actions:
 ## List of actions
 | Name | Value | Description | Example | 
 | ---- | ----- | ----------- | ------- |
+addeffect | `name:amplifier[:duration]` | Add potion effect to player | `addeffect:SPEED:1` or `addeffect:JUMP:1:60`
 close | - | Close the menu | `close`
 consolecommand | Command without prefix. Use `{player}` for player name. | Execute a command from the console | `consolecommand:economy deposit {player} 100`
 delay | Delay in ticks and action separated by `:` | Execute another action with a delay | `delay:30:message:This message is sent 1.5 seconds later`
@@ -27,7 +28,7 @@ roundrobinserver | Server names separated by `:` | Send a player to a server in 
 server | Server name from BungeeCord config | Teleport a player to a server | `server:skywars1`
 sound | [Sound name](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sounds) | Play sound | `sound:ENTITY_PLAYER_LEVELUP`
 teleport | Location `worldname!x!y!z!yaw!pitch` | Teleport player to a location | `teleport:world!0.5!65!0.5!180!0`
-toggleeffect | Effect name, amplifier and optionally duration | Toggle effect | `toggleeffect:SPEED:1` or `toggleeffect:JUMP:1:60`
+toggleeffect | `name:amplifier[:duration]` | Toggle effect | `toggleeffect:SPEED:1` or `toggleeffect:JUMP:1:60`
 togglehideothers | - | Toggle player hider | `togglehideothers`
 url | URL | Send clickable message to open URL in browser | `url:https://example.com`
 
