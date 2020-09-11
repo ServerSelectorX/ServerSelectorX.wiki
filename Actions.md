@@ -23,7 +23,7 @@ Execute a command. The command is ran by the player using the menu, the player w
 
 `action: 'cmd:gamemode 1'`
 
-## Console command (> v3.6.0)
+## Console command (v3.6.0+)
 Run a command from the console. No slash prefix. Use the `{player}` placeholder for player name.
 
 `action: 'consolecmd:kick {player}`
