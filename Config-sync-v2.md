@@ -22,5 +22,3 @@ directories:
 
 # Additional notes
 * If you are using pterodactyl, make sure to use the correct IP address: `172.18.0.1`. Read more here: [Using SSX-Connector with Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel).
-
-* You can probably ignore the password option. [Premium security explained](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-security).
