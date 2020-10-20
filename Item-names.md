@@ -23,4 +23,4 @@ To use colored items in legacy versions,  use data values. For example, for blue
 item: STAINED_GLASS_PANE
 data: 11
 ```
-You can find these data values in-game in the creative menu if advanced tooltips are enabled (`F3`+`H`).
+You can find these data values in-game in the creative menu with advanced tooltips enabled (`F3`+`H`).
