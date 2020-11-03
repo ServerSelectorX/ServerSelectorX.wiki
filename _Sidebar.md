@@ -14,6 +14,7 @@
 
 # Premium
 [About](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
+[Installation](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions)<br>
 
 ### Installing SSX-Connector
 [Installing SSX-Connector](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector)<br>
