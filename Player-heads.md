@@ -1,18 +1,23 @@
 # Player opening the menu
 ```yaml
-material: 'head:auto'
+material: 'head:auto' # premium
+item: 'head:auto' # free
 ```
 
 # Other player
 Note: These heads may load slow. If you are using the premium version I recommend using a custom texture instead.
 
 Legacy version:
+Use a player name
 ```yaml
-material: 'head:Derkades'
+material: 'head:Derkades' # premium
+item: 'head:Derkades' # free
 ```
 Non-legacy version:
+Use a player UUID
 ```yaml
-material: 'head:09948878-fe20-44e3-a072-42c39869dd1f'
+material: 'head:09948878-fe20-44e3-a072-42c39869dd1f' # premium
+item: 'head:09948878-fe20-44e3-a072-42c39869dd1f' # free
 ```
 If you don't know the UUID, look it up on [mcuuid.net](https://mcuuid.net). Make sure you use the UUID with dashes.
 
