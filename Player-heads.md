@@ -7,13 +7,13 @@ item: 'head:auto' # free
 # Other player
 Note: These heads may load slow. If you are using the premium version I recommend using a custom texture instead.
 
-Legacy version:
+Legacy version (<1.13):
 Use a player name
 ```yaml
 material: 'head:Derkades' # premium
 item: 'head:Derkades' # free
 ```
-Non-legacy version:
+Non-legacy version (1.13+):
 Use a player UUID
 ```yaml
 material: 'head:09948878-fe20-44e3-a072-42c39869dd1f' # premium
