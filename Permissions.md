@@ -1,18 +1,18 @@
-ServerSelectorX
+## ServerSelectorX
 
 `ssx.admin` /ssx command<br>
 `ssx.clearinvbypass` bypass clear inventory on join (if enabled in inventory.yml)<br>
 `ssx.move` bypass `cancel-item-move` in inventory.yml<br>
 `ssx.drop` bypass `cancel-item-drop` in inventory.yml<br>
 
-SSX-Connector
+## SSX-Connector
 
-Version <= 2.1.2
+### Version <= 2.1.2
 
 `ssxc.reload` /ssxc reload<br>
 `ssxc.status` /ssxc status<br>
 `ssxc.count` /ssxc count<br>
 :warning: /ssxc placeholders and /ssxc addons have no permission nodes<br>
 
-Version 2.1.3+
+### Version 2.1.3+
 `ssxc.admin` all /ssxc commands
