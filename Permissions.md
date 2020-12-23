@@ -12,7 +12,7 @@
 `ssxc.reload` /ssxc reload<br>
 `ssxc.status` /ssxc status<br>
 `ssxc.count` /ssxc count<br>
-:warning: /ssxc placeholders and /ssxc addons have no permission nodes<br>
+:warning: /ssxc placeholders and /ssxc addons do not have permission nodes<br>
 
 ### Version 2.1.3+
 `ssxc.admin` all /ssxc commands
