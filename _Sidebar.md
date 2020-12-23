@@ -30,6 +30,7 @@
 [Effects](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects)<br>
 [Sounds](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sounds)<br>
 [PlaceholderAPI](https://github.com/ServerSelectorX/ServerSelectorX/wiki/PlaceholderAPI-(premium))<br>
+[Permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Permissions)<br>
 
 [Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
 [Security](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-security)<br>
