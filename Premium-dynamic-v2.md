@@ -7,7 +7,7 @@ offline:
   material: WOODEN_SWORD
   ..
 dynamic:
-  'whitelist:true':
+  'motd:Example text':
     material: DIAMOND_SWORD
     ..
 ```
