@@ -1,4 +1,6 @@
 * latest: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+* 1.16: https://helpch.at/docs/1.16.2/org/bukkit/Sound.html
+* 1.15: https://helpch.at/docs/1.15/org/bukkit/Sound.html
 * 1.14: https://helpch.at/docs/1.14/org/bukkit/Sound.html
 * 1.13: https://helpch.at/docs/1.13.2/org/bukkit/Sound.html
 * 1.12: https://helpch.at/docs/1.12.2/org/bukkit/Sound.html
