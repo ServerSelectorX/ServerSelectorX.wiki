@@ -24,3 +24,6 @@ item: STAINED_GLASS_PANE
 data: 11
 ```
 You can find these data values in-game in the creative menu with advanced tooltips enabled (`F3`+`H`).
+
+## Dyes in <1.13
+See instructions above. The item name is `INK_SACK` for all colors.
