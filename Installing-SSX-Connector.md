@@ -35,7 +35,7 @@ Addons provide more placeholders, mainly placeholders from other plugins. You sh
 6. Change configuration files for addons to your liking, and use `/ssxc reload` to reload.
 
 ## Additional notes and troubleshooting tips
-* The port you are using must not be used by anything else. Don't use your Minecraft server port.
+* The port you have entered in api.yml must not be used by anything else. Don't use your Minecraft server port.
 * In the connector config file, enter the SSX port, not the Minecraft server port
 * Does SSX-Connector give an "unexpected end of file" error? You have accidentally entered the Minecraft server port.
 * again, do not enter the Minecraft server port. Make sure that ServerSelectorX is running on a *separate* port!! (sorry, this is a common issue)
