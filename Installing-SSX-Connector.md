@@ -22,7 +22,7 @@ SSX-Connector needs to be configured to send data to your ServerSelectorX instan
 Finally, set the server name option (this must match the BungeeCord server name *exactly*) and use `/ssxc reload` to reload the configuration file.
 
 ## Testing
-Check that SSX-Connector is sending data to ServerSelectorX using the `/ssxc status` command. Check that ServerSelectorX is receiving data using the `/ssx status` command. If it doesn't work, check the troubleshooting steps [below](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector#additional-notes-and-troubleshooting-tips)
+Check that SSX-Connector is sending data to ServerSelectorX using the `/ssxc status` command. Check that ServerSelectorX is receiving data using the `/ssx status` command. If it doesn't work, see the troubleshooting steps [below](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector#additional-notes-and-troubleshooting-tips)
 
 ## Installing addons for more placeholders
 Addons provide more placeholders, mainly placeholders from other plugins. You should only install addons you'll actually use and remove addons if you no longer use them, to reduce performance impact.
@@ -38,7 +38,7 @@ Addons provide more placeholders, mainly placeholders from other plugins. You sh
 * The port you are using must not be used by anything else. Don't use your Minecraft server port.
 * In the connector config file, enter the SSX port, not the Minecraft server port
 * Does SSX-Connector give an "unexpected end of file" error? You have accidentally entered the Minecraft server port.
-* again, do not enter the Minecraft server port. Make sure that ServerSelectorX is running on a *separate* port!!
+* again, do not enter the Minecraft server port. Make sure that ServerSelectorX is running on a *separate* port!! (sorry, this is a common issue)
 
 ## Sponge version
 * The Sponge version was made to be as similar to the spigot version as possible. You should be able to follow this guide for setting it up, except for a few minor differences such as HOCON vs YAML configuration format.
