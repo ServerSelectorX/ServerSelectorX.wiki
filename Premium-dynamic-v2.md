@@ -51,7 +51,7 @@ offline:
 ```
 
 # Bedwars game state example
-In this example the bedwars addon is used. Make sure you install the correct SSX-Connector addon depending on which game plugin you are using. This example only works on 1.14 (change the item names if you're using an older version). 
+In this example the bedwars addon is used. Make sure you install the correct SSX-Connector addon depending on which game plugin you are using. This example only works on 1.13+ (change the item names if you're using an older version). 
 ```yaml
 dynamic:
   "bw-state:Waiting":
@@ -65,7 +65,7 @@ dynamic:
     name: 'Bedwars'
     lore: ['You can't join right now, a game is in progress']
 
-online: #fallback for when bw-state is neither Waiting nor Playing
+online: # fallback for when bw-state is neither Waiting nor Playing
   material: GREEN_WOOL
   name: 'Bedwars'
   lore: ['The server is online']
