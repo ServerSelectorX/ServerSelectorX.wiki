@@ -25,9 +25,9 @@ Finally, set the server name option (this must match the BungeeCord server name 
 Check that SSX-Connector is sending data to ServerSelectorX using the `/ssxc status` command. Check that ServerSelectorX is receiving data using the `/ssx status` command. If it doesn't work, see the troubleshooting steps [below](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector#additional-notes-and-troubleshooting-tips)
 
 ## Installing addons for more placeholders
-Addons provide more placeholders, mainly placeholders from other plugins. You should only install addons you'll actually use and remove addons if you no longer use them, to reduce performance impact.
+Addons provide more placeholders, mainly placeholders from other plugins. You should only install addons you'll actually use and remove addons if you no longer use them, to reduce performance impact. Addons do not work on Sponge, only on Spigot.
 
-1. Download the [latest addons archive](https://github.com/ServerSelectorX/Connector-Addons/archive/v2.zip) (spigot only)
+1. Download the [latest addons archive](https://github.com/ServerSelectorX/Connector-Addons/archive/v2.zip)
 2. Addons consist of a `.class` file and optionally a `.yml` file. You can ignore any other files, unless you know what they are for and need them. The `README.md` file contains information on how to write an addon.
 3. Look through the list of addons to see if you want to install any on your server. For those addons, drag the `.class` file, and `.yml` file if they have one, to the `plugins/SSX-Connector/addons` folder.
 4. Restart or reload the server
