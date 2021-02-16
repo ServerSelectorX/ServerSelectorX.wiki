@@ -16,7 +16,6 @@ You can use any ServerSelectorX server placeholder in other plugins that support
 ```
 %ssx_server_<servername>_<placeholdername>%
 ```
-In versions older than 2.1.0, use `serverselectorx` instead of `ssx`.
 
 To get the server status use `status`. The online/offline text is configurable in misc.yml
 
