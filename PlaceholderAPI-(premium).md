@@ -10,8 +10,6 @@ If a placeholder is not working, first check if it's really an SSX issue by tryi
 - Use those placeholders like regular SSX placeholders in the menu (using {}, not %%)
 
 # In other plugins
-Do **not** use `/papi ecloud download ServerSelectorX`! This expansion was not made by me and it only supports older versions of ServerSelectorX. You don't need to download anything to be able to use SSX with PAPI.
-
 You can use any ServerSelectorX server placeholder in other plugins that support PlaceholderAPI:
 ```
 %ssx_server_<servername>_<placeholdername>%
