@@ -1,5 +1,7 @@
 This guide assumes that you are the panel administrator. If not, contact your server host. 
 
+This guide has a lot of different IP addresses and steps. Many people mix them up and wonder why it is not working. Please read this *entire* wiki page carefully and follow the instructions *exactly*
+
 First, we need to add an extra allocation to all servers with ServerSelectorX installed (usually just your hub server).
 
 1. Go to the admin control panel
