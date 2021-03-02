@@ -13,6 +13,7 @@ First, we need to add an extra allocation to all servers with ServerSelectorX in
 7. Select the server with ServerSelectorX (usually the hub server)
 8. Go to the "Build Configuration" tab.
 9. In the "Allocation Management" section, where it says "Assign Additional Ports", add the allocation you just created
+10. You are NOT done! Continue reading below
 
 # Configuring ServerSelectorX
 Now, open `config/api.yml` in ServerSelectorX and make sure that the configured port matches the allocation port. If you are using version 2.1.2+, change `host` to `0.0.0.0` here as well.
