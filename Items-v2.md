@@ -31,7 +31,7 @@ material: IRON_SWORD
 enchanted: true
 hide-flags: true
 ```
-Hide enchantments and unbreakable using NBT (you probably should just use `hide-flags: true`)
+Hide enchantments and unbreakable using NBT (you should just use `hide-flags: true`, this is example purposes only)
 ```yaml
 material: IRON_SWORD
 enchanted: true
