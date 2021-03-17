@@ -1,4 +1,4 @@
-This wiki page is for SSX Premium 2.0.2+
+This page is for the premium version! The free wiki page is [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions).
 
 The `actions` option specifies what the plugin should do when a player clicks an item. An action consists of an action type (e.g. `server`), a colon (:) then text. Some actions don't have a value, in which case you only put the action without a colon.
 
