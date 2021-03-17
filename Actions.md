@@ -1,3 +1,5 @@
+This page is for the free version! The premium wiki page is [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions-v2).
+
 # Action
 The `action` option specifies what the plugin should do when a player clicks an item. It consists of a prefix (e.g. `srv`), a colon (`:`) then text.
 
