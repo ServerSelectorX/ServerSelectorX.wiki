@@ -17,6 +17,7 @@ actions:
 | ---- | ----- | ----------- | ------- |
 addeffect | `name:amplifier[:duration]` | Add potion effect to player | `addeffect:SPEED:1` or `addeffect:JUMP:1:60`
 close | - | Close the menu | `close`
+chatcomponent | Send advanced messages, see `config/chatcomponents.yml` | `chatcomponent:examplemessage`
 consolecommand | Command without prefix. Use `{player}` for player name. | Execute a command from the console | `consolecommand:economy deposit {player} 100`
 delay | Delay in ticks and action separated by `:` | Execute another action with a delay | `delay:30:message:This message is sent 1.5 seconds later`
 message | Text (colors supported) | Send a chat message | `message:&4Hello`
