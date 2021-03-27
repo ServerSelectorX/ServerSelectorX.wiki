@@ -14,6 +14,15 @@ Click on the link for your Minecraft and ServerSelectorX version for a list of i
 | non-legacy | 1.16 | https://helpch.at/docs/1.16.4/org/bukkit/Material.html
 | non-legacy | latest | https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 
+Common weird names in legacy versions
+* Crafting table `WORKBENCH`
+* Gunpowder `SULPHUR`
+* All dyes `INK_SACK`
+* Acacia and dark oak logs `LOG_2`
+* Shovels `*_SPADE`
+* Minecart TNT `EXPLOSIVE_MINECART`
+* Mushroom blocks `HUGE_MUSHROOM_1` and `HUGE_MUSHROOM_2`
+
 ## Player heads
 Go [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads)
 
