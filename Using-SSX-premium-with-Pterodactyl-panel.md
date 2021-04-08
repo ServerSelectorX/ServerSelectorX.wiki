@@ -23,10 +23,11 @@ In SSX-Connector, use the IP address `172.18.0.1`
 
 # Troubleshooting
 * **Did you enter `127.0.0.1` for the allocation and `172.18.0.1` in the config? (127 =/= 172!)**
-* Did you enter the same port in the allocation and the config files for ServerSelectorX and ServerSelectorX-Connector?
+* Did you remember to change the `host` option in `api.yml`?
+* Did you enter the same port in the allocation and the config files for ServerSelectorX and SSX-Connector?
 * Are all servers on the same machine? If not, these instructions will not work for you.
-* Is the allocation assigned to the server with ServerSelectorX?
+* Is the allocation assigned to the server with ServerSelectorX (the hub server)?
 * Is the port not used anywhere else?
-* Is the allocation set as secondary? The primary port is what the Minecraft server runs on.
+* Is the allocation set as secondary (the primary port is what the Minecraft server runs on)?
 * Is your `pterodactyl0` interface using a network different from `172.18.0.0/24`?
 * A firewall on the host may be blocking connections
