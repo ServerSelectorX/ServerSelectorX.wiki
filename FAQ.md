@@ -1,4 +1,4 @@
-## Teleport to spawn when going back to the hub serverr
+## Teleport to spawn when going back to the hub server
 Use this plugin: https://www.spigotmc.org/resources/spawnx.46890/
 
 ## "Nothing to pass through" in chat or teleporting when clicking the item
