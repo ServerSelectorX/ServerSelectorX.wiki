@@ -32,6 +32,6 @@ sound | [Sound name](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sou
 teleport | Location `worldname!x!y!z!yaw!pitch` | Teleport player to a location | `teleport:world!0.5!65!0.5!180!0`
 toggleeffect | `name:amplifier[:duration]` | Toggle effect | `toggleeffect:SPEED:1` or `toggleeffect:JUMP:1:60`
 togglehideothers | - | Toggle player hider | `togglehideothers`
-url | URL | Send clickable message to open URL in browser (DEPRECATED: use `advmessage`)| `url:https://example.com`
+url | URL | Send clickable message to open URL in browser | `url:https://example.com`
 
        
