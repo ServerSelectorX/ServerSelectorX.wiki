@@ -16,8 +16,9 @@ actions:
 | Name | Value | Description | Example | 
 | ---- | ----- | ----------- | ------- |
 addeffect | `name:amplifier[:duration]` | Add potion effect to player | `addeffect:SPEED:1` or `addeffect:JUMP:1:60`
+advmessage | [message](https://docs.adventure.kyori.net/minimessage.html#the-components) | Send advanced messages using the Adventure text library | See [documentation](https://docs.adventure.kyori.net/minimessage.html#the-components)
 close | - | Close the menu | `close`
-chatcomponent | Message name in `config/chatcomponents.yml` | Send advanced messages | `chatcomponent:examplemessage`
+chatcomponent | Message name in `config/chatcomponents.yml` | Send advanced messages (DEPRECATED: use `advmessage`) | `chatcomponent:examplemessage`
 consolecommand | Command without prefix. Use `{player}` for player name. | Execute a command from the console | `consolecommand:economy deposit {player} 100`
 delay | Delay in ticks and action separated by `:` | Execute another action with a delay | `delay:30:message:This message is sent 1.5 seconds later`
 message | Text (colors supported) | Send a chat message | `message:&4Hello`
@@ -31,6 +32,6 @@ sound | [Sound name](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sou
 teleport | Location `worldname!x!y!z!yaw!pitch` | Teleport player to a location | `teleport:world!0.5!65!0.5!180!0`
 toggleeffect | `name:amplifier[:duration]` | Toggle effect | `toggleeffect:SPEED:1` or `toggleeffect:JUMP:1:60`
 togglehideothers | - | Toggle player hider | `togglehideothers`
-url | URL | Send clickable message to open URL in browser | `url:https://example.com`
+url | URL | Send clickable message to open URL in browser (DEPRECATED: use `advmessage`)| `url:https://example.com`
 
        
