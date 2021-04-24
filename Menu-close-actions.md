@@ -8,8 +8,19 @@ Add to your menu file:
 on-close:
   - reasons: [player, item]
     actions:
-      - message:example
+      - message:You closed the menu by clicking on an item or pressing the menu close key
   - reasons: [player]
     actions:
-      - message:example
+      - message:You closed the menu by pressing the menu close key
+```
+
+Now, clicking on an item with `actions: [close]` will send in chat:
+```
+You closed the menu by clicking on an item or pressing the menu close key
+```
+
+And when closing the menu using a keyboard key:
+```
+You closed the menu by clicking on an item or pressing the menu close key
+You closed the menu by pressing the menu close key
 ```
