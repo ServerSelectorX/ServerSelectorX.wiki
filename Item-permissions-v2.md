@@ -1,3 +1,6 @@
+OUT OF DATE
+GO HERE https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium
+
 Add the `permission` option and `no-permission:` section to an item to change the item appearance and actions based on whether a player does or does not have a permission. Example:
 ```yaml
   4:
