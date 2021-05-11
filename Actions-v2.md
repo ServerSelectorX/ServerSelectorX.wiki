@@ -24,7 +24,7 @@ delay | Delay in ticks and action separated by `:` | Execute another action with
 message | Text (colors supported) | Send a chat message | `message:&4Hello`
 firstavailableserver | Server names separated by `:` | Send a player to the first available server | `firstavailableserver:skyblock1:skyblock2:skyblock3`
 openmenu | Menu name (file name without extension) | Open a menu | `openmenu:lobbies`
-playercommand | Command without prefix | Execute a command as the player | `playercommand:home`
+playercommand | Command without slash prefix | Execute a command as the player | `playercommand:home`
 randomserver | Server names separated by `:` | Send a player to a random server | `randomserver:skyblock1:skyblock2:skyblock3`
 roundrobinserver | Server names separated by `:` | Send a player to a server in round robin mode | `roundrobinserver:skyblock1:skyblock2:skyblock3`
 server | Server name from BungeeCord config | Teleport a player to a server | `server:skywars1`
