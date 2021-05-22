@@ -17,7 +17,7 @@ Click on the link for your Minecraft and ServerSelectorX version for a list of i
 Common weird names in legacy versions
 * Crafting table `WORKBENCH`
 * Gunpowder `SULPHUR`
-* All dyes `INK_SACK`
+* All dyes `INK_SACK` (with data values, see below)
 * Acacia and dark oak logs `LOG_2`
 * Shovels `*_SPADE`
 * Minecart TNT `EXPLOSIVE_MINECART`
