@@ -82,7 +82,9 @@ give:
 Read [this](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Motd-with-SSX-Connector)
 
 ## Use special characters in item name / lore
-Use the unicode escape sequence. First, look up the unicode ID for your character on [wikipedia](https://en.wikipedia.org/wiki/List_of_Unicode_characters). For example: `U+00B1` for `±`. Then, in the config use `\u00b1`. Make sure to use double quotes for strings where you use these characters! Example:
+Try adding `--Dfile.encoding=utf-8` to the server start parameters. If you can't do this or it doesn't work, you have to use unicode escape sequences as described below.
+
+First, look up the unicode ID for your character on [wikipedia](https://en.wikipedia.org/wiki/List_of_Unicode_characters). For example: `U+00B1` for `±`. Then, in the config use `\u00b1`. Make sure to use double quotes for strings where you use these characters! Example:
 ```yaml
 lore:
   - "Some number: 30 \u00b1 5\u0025"
@@ -92,5 +94,5 @@ output:
 Some number: 30 ± 5%
 ```
 
-## Non-latin characters show as squares and question marks
-LINREUISHIAN#7435 solved this by adding `--Dfile.encoding=utf-8` to the server start parameters
+## Heads do not show the enchantment effect
+This is a Minecraft client issue: https://bugs.mojang.com/browse/MC-69683
