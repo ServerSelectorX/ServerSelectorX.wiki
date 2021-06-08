@@ -8,8 +8,7 @@ item: 'head:auto' # free
 
 ### Free version
 
-For legacy versions (<1.13):
-Use a player name
+For legacy versions (<1.13) use a player name:
 ```yaml
 item: 'head:Derkades'
 ```
