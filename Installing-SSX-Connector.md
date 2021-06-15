@@ -39,6 +39,7 @@ Addons provide more placeholders, mainly placeholders from other plugins. You sh
 * In the connector config file, enter the SSX port, not the Minecraft server port
 * Does SSX-Connector give an "unexpected end of file" error? You have accidentally entered the Minecraft server port.
 * again, do not enter the Minecraft server port. Make sure that ServerSelectorX is running on a *separate* port!! (sorry, this is a common issue)
+* if you're using Pterodactyl panel see [this wiki page](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)
 
 ## Sponge version
 * The Sponge version was made to be as similar to the spigot version as possible. You should be able to follow this guide for setting it up, except for a few minor differences such as HOCON vs YAML configuration format.
