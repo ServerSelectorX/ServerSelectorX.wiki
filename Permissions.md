@@ -5,6 +5,8 @@
 `ssx.move` bypass `cancel-item-move` in inventory.yml<br>
 `ssx.drop` bypass `cancel-item-drop` in inventory.yml<br>
 
+Permissions for clicking items etc is configurable. See the [Per icon permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Per-icon-permissions-premium) wiki page for menu item permissions.
+
 ## SSX-Connector
 
 ### Version <= 2.1.2
