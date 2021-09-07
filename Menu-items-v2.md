@@ -7,6 +7,7 @@ A simple item contains the standard [item options](https://github.com/ServerSele
 ```yaml
 2:
   material: GOLD_BLOCK
+  title: 'Something'
   actions:
    - close
 ```
