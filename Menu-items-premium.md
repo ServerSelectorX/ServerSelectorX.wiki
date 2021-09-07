@@ -1,3 +1,7 @@
+THIS WIKI PAGE IS OUTDATED
+GO HERE: https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2
+
+
 Menu items have a different structure depending on whether their (first) action is srv or something else.
 
 ## Server items
