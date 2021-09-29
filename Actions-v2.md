@@ -18,7 +18,7 @@ actions:
 addeffect | `name:amplifier[:duration]` | Add potion effect to player | `addeffect:SPEED:1` or `addeffect:JUMP:1:60`
 advmessage | [message](https://docs.adventure.kyori.net/minimessage.html#the-components) | Send advanced messages using the Adventure text library (SSX v2.1.6+) | See [documentation](https://docs.adventure.kyori.net/minimessage.html#the-components) and [live web editor](https://webui.adventure.kyori.net/)
 close | - | Close the menu | `close`
-chatcomponent | Message name in `config/chatcomponents.yml` | Send advanced messages (DEPRECATED: use `advmessage`) | `chatcomponent:examplemessage`
+chatcomponent | Message name in `config/chatcomponents.yml` | Send advanced messages (removed in 2.1.9: use `advmessage`) | `chatcomponent:examplemessage`
 consolecommand | Command without prefix. Use `{player}` for player name. | Execute a command from the console | `consolecommand:economy deposit {player} 100`
 delay | Delay in ticks and action separated by `:` | Execute another action with a delay | `delay:30:message:This message is sent 1.5 seconds later`
 message | Text (colors supported) | Send a chat message | `message:&4Hello`
