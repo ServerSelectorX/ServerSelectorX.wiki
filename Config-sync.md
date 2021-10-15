@@ -1,3 +1,5 @@
+This wiki page is outdated, please go to https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2
+
 # Introduction
 When config sync is enabled, ServerSelectorX can retrieve configuration files from a different instance of ServerSelectorX. For example, ServerSelectorX in your survival server can retrieve configuration files from ServerSelectorX in your hub server. This is useful if, for example, you want to have a /server command to open a menu with servers to go to on all servers, without copying config files to all servers every time you make an edit.
 
