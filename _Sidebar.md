@@ -34,4 +34,3 @@
 [Config sync](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
 [Menu close actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-close-actions)<br>
 [Permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Permissions)<br>
-[Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
