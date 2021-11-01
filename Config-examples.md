@@ -1,3 +1,3 @@
-Config files (default and third party): https://cloud.derkad.es/s/e7BcXkPT5tD2FWx
+Config files (default and third party): https://cloud.rkslot.nl/s/e7BcXkPT5tD2FWx
 
-Please share your config files here: https://cloud.derkad.es/s/aRcQFw8tyKedDmT. Put your name or website in the filename so I can add credits. If you have multiple files, please upload as a zip (or tar, rar, 7z, whatever). By uploading you agree that the config files can be used by others for any purpose. Don't get mad if they steal your ideas.
+Please share your config files here: https://cloud.rkslot.nl/s/aRcQFw8tyKedDmT. Put your name or website in the filename so I can add credits. If you have multiple files, please upload as a zip (or tar, rar, 7z, whatever). By uploading you agree that the config files can be used by others for any purpose. Don't get mad if they steal your ideas.
