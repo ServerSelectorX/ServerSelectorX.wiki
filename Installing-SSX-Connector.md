@@ -44,4 +44,4 @@ Addons provide more placeholders, mainly placeholders from other plugins. You sh
 ## Sponge version
 * The Sponge version was made to be as similar to the spigot version as possible. You should be able to follow this guide for setting it up, except for a few minor differences such as HOCON vs YAML configuration format.
 * Addons made for Spigot will not work on Sponge.
-* Download here: https://cloud.derkad.es/s/6s2LsiFREEXG7sS
+* Download here: https://cloud.rkslot.nl/s/6s2LsiFREEXG7sS
