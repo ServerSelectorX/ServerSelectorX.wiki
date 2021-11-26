@@ -3,7 +3,6 @@
 [Item names](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names)<br>
 [Sound names](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sound-names)<br>
 [Slot numbers](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Slot-numbers)<br>
-[Player heads](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads)<br>
 
 # Free
 [YouTube tutorials](https://github.com/ServerSelectorX/ServerSelectorX/wiki/YouTube-tutorials)<br>
