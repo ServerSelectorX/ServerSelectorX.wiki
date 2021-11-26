@@ -5,9 +5,6 @@ material: 'head:auto'
 
 ## Other player
 
-
-### Premium version
-
 All Minecraft versions use UUIDs.
 ```yaml
 material: 'head:09948878-fe20-44e3-a072-42c39869dd1f'
