@@ -6,6 +6,7 @@ Items sections are universal across the plugin. Whether an item is in the hotbar
 | `data` | optional | `0` | Legacy versions only. [Data value](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names#colors).
 | `title` | optional | ` ` | Item display name
 | `lore` | optional | `[]` | Item description/lore
+| `minimessage` | optional | `false` | Use adventure minimessage for title/lore
 | `enchanted` | optional | `false` | Add an unbreaking enchantment to the item
 | `hide-flags` | optional | `false` | Hide item info such as attack damage and enchantments
 | `amount` | optional | `1` | Number of items in the slot. Value 1-64.
