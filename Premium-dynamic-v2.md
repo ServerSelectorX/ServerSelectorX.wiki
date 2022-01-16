@@ -30,7 +30,7 @@ Player specific placeholders are placeholders that have a different value for ea
 If you are missing placeholders, install the appropriate [SSX-Connector addons](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector#installing-addons-for-more-placeholders).
 
 # Comparing numbers
-When the placeholder values are numbers you can use different comparison modes `more`, `less`, `equal` (default). For example, to change the wool color based on the number of players online:
+When the placeholder values are numbers you can use different comparison modes `more`, `less`, `equals` (default). For example, to change the wool color based on the number of players online:
 ```yaml
 dynamic:
 
