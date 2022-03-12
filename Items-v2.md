@@ -10,7 +10,7 @@ Items sections are universal across the plugin. Whether an item is in the hotbar
 | `enchanted` | optional | `false` | Add an unbreaking enchantment to the item
 | `hide-flags` | optional | `false` | Hide item info such as attack damage and enchantments
 | `amount` | optional | `1` | Number of items in the slot. Value 1-64.
-| `durability` | optional | - | Durability for damageable items for non-legacy versions only. For legacy versions use `data`. Only available in version 2.1.3+
+| `durability` | optional | - | Durability for damageable items for non-legacy versions only. For legacy versions use `data`.
 | `nbt` | optional | - | Custom item NBT, see below for an example
 
 # Examples
