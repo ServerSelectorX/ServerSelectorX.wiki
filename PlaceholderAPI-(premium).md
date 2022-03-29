@@ -18,8 +18,8 @@ You can use any ServerSelectorX server placeholder in other plugins that support
 To get the server status use `status` for `<placeholdername>`. The online/offline text is configurable in misc.yml
 
 Examples:
-- {whitelist} placeholder from smp: `%serverselectorx_server_smp_whitelist%`
-- creative server status: `%serverselectorx_server_creative_status%`
+- {whitelist} placeholder from smp: `%ssx_server_smp_whitelist%`
+- creative server status: `%ssx_server_creative_status%`
 
 ## Example: Displaying total online count of multiple servers
 Using the [Math](https://api.extendedclip.com/expansions/math/) PlaceholderAPI expansion, you can display the sum of multiple placeholders. Use the PlaceholderAPI placeholders as described above. For example, to display the  total online count of `server1` and `server2`:
