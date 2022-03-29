@@ -10,6 +10,8 @@ If a placeholder is not working, first check if it's really an SSX issue by tryi
 - Use those placeholders like regular SSX placeholders in the menu (using {}, not %%)
 
 # In other plugins
+Note: Do not read this if you want to use placeholders in ServerSelectorX menus! Just use placeholders directly, so `{online}` instead of `%ssx_server_something_online%`
+
 You can use any ServerSelectorX server placeholder in other plugins that support PlaceholderAPI:
 ```
 %ssx_server_<servername>_<placeholdername>%
