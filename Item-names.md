@@ -15,7 +15,8 @@ Click on the link for your Minecraft and ServerSelectorX version for a list of i
 | non-legacy | 1.17 | https://helpch.at/docs/1.17.1/org/bukkit/Material.html
 | non-legacy | latest | https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 
-Common weird names in legacy versions
+Weird names in legacy versions:
+* Clock `WATCH`
 * Crafting table `WORKBENCH`
 * Gunpowder `SULPHUR`
 * All dyes `INK_SACK` with data values
