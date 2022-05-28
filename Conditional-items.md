@@ -8,6 +8,8 @@ item:
   
   # Use placeholders from the 'survival' server
   server-name: survival
+  # Set item type
+  material: GRASS_BLOCK
   # Set item title to 'Survival' in red color
   title: "Survival"
   # Set item description
@@ -43,6 +45,10 @@ item:
       actions:
         - 'message:Sorry, the server is full'
 ```
+
+## Item options
+
+A list of all item options can be found [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2).
 
 ## Conditional types
 
