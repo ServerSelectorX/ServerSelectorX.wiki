@@ -3,7 +3,7 @@ Items sections are universal across the plugin. Whether an item is in the hotbar
 | Name | Required? | Default value | Description
 | ---- | --------- | ------------- | -----------
 | `material` | required | - | [Item name](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names) or [player head](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads). Prefix with `!` to parse PAPI placeholders: `!%player_item_in_hand%`
-| `data` | optional | `0` | Legacy versions only. [Data value](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names#colors).
+| `data` | optional | `0` | Legacy versions only. [Data value](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names#colors). This option has been removed in v3, in this version 'durability' should be used instead.
 | `title` | optional | ` ` | Item display name
 | `lore` | optional | `[]` | Item description/lore
 | `minimessage` | optional | `false` | Use adventure minimessage for title/lore
