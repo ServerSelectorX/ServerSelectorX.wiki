@@ -43,4 +43,36 @@ item:
       actions:
         - 'message:Sorry, the server is full'
 ```
-      
+
+## Conditional types
+
+### `current-server`
+
+Checks whether `server-name` for this item is equal to `server-name` in misc.yml
+
+### `has-effect`
+
+Checks whether the player has a potion effect. Set `effect-type` to the [potion effect type](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects) you want to check for.
+
+### `papi`
+
+Checks for the value of a PlaceholderAPI placeholder. Options:
+- `placeholder-name` - The name of the placeholder to check, without percentage symbols
+- `placeholder-value` - The value that this placeholder should have
+- `placeholder-comparison` (optional) - The comparison mode to use, can be `equals` (default), `less`, or `more`
+
+### `permissions`
+
+Checks whether the player has a permission, configured using the `permission` option. Note that you can check if the player does *not* have permission by setting `invert-condition: true`.
+
+### `server-online`
+
+Checks whether the server (as specified using the `server-name` option) is online. Note that you can check if the server is *offline* by setting `invert-condition: true`.
+
+### `server-placeholder`
+
+Checks the value of a server placeholder, sent using SSX-Connector. Options:
+- `server-name` - The server to use for placeholders 
+- `placeholder-name` - The name of the placeholder to check, without braces
+- `placeholder-value` - The value that this placeholder should have 
+- `placeholder-comparison` (optional) - The comparison mode to use, can be `equals` (default), `less`, or `more`
