@@ -28,6 +28,7 @@
 [Sounds](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sounds)<br>
 [PlaceholderAPI](https://github.com/ServerSelectorX/ServerSelectorX/wiki/PlaceholderAPI-(premium))<br>
 [Player heads](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads-premium-version)<br>
+[Conditional items (upcoming in v3](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Conditional-items)<br>
 
 ### Configuration (advanced)
 [Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
