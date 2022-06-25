@@ -93,3 +93,26 @@ Checks the value of a server placeholder, sent using SSX-Connector. Options:
 - `placeholder-name` - The name of the placeholder to check, without braces
 - `placeholder-value` - The value that this placeholder should have 
 - `placeholder-comparison` (optional) - The comparison mode to use, can be `equals` (default), `less`, or `more`
+
+## Notes regarding items in menus
+Every item is in a section corresponding to its [position in a menu](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Slot-numbers). For example:
+```yaml
+menu:
+  # This item will appear in the eighth column of the first row
+  7:
+    material: STONE
+    # other item options here
+
+  # This item will appear in the second column of the third row
+  19:
+    material: STONE
+    # other item options here
+
+  # You can specify multiple slot numbers at once
+  '10,12,14':
+    material: GLASS_PANE
+ 
+  # Or use 'fill' to fill all remaining empty slots
+  fill:
+    material: GLASS_PANE
+```
