@@ -56,7 +56,7 @@ item:
 | `enchanted` | optional | `false` | Add an unbreaking enchantment to the item
 | `hide-flags` | optional | `true` | Hide item info such as attack damage and enchantments
 | `amount` | optional | `1` | Number of items in the slot. Value 1-64.
-| `durability` | optional | - | Item durability. Can also be used to set [item variant for legacy versions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names#colors).
+| `durability` | optional | - | Item durability. Can also be used to set [item variant for legacy versions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names#colors-in-113=).
 | `nbt` | optional | - | Custom item NBT, see below for an example
 
 ## Conditional types
