@@ -27,7 +27,7 @@ item:
     # First condition - check whether the server is online (this uses the server-name option we defined above)
     - type: server-online
       # Invert the condition, so this will match when the server is NOT online
-      invert-conditions: true
+      invert-condition: true
       # Change the item name to a red color
       title: '&cSurvival'
       # Change what happens when the item is clicked
