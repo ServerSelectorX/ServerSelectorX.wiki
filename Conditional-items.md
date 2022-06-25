@@ -1,4 +1,6 @@
-Please note that conditional items are new in version 3, which is currently in beta. Ignore this wiki page if you are using v2.x.x.
+This page is for v3. If you are using v2, please see [this wiki page](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2) instead.
+
+---
 
 Whether you are configuring a hotbar item or an item in the menu, the configuration is the same.
 
