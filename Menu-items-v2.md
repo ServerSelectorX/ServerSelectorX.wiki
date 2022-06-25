@@ -1,3 +1,7 @@
+This page is for v2. If you are using v3, please see [this wiki page](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Conditional-items) instead.
+
+---
+
 There are two types of menu items:
 * **Simple**: Items without server status or server placeholders (PlaceholderAPI placeholders do work).
 * **Advanced**: Items that are linked to a server, and can change depending on the status of that server. You can use placeholders like player count and the game status of your game plugin.
