@@ -1,4 +1,4 @@
-Please note that conditional items are new in version 3, which is currently unreleased. Ignore this wiki page if you are using v2.x.x.
+Please note that conditional items are new in version 3, which is currently in beta. Ignore this wiki page if you are using v2.x.x.
 
 Conditional items are best explained by an example:
 
@@ -47,8 +47,17 @@ item:
 ```
 
 ## Item options
-
-A list of all item options can be found [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2).
+| Name | Required? | Default value | Description
+| ---- | --------- | ------------- | -----------
+| `material` | required | - | [Item name](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names) or [player head](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads). Prefix with `!` to parse PAPI placeholders: `!%player_item_in_hand%`
+| `title` | optional | a space | Item display name
+| `lore` | optional | `[]` | Item description/lore
+| `minimessage` | optional | `false` | Use adventure minimessage for title/lore
+| `enchanted` | optional | `false` | Add an unbreaking enchantment to the item
+| `hide-flags` | optional | `true` | Hide item info such as attack damage and enchantments
+| `amount` | optional | `1` | Number of items in the slot. Value 1-64.
+| `durability` | optional | - | Item durability. Can also be used to set [item variant for legacy versions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names#colors).
+| `nbt` | optional | - | Custom item NBT, see below for an example
 
 ## Conditional types
 
