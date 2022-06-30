@@ -80,7 +80,7 @@ Checks for the value of a PlaceholderAPI placeholder. Options:
 - `placeholder-value` - The value that this placeholder should have
 - `placeholder-comparison` (optional) - The comparison mode to use, can be `equals` (default), `less`, or `more`
 
-### `permissions`
+### `permission`
 
 Checks whether the player has a permission, configured using the `permission` option. Note that you can check if the player does *not* have permission by setting `invert-condition: true`.
 
