@@ -57,3 +57,5 @@ give:
 
 ## Menus
 Unfortunately, menus have no clear migration path. I would recommend starting by reading [this wiki page](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Conditional-items) describing the new configuration syntax.
+
+Items with no online/offline sections don't require any changes. Online, offline and dynamic sections should be changed using the new conditional format.
