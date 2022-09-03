@@ -96,6 +96,9 @@ Checks the value of a server placeholder, sent using SSX-Connector. Options:
 - `placeholder-value` - The value that this placeholder should have 
 - `placeholder-comparison` (optional) - The comparison mode to use, can be `equals` (default), `less`, or `more`
 
+### `open-menu`
+Check whether the player has an open menu. Use this for a hotbar item to change it when the menu is open.
+
 ## Notes regarding items in menus
 Every item is in a section corresponding to its [position in a menu](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Slot-numbers). For example:
 ```yaml
