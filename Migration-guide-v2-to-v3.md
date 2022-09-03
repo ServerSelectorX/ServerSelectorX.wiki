@@ -59,3 +59,21 @@ give:
 Unfortunately, menus have no clear migration path. I would recommend starting by reading [this wiki page](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Conditional-items) describing the new configuration syntax.
 
 Items with no online/offline sections don't require any changes. Online, offline and dynamic sections should be changed using the new conditional format.
+
+### Example: online/offline
+Before
+```yaml
+connector: yourserver
+offline:
+  [OFFLINE OPTIONS]
+online:
+  [ONLINE OPTIONS]
+```
+After
+```yaml
+server-name: yourserver
+[OFFLINE OPTIONS]
+conditional:
+  - type: server-online
+    [ONLINE OPTIONS]
+```
