@@ -3,12 +3,11 @@ By default, the `offline` section is always used. If you enable server pinging ,
 
 # Item options
 ```
-item: DIAMOND_SWORD
+item: BED
 data: 0
-name: '&aKitPvP Server'
+name: '&aBedwars Server'
 lore:
-  - Lorem ipsum
-  - Dolor sit amet
+  - Bedwars
 ```
 * item: The [name of this item](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names).
 * data: Item data value for <1.13
