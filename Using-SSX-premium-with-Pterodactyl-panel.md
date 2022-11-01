@@ -29,5 +29,5 @@ In SSX-Connector, use the IP address `172.18.0.1`
 * Is the allocation assigned to the server with ServerSelectorX (the hub server)?
 * Is the port not used anywhere else?
 * Is the allocation set as secondary (the primary port is what the Minecraft server runs on)?
-* Is your `pterodactyl0` interface using a network different from `172.18.0.0/24`? `ip a show dev pterodactyl0`
+* Is your `pterodactyl0` interface using a network different from `172.18.0.0/24`? Run the command `ip a show dev pterodactyl0` and check `inet`
 * A firewall on the host may be blocking connections
