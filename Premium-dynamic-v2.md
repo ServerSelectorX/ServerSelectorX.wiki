@@ -1,3 +1,5 @@
+This page is for v2 only. For v3, see https://github.com/ServerSelectorX/ServerSelectorX/wiki/Conditional-items instead
+
 You can change the item based on any placeholder. For example, you can change the item based on the {motd} placeholder, like this:
 ```yaml
 online:
