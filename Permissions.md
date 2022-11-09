@@ -11,7 +11,7 @@ Permissions for items, menus, etc are configurable separately. See:
 
 ## SSX-Connector
 
-### Version <= 2.1.2
+### Version 2.1.2 and below
 
 `ssxc.reload` /ssxc reload<br>
 `ssxc.status` /ssxc status<br>
