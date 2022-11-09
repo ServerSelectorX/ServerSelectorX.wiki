@@ -1,3 +1,7 @@
+This wiki page is for v2. For v3, please see https://github.com/ServerSelectorX/ServerSelectorX/wiki/Conditional-items
+
+---
+
 Add the 'permission' option to your item, with any permission. 
 Copy one of your existing online, offline or dynamic sections, and call it 'no-permission'. When a player clicks on an item when they have no permission, the action(s) will not be executed and the menu will stay open.
 
