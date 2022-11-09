@@ -32,7 +32,7 @@
 
 
 ### Configuration (advanced)
-[Dynamic items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
+[Dynamic items (v2)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
 [Config sync](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
 [Menu close actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-close-actions)<br>
 [Permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Permissions)<br>
