@@ -73,6 +73,17 @@ Checks whether `server-name` for this item is equal to `server-name` in misc.yml
 
 Checks whether the player has a potion effect. Set `effect-type` to the [potion effect type](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects) you want to check for.
 
+### `in-world` (v3.0.1+)
+
+Checks whether the player is in a specific world, or in one of multiple worlds. Set either `world` to a single world name, or `worlds` to a list of worlds.
+
+```yaml
+conditional:
+  - type: in-world
+    worlds: [hub1, hub2, hub3]
+    actions: ['message:You cannot use this item in hub']
+```
+
 ### `papi`
 
 Checks for the value of a PlaceholderAPI placeholder. Options:
@@ -83,6 +94,14 @@ Checks for the value of a PlaceholderAPI placeholder. Options:
 ### `permission`
 
 Checks whether the player has a permission, configured using the `permission` option. Note that you can check if the player does *not* have permission by setting `invert-condition: true`.
+
+```yaml
+conditional:
+  - type: permission
+    permission: 'example.permission.node'
+    invert-condition: true
+    actions: ['message:You do not have permission to use this item']
+```
 
 ### `server-online`
 
