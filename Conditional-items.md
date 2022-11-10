@@ -75,12 +75,24 @@ Checks whether the player has a potion effect. Set `effect-type` to the [potion 
 
 ### `in-world` (v3.0.1+)
 
-Checks whether the player is in a specific world, or in one of multiple worlds. Set either `world` to a single world name, or `worlds` to a list of worlds.
+Checks whether the player is in a specific world, or in one of multiple worlds. Set one of the following options:
+- `world` - a single world name
+- `worlds` - a list of world names
+- 'world-regex' - a regular expression to match world names
+
+Examples:
 
 ```yaml
 conditional:
   - type: in-world
-    worlds: [hub1, hub2, hub3]
+    worlds: [hub-1, hub-2, hub-3]
+    actions: ['message:You cannot use this item in hub']
+```
+
+```yaml
+conditional:
+  - type: in-world
+    world-regex: 'hub-\d+' # match 'hub-' + one or more digits
     actions: ['message:You cannot use this item in hub']
 ```
 
@@ -112,7 +124,7 @@ Checks whether the server (as specified using the `server-name` option) is onlin
 Checks the value of a server placeholder, sent using SSX-Connector. Options:
 - `server-name` - The server to use for placeholders 
 - `placeholder-name` - The name of the placeholder to check, without braces
-- `placeholder-value` - The value that this placeholder should have 
+- `placeholder-value` - The value that this placeholder should have
 - `placeholder-comparison` (optional) - The comparison mode to use, can be `equals` (default), `less`, or `more`
 
 ### `open-menu`
