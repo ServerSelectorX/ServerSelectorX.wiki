@@ -56,7 +56,7 @@ item:
 | `material` | required | - | [Item name](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names) or [player head](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads). Prefix with `!` to parse PAPI placeholders: `!%player_item_in_hand%`
 | `title` | optional | a space | Item display name
 | `lore` | optional | `[]` | Item description/lore
-| `minimessage` | optional | `false` | Use adventure minimessage for title/lore
+| `minimessage` | optional | `false` | Use [Adventure MiniMessage](https://webui.adventure.kyori.net/) for title/lore
 | `enchanted` | optional | `false` | Add an unbreaking enchantment to the item
 | `hide-flags` | optional | `true` | Hide item info such as attack damage and enchantments
 | `amount` | optional | `1` | Number of items in the slot. Value 1-64.
