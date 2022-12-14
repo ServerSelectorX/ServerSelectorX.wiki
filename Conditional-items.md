@@ -151,4 +151,5 @@ menu:
   # Or use 'fill' to fill all remaining empty slots
   fill:
     material: GLASS_PANE
+    fill-skip: [3, 4, 5]  # Optionally specify a list of slots to not fill
 ```
