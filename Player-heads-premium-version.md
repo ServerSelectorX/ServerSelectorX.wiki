@@ -18,6 +18,9 @@ material: 'head:texture:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJl
 
 ## Older versions
 
+<details>
+<summary>Click to show</summary>
+
 ### Player opening the menu
 ```yaml
 material: 'head:auto'
@@ -42,3 +45,4 @@ material: 'head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5l
 ```yaml
 material: 'hdb:enter_hdb_id_here'
 ```
+</details>
