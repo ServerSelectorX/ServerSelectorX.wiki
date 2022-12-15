@@ -37,7 +37,8 @@ Addons provide more placeholders, mainly placeholders from other plugins. You sh
 ## Additional notes and troubleshooting tips
 * The port you have entered in api.yml must not be used by anything else. Don't use your Minecraft server port.
 * In the connector config file, enter the SSX port, not the Minecraft server port. Does SSX-Connector give an "unexpected end of file" or "response code -1" error? You have accidentally entered the Minecraft server port.
-* if you're using Pterodactyl panel see [this wiki page](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)
+* If you're using Pterodactyl panel see [this wiki page](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)
+* Is `host` configured properly in `api.yml`? Usually it should be set to 0.0.0.0 for shared hosting, or 127.0.0.1 if you're hosting servers yourself on the same machine (without containers). Don't set it to anything else unless you really know what binding to an interface means.
 
 ## Sponge version
 * The Sponge version was made to be as similar to the spigot version as possible. You should be able to follow this guide for setting it up, except for a few minor differences such as HOCON vs YAML configuration format.
