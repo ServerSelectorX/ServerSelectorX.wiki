@@ -67,7 +67,7 @@ item:
 
 ### `current-server`
 
-Checks whether `server-name` for this item is equal to `server-name` in misc.yml
+Checks whether `server-name` for this item is equal to `server-name` in misc.yml. This means all your (hub) servers can use the same menu/item configuration files.
 
 ### `has-effect`
 
@@ -78,7 +78,7 @@ Checks whether the player has a potion effect. Set `effect-type` to the [potion 
 Checks whether the player is in a specific world, or in one of multiple worlds. Set one of the following options:
 - `world` - a single world name
 - `worlds` - a list of world names
-- 'world-regex' - a regular expression to match world names
+- `world-regex` - a regular expression to match world names
 
 Examples:
 
