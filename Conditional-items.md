@@ -112,6 +112,10 @@ Checks whether `server-name` for this item is equal to `server-name` in misc.yml
 
 Checks whether the player has a potion effect. Set `effect-type` to the [potion effect type](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects) you want to check for.
 
+### `has-hidden-others` (v3.1.1+)
+
+Check whether the player has hidden other players, using the `togglehideothers` action.
+
 ### `in-world` (v3.0.1+)
 
 Checks whether the player is in a specific world, or in one of multiple worlds. Set one of the following options:
