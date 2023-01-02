@@ -4,7 +4,45 @@ This page is for v3. If you are using v2, please see [this wiki page](https://gi
 
 Whether you are configuring a hotbar item or an item in the menu, the configuration is the same.
 
-Conditional items are best explained by an example:
+Conditional items are best explained by examples (click to expand):
+
+<details>
+<summary>Change item when server is offline</summary>
+
+```yaml
+1:
+  # --- common options are set here
+  
+  # Use placeholders from the 'survival' server
+  server-name: survival
+  # Set item type
+  material: GRASS_BLOCK
+  # Set item title to 'Survival' in red color
+  title: '&cSurvival'
+  # Set item description
+  lore:  
+    - "This is a server where you can play Minecraft in the 'survival' game mode."
+    - "Click this item to join."
+  # Configure what happens when the item is clicked
+  actions:
+    - 'message:Sorry, the server is offline'
+  
+  # --- in a conditional section, you can overwrite options that are set above
+  conditional:
+    # First condition - check whether the server is online (this uses the server-name option we defined above)
+    - type: server-online
+      # Server is online, change title to green
+      title: '&aSurvival'
+      # Configure what happens when the item is clicked
+      actions:
+        - 'message:Sending you to the survival server...'
+        - 'server:survival'
+        - 'close'
+```
+</details>
+
+<details>
+<summary>Change item when server is full</summary>
 
 ```yaml
 item:
@@ -14,8 +52,8 @@ item:
   server-name: survival
   # Set item type
   material: GRASS_BLOCK
-  # Set item title to 'Survival' in red color
-  title: "Survival"
+  # Set item title to 'Survival' in green color
+  title: '&aSurvival'
   # Set item description
   lore:
     - "This is a server where you can play Minecraft in the 'survival' game mode."
@@ -49,6 +87,7 @@ item:
       actions:
         - 'message:Sorry, the server is full'
 ```
+</details>
 
 ## Item options
 | Name | Required? | Default value | Description
