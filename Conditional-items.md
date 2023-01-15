@@ -7,7 +7,7 @@ Whether you are configuring a hotbar item or an item in the menu, the configurat
 ## Examples
 
 <details>
-<summary>Change item when server is offline</summary>
+<summary>Change item when server is online</summary>
 
 ```yaml
 1:
