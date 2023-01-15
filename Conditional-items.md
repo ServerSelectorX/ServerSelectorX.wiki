@@ -22,7 +22,7 @@ Whether you are configuring a hotbar item or an item in the menu, the configurat
   # Set item description
   lore:  
     - "This is a server where you can play Minecraft in the 'survival' game mode."
-    - "Click this item to join."
+    - "The server is offline."
   # Configure what happens when the item is clicked
   actions:
     - 'message:Sorry, the server is offline'
@@ -33,6 +33,10 @@ Whether you are configuring a hotbar item or an item in the menu, the configurat
     - type: server-online
       # Server is online, change title to green
       title: '&aSurvival'
+      # Override lore
+      lore:
+        - "This is a server where you can play Minecraft in the 'survival' game mode."
+        - "The server is online, there are {online} others playing."
       # Configure what happens when the item is clicked
       actions:
         - 'message:Sending you to the survival server...'
