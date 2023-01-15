@@ -4,7 +4,7 @@ This page is for v3. If you are using v2, please see [this wiki page](https://gi
 
 Whether you are configuring a hotbar item or an item in the menu, the configuration is the same.
 
-Conditional items are best explained by examples (click to expand):
+## Examples
 
 <details>
 <summary>Change item when server is offline</summary>
