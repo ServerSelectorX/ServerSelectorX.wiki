@@ -106,7 +106,11 @@ item:
 | `durability` | optional | - | Item durability. Can also be used to set [item variant for legacy versions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names#colors-in-113=).
 | `nbt` | optional | - | Custom item NBT, see below for an example
 
-## Conditional types
+## Conditional options
+* `type` Condition type, see below
+* `invert-condition` Set to `true` to invert the condition check
+
+## Condition types
 
 ### `current-server`
 
