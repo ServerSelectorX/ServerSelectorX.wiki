@@ -104,7 +104,7 @@ item:
 | `hide-flags` | optional | `true` | Hide item info such as attack damage and enchantments
 | `amount` | optional | `1` | Number of items in the slot. Value 1-64.
 | `durability` | optional | - | Item durability. Can also be used to set [item variant for legacy versions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names#colors-in-113=).
-| `nbt` | optional | - | Custom item NBT, see below for an example
+| `nbt` | optional | - | Custom item NBT (see "Custom item NBT" section below)
 
 ## Conditional options
 * `type` Condition type, see below
@@ -204,3 +204,15 @@ menu:
     material: GLASS_PANE
     fill-skip: [3, 4, 5]  # Optionally specify a list of slots to not fill
 ```
+
+## Custom item NBT
+
+You can add custom NBT to an item to modify items in ways not natively supported by ServerSelectorX. For example:
+```yaml
+material: POTION
+nbt: '{Potion:"minecraft:long_swiftness"}'
+```
+
+There are various tools on the internet to generate NBT, a few examples:
+* Potions: https://minecraft.tools/en/potion.php
+* Banners: https://www.digminecraft.com/generators/give_banner.php
