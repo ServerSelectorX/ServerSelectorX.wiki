@@ -213,6 +213,6 @@ material: POTION
 nbt: '{Potion:"minecraft:long_swiftness"}'
 ```
 
-There are various tools on the internet to generate NBT, a few examples:
+There are various online tools to generate NBT, a few examples:
 * Potions: https://minecraft.tools/en/potion.php
 * Banners: https://www.digminecraft.com/generators/give_banner.php
