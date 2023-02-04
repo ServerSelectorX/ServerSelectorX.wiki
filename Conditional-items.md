@@ -118,7 +118,9 @@ Checks whether `server-name` for this item is equal to `server-name` in misc.yml
 
 ### `has-effect`
 
-Checks whether the player has a potion effect. Set `effect-type` to the [potion effect type](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects) you want to check for.
+Checks whether the player has a potion effect.
+- `effect-type` - The [potion effect type](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects) you want to check for.
+- `effect-minimum-strength` (optional) - The minimum potion effect strength that is required for the condition to pass. Available since version 3.1.1.
 
 ### `has-hidden-others` (v3.1.1+)
 
