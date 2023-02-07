@@ -85,7 +85,7 @@ item:
       # We want to check the "online" placeholder
       placeholder-name: online
       # Are there more than 50 players online?
-      placeholder-value: 50
+      placeholder-value: '50'
       placeholder-comparison: more
       # Don't let the player join
       actions:
@@ -177,7 +177,7 @@ Checks whether the server (as specified using the `server-name` option) is onlin
 Checks the value of a server placeholder, sent using SSX-Connector. Options:
 - `server-name` - The server to use for placeholders 
 - `placeholder-name` - The name of the placeholder to check, without braces
-- `placeholder-value` - The value that this placeholder should have
+- `placeholder-value` - The value that this placeholder should have (must be a string - add quotes!)
 - `placeholder-comparison` (optional) - The comparison mode to use, can be `equals` (default), `less`, or `more`
 
 ### `open-menu`
