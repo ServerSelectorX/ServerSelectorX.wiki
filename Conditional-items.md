@@ -93,6 +93,47 @@ item:
 ```
 </details>
 
+<details>
+<summary>Require server to be online, and player to have a permission</summary>
+
+```yaml
+1:
+  # Use placeholders and online status from the 'survival' server
+  server-name: survival
+  # Set item type
+  material: GRASS_BLOCK
+  # Set item title to 'Survival' in green color
+  title: '&aSurvival'
+  # Set item description
+  lore:
+    - "This is a server where you can play Minecraft in the 'survival' game mode."
+    - "The server is online, there are {online} others playing."
+  # Configure what happens when the item is clicked
+  actions:
+    - 'message:Sending you to the survival server...'
+    - 'server:survival'
+    - 'close'
+  
+  # --- in a conditional section, you can overwrite options that are set above
+  conditional:
+    # First condition - change item if server is offline
+    - type: server-online
+      invert-condition: true
+      title: '&cSurvival' # Red color
+      lore:
+        - 'The server is offline.'
+
+    # Second condition - change item if player does not have permission
+    - type: has-permission
+      invert-condition: true
+      permission: 'ssx.example'
+      title: '&cSurvival' # Red color
+      lore:
+        - 'You do not have permission to join this server'
+      actions: [] # No actions, to prevent player from joining the server
+```
+</details>
+
 ## Item options
 | Name | Required? | Default value | Description
 | ---- | --------- | ------------- | -----------
