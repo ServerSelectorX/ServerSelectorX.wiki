@@ -134,6 +134,54 @@ item:
 ```
 </details>
 
+<details>
+<summary>Shop example by Swirren</summary>
+
+```yaml
+  1:
+    actions:
+     - 'consolecommand:eco take {player} 50'
+     - 'consolecommand:minecraft:clear {player} minecraft:redstone 2'
+     - 'consolecommand:minecraft:clear {player} minecraft:copper_ingot 1'
+     - 'playercommand:am get ENERGY_POLE'
+     - 'consolecommand:playsound minecraft:entity.experience_orb.pickup master {player} ~ ~ ~ 50 0.6'
+     - 'close'
+    conditional:
+     - type: papi
+       placeholder-name: vault_eco_balance_fixed
+       placeholder-value: 50.0
+       placeholder-comparison: less
+       actions:
+         - 'message:&c&lYou don''t have enough money!'
+         - 'close'
+     - type: papi
+       placeholder-name: checkitem_amount_mat:REDSTONE
+       placeholder-value: 2
+       placeholder-comparison: less
+       actions:
+         - 'message:&c&lYou don''t have the required items!'
+         - 'close'
+     - type: papi
+       placeholder-name: checkitem_amount_mat:COPPER_INGOT
+       placeholder-value: 1
+       placeholder-comparison: less
+       actions:
+         - 'message:&c&lYou don''t have the required items!'
+         - 'close'
+    material: SPRUCE_FENCE
+    title: '&eBuy &fEnergy Pole'
+    lore:
+     - '&7Use this item to distribute power.'
+     - '&7If you need power over long'
+     - '&7distances, this will carry it'
+     - '&7to other machines.'
+     - ''
+     - '&7Price: &e$50'
+     - '&7Materials: &a2 Redstone Dust'
+     - '             &a1 Copper Ingot'
+```
+</details>
+
 ## Item options
 | Name | Required? | Default value | Description
 | ---- | --------- | ------------- | -----------
