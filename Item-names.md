@@ -14,6 +14,7 @@ Click on the link for your Minecraft and ServerSelectorX version for a list of i
 | non-legacy | 1.16 | https://helpch.at/docs/1.16.4/org/bukkit/Material.html
 | non-legacy | 1.17 | https://helpch.at/docs/1.17.1/org/bukkit/Material.html
 | non-legacy | 1.18 | https://helpch.at/docs/1.18/org/bukkit/Material.html
+| non-legacy | 1.19 | https://helpch.at/docs/1.19/org/bukkit/Material.html
 | non-legacy | latest | https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 
 Weird names in legacy versions:
