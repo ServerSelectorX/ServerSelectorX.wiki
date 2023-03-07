@@ -9,6 +9,7 @@
 [Installation](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Installation)<br>
 [Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Items-in-the-server-selector)<br>
 [Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions)<br>
+[Player heads](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads-free-version)<br>
 
 # Premium
 [About](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
@@ -26,7 +27,6 @@
 [Effects](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects)<br>
 [Sounds](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sounds)<br>
 [PlaceholderAPI](https://github.com/ServerSelectorX/ServerSelectorX/wiki/PlaceholderAPI-(premium))<br>
-[Player heads](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads-premium-version)<br>
 
 ### Configuration (advanced)
 [Dynamic items (v2, OLD)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
