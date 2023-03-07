@@ -9,7 +9,6 @@
 [Installation](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Installation)<br>
 [Menu items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Items-in-the-server-selector)<br>
 [Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions)<br>
-[Player heads](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads-free-version)<br>
 
 # Premium
 [About](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
