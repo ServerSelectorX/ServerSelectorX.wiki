@@ -185,7 +185,7 @@ item:
 ## Item options
 | Name | Required? | Default value | Description
 | ---- | --------- | ------------- | -----------
-| `material` | required | - | [Item name](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names) or [player head](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads). Prefix with `!` to parse PAPI placeholders: `!%player_item_in_hand%`. If you want to use the same config file on multiple server versions, specify multiple item names: `WOOD_SWORD\|WOODEN_SWORD`. SSX will use the first material that works.
+| `material` | required | - | [Item name](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names) or [player head](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads). Prefix with `!` to parse PAPI placeholders: `!%player_item_in_hand%`. If you want to use the same config file on multiple server versions, specify multiple item names: `WOOD_SWORD\|WOODEN_SWORD`. SSX will use the first material that works. This also works to add a fallback for placeholder materials: `!%player_item_in_hand%|COBBLESTONE`
 | `title` | optional | a space | Item display name
 | `lore` | optional | `[]` | Item description/lore
 | `minimessage` | optional | `false` | Use [Adventure MiniMessage](https://webui.adventure.kyori.net/) for title/lore
