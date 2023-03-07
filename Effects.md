@@ -1,5 +1,6 @@
 # Effect names
 * latest: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
+* 1.19: https://helpch.at/docs/1.19/org/bukkit/potion/PotionEffectType.html
 * 1.18: https://helpch.at/docs/1.18/org/bukkit/potion/PotionEffectType.html
 * 1.17: https://helpch.at/docs/1.17.1/org/bukkit/potion/PotionEffectType.html
 * 1.16: https://helpch.at/docs/1.16.5/org/bukkit/potion/PotionEffectType.html
