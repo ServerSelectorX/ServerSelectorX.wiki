@@ -21,18 +21,20 @@
 
 ### Configuration (basics)
 [Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions-v2)<br>
-[Items (v2, OLD)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2)<br>
-[Items (v3)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Conditional-items)<br>
-[Menu items (v2, OLD)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2)<br>
+[Items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Conditional-items)<br>
+[Material](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Material)<br>
 [Commands](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Commands)<br>
 [Effects](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects)<br>
 [Sounds](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sounds)<br>
 [PlaceholderAPI](https://github.com/ServerSelectorX/ServerSelectorX/wiki/PlaceholderAPI-(premium))<br>
 [Player heads](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads-premium-version)<br>
 
-
 ### Configuration (advanced)
 [Dynamic items (v2, OLD)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
 [Config sync](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
 [Menu close actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-close-actions)<br>
 [Permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Permissions)<br>
+
+### Old SSX versions
+[Items (v2, OLD)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2)<br>
+[Menu items (v2, OLD)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2)<br>
