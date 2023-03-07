@@ -29,7 +29,6 @@
 [PlaceholderAPI](https://github.com/ServerSelectorX/ServerSelectorX/wiki/PlaceholderAPI-(premium))<br>
 
 ### Configuration (advanced)
-[Dynamic items (v2, OLD)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
 [Config sync](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
 [Menu close actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-close-actions)<br>
 [Permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Permissions)<br>
@@ -37,3 +36,4 @@
 ### Old SSX versions
 [Items (v2, OLD)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2)<br>
 [Menu items (v2, OLD)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2)<br>
+[Dynamic items (v2, OLD)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
