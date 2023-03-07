@@ -2,7 +2,7 @@
 By default, the `offline` section is always used. If you enable server pinging , the `online` section is used when the server is online, and the `offline` section is used when the server is offline.
 
 # Item options
-```
+```yaml
 item: BED
 data: 0
 name: '&aBedwars Server'
