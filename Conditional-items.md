@@ -185,7 +185,7 @@ item:
 ## Item options
 | Name | Required? | Default value | Description
 | ---- | --------- | ------------- | -----------
-| `material` | required | - | A [material](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Material)
+| `material` | required | - | A [material](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Material), or `NONE`
 | `title` | optional | a space | Item display name
 | `lore` | optional | `[]` | Item description/lore
 | `minimessage` | optional | `false` | Use [Adventure MiniMessage](https://webui.adventure.kyori.net/) for title/lore
