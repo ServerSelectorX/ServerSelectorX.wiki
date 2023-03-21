@@ -38,6 +38,9 @@ material: 'head:texture:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJl
 
 Player heads in SSX versions before 3.1.0: https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads-premium-version
 
+## Nothing
+The material can be set to "AIR" or "NONE" to not show any item at all.
+
 ## Placeholder items
 
 Prefix the item name with ! to parse PAPI placeholders.
