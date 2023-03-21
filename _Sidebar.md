@@ -1,6 +1,5 @@
 [FAQ](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ)<br>
 [Config examples](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-examples)<br>
-[Item names](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names)<br>
 [Slot numbers](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Slot-numbers)<br>
 
 # Free
