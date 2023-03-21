@@ -1,3 +1,5 @@
+This page is for the premium version only.
+
 ## Item names
 
 For normal items, set `material` name to a Bukkit material name.
