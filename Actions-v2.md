@@ -16,7 +16,7 @@ actions:
 | Name | Value | Description | Example | 
 | ---- | ----- | ----------- | ------- |
 addeffect | `name:amplifier[:duration]` | Add potion effect to player | `addeffect:SPEED:1` or `addeffect:JUMP:1:60`
-advmessage | Adventure [MiniMessage](https://docs.adventure.kyori.net/minimessage.html#the-components) | Send advanced messages using the Adventure text library (SSX v2.1.6+) | See [documentation](https://docs.adventure.kyori.net/minimessage.html#the-components) and [live web editor](https://webui.adventure.kyori.net/)
+advmessage | Adventure [MiniMessage](https://docs.advntr.dev/minimessage/format.html) | Send advanced messages using the Adventure text library (SSX v2.1.6+) | See [documentation](https://docs.advntr.dev/minimessage/format.html) and [live web editor](https://webui.advntr.dev/)
 close | - | Close the menu | `close`
 consolecommand | Command without prefix. Use `{player}` for player name. | Execute a command from the console | `consolecommand:economy deposit {player} 100`
 delay | Delay in ticks and action separated by `:` | Execute another action with a delay | `delay:30:message:This message is sent 1.5 seconds later`
