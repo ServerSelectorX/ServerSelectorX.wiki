@@ -195,27 +195,34 @@ item:
 | `durability` | optional | - | Item durability. Can also be used to set [item variant for legacy versions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names#colors-in-113=).
 | `nbt` | optional | - | Custom item NBT (see "Custom item NBT" section below)
 
-## Conditional options
+## Conditions
+
+Conditional sections can change the item depending on a condition. Conditions are evaluated from top to bottom, the first one that matches is used. They can be used like "if statements" in programming.
+
+Every condition has two base options:
+
 * `type` Condition type, see below
 * `invert-condition` Set to `true` to invert the condition check
 
-## Condition types
+For an example, see the "Examples" section at the top of this wiki page.
 
-### `current-server`
+### Condition types
+
+#### `current-server`
 
 Checks whether `server-name` for this item is equal to `server-name` in misc.yml. This means all your (hub) servers can use the same menu/item configuration files.
 
-### `has-effect`
+#### `has-effect`
 
 Checks whether the player has a potion effect.
 - `effect-type` - The [potion effect type](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Effects) you want to check for.
 - `effect-minimum-strength` (optional) - The minimum potion effect strength that is required for the condition to pass. Available since version 3.1.1.
 
-### `has-hidden-others` (v3.1.1+)
+#### `has-hidden-others` (v3.1.1+)
 
 Check whether the player has hidden other players, using the `togglehideothers` action.
 
-### `in-world` (v3.0.1+)
+#### `in-world` (v3.0.1+)
 
 Checks whether the player is in a specific world, or in one of multiple worlds. Set one of the following options:
 - `world` - a single world name
@@ -238,14 +245,14 @@ conditional:
     actions: ['message:You cannot use this item in hub']
 ```
 
-### `papi`
+#### `papi`
 
 Checks for the value of a PlaceholderAPI placeholder. Options:
 - `placeholder-name` - The name of the placeholder to check, without percentage symbols
 - `placeholder-value` - The value that this placeholder should have
 - `placeholder-comparison` (optional) - The comparison mode to use, can be `equals` (default), `less`, or `more`
 
-### `permission`
+#### `permission`
 
 Checks whether the player has a permission, configured using the `permission` option. Note that you can check if the player does *not* have permission by setting `invert-condition: true`.
 
@@ -257,11 +264,11 @@ conditional:
     actions: ['message:You do not have permission to use this item']
 ```
 
-### `server-online`
+#### `server-online`
 
 Checks whether the server (as specified using the `server-name` option) is online. Note that you can check if the server is *offline* by setting `invert-condition: true`.
 
-### `server-placeholder`
+#### `server-placeholder`
 
 Checks the value of a server placeholder, sent using SSX-Connector. Options:
 - `server-name` - The server to use for placeholders 
@@ -269,7 +276,7 @@ Checks the value of a server placeholder, sent using SSX-Connector. Options:
 - `placeholder-value` - The value that this placeholder should have (must be a string - add quotes!)
 - `placeholder-comparison` (optional) - The comparison mode to use, can be `equals` (default), `less`, or `more`
 
-### `open-menu`
+#### `open-menu`
 Check whether the player has an open menu. Use this for a hotbar item to change it when the menu is open.
 
 ## Notes regarding items in menus
