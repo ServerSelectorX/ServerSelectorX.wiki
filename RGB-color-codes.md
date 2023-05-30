@@ -2,7 +2,7 @@ In the premium version, you can use RGB color codes in newer Minecraft versions 
 
 ## Item name and lore
 Add `minimessage: true` to enable minimessage for item names and lores. For example:
-```
+```yaml
 minimessage: true
 title: '<blue>Bedwars</blue>'
 lore: 
