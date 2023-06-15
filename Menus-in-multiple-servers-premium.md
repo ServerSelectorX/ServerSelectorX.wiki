@@ -27,3 +27,7 @@ addresses:
  - 127.0.0.1:3000
  - 127.0.0.1:3001
 ```
+
+## Config sync
+
+The [Config sync](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2) feature helps to synchronize menu config files between servers. 
