@@ -192,6 +192,7 @@ item:
 | `enchanted` | optional | `false` | Add an unbreaking enchantment to the item
 | `hide-flags` | optional | `true` | Hide item info such as attack damage and enchantments
 | `amount` | optional | `1` | Number of items in the slot. Value 1-64.
+| `amount-online` (v3.1.2+) | optional | `false` | When `true`, the item count is set to the number of online players, i.e. the value of the `{online}` placeholder. The item count is set to 1 if no players are online, or if more than 64 players are online.
 | `durability` | optional | - | Item durability. Can also be used to set [item variant for legacy versions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Item-names#colors-in-113=).
 | `nbt` | optional | - | Custom item NBT (see "Custom item NBT" section below)
 
