@@ -172,6 +172,7 @@ item:
     - type: server-placeholder
       # We want to check the "whitelist" placeholder
       # Note that it is only available after installing the Whitelist addon for SSX-Connector
+      # https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector#installing-addons-for-more-placeholders
       placeholder-name: whitelist
       placeholder-value: 'true'
       # Don't let the player join
