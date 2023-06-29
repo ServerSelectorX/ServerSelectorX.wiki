@@ -2,7 +2,7 @@
 [Config examples](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-examples)<br>
 [Slot numbers](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Slot-numbers)<br>
 
-# Free
+# Free version
 [YouTube tutorials](https://github.com/ServerSelectorX/ServerSelectorX/wiki/YouTube-tutorials)<br>
 [Features](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Features)<br>
 [Installation](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Installation)<br>
@@ -10,7 +10,7 @@
 [Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions)<br>
 [Player heads](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Player-heads-free-version)<br>
 
-# Premium
+# Premium version
 [About](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
 [Installation](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions)<br>
 
