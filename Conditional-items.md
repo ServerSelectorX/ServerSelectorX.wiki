@@ -135,6 +135,52 @@ item:
 </details>
 
 <details>
+<summary>Server whitelist</summary>
+
+```yaml
+item:
+  # --- common options are set here
+  
+  # Use placeholders from the 'survival' server
+  server-name: survival
+  # Set item type
+  material: GRASS_BLOCK
+  # Set item title to 'Survival' in green color
+  title: '&aSurvival'
+  # Set item description
+  lore:
+    - "This is a server where you can play Minecraft in the 'survival' game mode."
+    - "Click this item to join."
+  # Configure what happens when the item is clicked
+  actions:
+    - 'server:survival'
+    - 'close'
+  
+  # --- in a conditional section, you can overwrite options that are set above
+  conditional:
+    # First condition - check whether the server is online (this uses the server-name option we defined above)
+    - type: server-online
+      # Invert the condition, so this will match when the server is NOT online
+      invert-condition: true
+      # Change the item name to a red color
+      title: '&cSurvival'
+      # Change what happens when the item is clicked
+      actions:
+        - 'message:Sorry, the server is offline'
+
+    # Next condition - check whether the server is whitelisted
+    - type: server-placeholder
+      # We want to check the "whitelist" placeholder
+      # Note that it is only available after installing the Whitelist addon for SSX-Connector
+      placeholder-name: whitelist
+      placeholder-value: 'true'
+      # Don't let the player join
+      actions:
+        - 'message:Sorry, the server is in maintenance mode'
+```
+</details>
+
+<details>
 <summary>Shop example by Swirren</summary>
 
 ```yaml
