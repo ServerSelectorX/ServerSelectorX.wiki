@@ -14,11 +14,11 @@
 [About](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
 [Installation](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions)<br>
 
-### Installing SSX-Connector
+### Installing SSX-Connector (premium)
 [Installing SSX-Connector](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector)<br>
 [Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)<br>
 
-### Configuration (basics)
+### Configuration (premium)
 [Actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Actions-v2)<br>
 [Items](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Conditional-items)<br>
 [Material](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Material)<br>
@@ -27,12 +27,12 @@
 [Sounds](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Sounds)<br>
 [PlaceholderAPI](https://github.com/ServerSelectorX/ServerSelectorX/wiki/PlaceholderAPI-(premium))<br>
 
-### Configuration (advanced)
+### Advanced (premium)
 [Config sync](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-sync-v2)<br>
 [Menu close actions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-close-actions)<br>
 [Permissions](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Permissions)<br>
 
-### Old SSX versions
+### Old SSX versions (premium)
 [Items (v2, OLD)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Items-v2)<br>
 [Menu items (v2, OLD)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Menu-items-v2)<br>
 [Dynamic items (v2, OLD)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-dynamic-v2)<br>
