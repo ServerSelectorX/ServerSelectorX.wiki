@@ -4,9 +4,9 @@ In the premium version, you can use RGB color codes in newer Minecraft versions 
 Add `minimessage: true` to enable minimessage for item names and lores. For example:
 ```yaml
 minimessage: true
-title: '<blue>Bedwars</blue>'
+title: '<color:#91ff59>Bedwars</color>'
 lore: 
- - '<red>The server is offline</red>'
+ - '<gradient:#5e4fa2:#f79459>Gradients are possible too!</gradient>'
 ```
 
 ## Chat messages
