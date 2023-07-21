@@ -11,3 +11,10 @@ lore:
 
 ## Chat messages
 Use the `advmessage` action instead of the `message` action.
+
+## Menu title (3.1.3+)
+Set `title-minimessage` to `true`:
+```yaml
+title-minimessage: true
+title: '<red>Server Selector'
+```
