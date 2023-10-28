@@ -1,7 +1,7 @@
 ## Introduction
 Using config sync, ServerSelectorX can retrieve files and directories from other servers. For example, ServerSelectorX in your survival server can retrieve menu files from ServerSelectorX in your hub server. This is useful if, for example, you want to have a /server command to open a menu with servers to go to on all servers, without copying config files to all servers every time you make an edit.
 
-Config sync is one way. That means there should be one primary server where you edit configuration files. The other 'secondary' servers pull configuration files from this master server.
+Config sync is one way. That means there should be one primary server where you edit configuration files. The other 'secondary' servers pull configuration files from the primary server.
 
 ## Configuration
 The configuration file is located in `plugins/ServerSelectorX/config/sync.yml`. To enable config sync, set `enabled` to true and set the address to the address of the 'master' ServerSelectorX instance. (so for example the ip address of the hub server and the port specified in `/Hub/plugins/ServerSelectorX/api.yml`)
