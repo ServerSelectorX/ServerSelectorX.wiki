@@ -13,13 +13,16 @@ Add all files you want to sync to the `files:` list, and directories where you w
 ```yaml
 files:
  - 'config/effects.yml' # sync effects.yml file
- - 'menu/default.yml' # sync default.yml file in menu directory
  - 'item/default.yml' # sync default.yml file in item directory
  - '../../spigot.yml' # sync spigot.yml file
+
 directories:
  - 'menu' # Sync all menus
  - 'command' # Sync all commands
  - '../../plugins' # sync entire plugins directory (don't do this)
+
+exclude:
+ - 'menu/something.yml' # Don't sync this menu file
 ```
 
 # Additional notes
