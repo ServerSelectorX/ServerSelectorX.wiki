@@ -1,1 +1,1 @@
-free
+If something's unclear to you feel free to ask a question in the support Discord: https://discord.gg/fapHz4Z
