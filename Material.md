@@ -8,7 +8,7 @@ For normal items, set `material` name to a Bukkit material name.
 material: COBBLESTONE
 ```
 
-Material names: [1.13](https://helpch.at/docs/1.13/org/bukkit/Material.html) [1.14](https://helpch.at/docs/1.14/org/bukkit/Material.html) [1.15](https://helpch.at/docs/1.15/org/bukkit/Material.html) [1.16](https://helpch.at/docs/1.16.4/org/bukkit/Material.html) [1.17](https://helpch.at/docs/1.17.1/org/bukkit/Material.html) [1.18](https://helpch.at/docs/1.18/org/bukkit/Material.html) [1.19](https://helpch.at/docs/1.19/org/bukkit/Material.html) [latest](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+Material names: [1.13](https://helpch.at/docs/1.13/org/bukkit/Material.html) [1.14](https://helpch.at/docs/1.14/org/bukkit/Material.html) [1.15](https://helpch.at/docs/1.15/org/bukkit/Material.html) [1.16](https://helpch.at/docs/1.16.4/org/bukkit/Material.html) [1.17](https://helpch.at/docs/1.17.1/org/bukkit/Material.html) [1.18](https://helpch.at/docs/1.18/org/bukkit/Material.html) [1.19](https://helpch.at/docs/1.19/org/bukkit/Material.html) [1.20](https://helpch.at/docs/1.20/org/bukkit/Material.html) [1.21](https://helpch.at/docs/1.21/org/bukkit/Material.html) [latest](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 
 ## Item names in versions below 1.13
 Material names: [1.7.10](https://helpch.at/docs/1.7.10/org/bukkit/Material.html) [1.8](https://helpch.at/docs/1.8/org/bukkit/Material.html) [1.9](https://helpch.at/docs/1.9/org/bukkit/Material.html) [1.10](https://helpch.at/docs/1.10/org/bukkit/Material.html) [1.11](https://helpch.at/docs/1.11/org/bukkit/Material.html) [1.12](https://helpch.at/docs/1.12/org/bukkit/Material.html)
