@@ -13,8 +13,8 @@ lore:
 * data: Item data value for <1.13
 * name: Name of the item with color codes
 * lore: Text displayed as description of the item
-* enchanted (optional): set to true to add an enchantment to the item
-* model-data (optional) set to a number to add CustomModelData to the item
+* enchanted (optional): set to true to add an enchantment to the item (v3.7.0+)
+* model-data (optional) set to a number to add CustomModelData to the item (v3.8.0+)
 
 # Placeholders
 You can use all PlaceholderAPI placeholders (assuming you have installed PlaceholderAPI and all required cloud addons). In addition, ServerSelectorX also adds a couple of placeholders: You can use the placeholders `{online}`, `{max}` and `{motd}` in your lore and item name if server pinging is enabled
