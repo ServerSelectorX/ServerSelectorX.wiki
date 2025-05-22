@@ -1,18 +1,20 @@
 # Effect names
-* latest: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
-* 1.19: https://helpch.at/docs/1.19/org/bukkit/potion/PotionEffectType.html
-* 1.18: https://helpch.at/docs/1.18/org/bukkit/potion/PotionEffectType.html
-* 1.17: https://helpch.at/docs/1.17.1/org/bukkit/potion/PotionEffectType.html
-* 1.16: https://helpch.at/docs/1.16.5/org/bukkit/potion/PotionEffectType.html
-* 1.15: https://helpch.at/docs/1.15/org/bukkit/potion/PotionEffectType.html
-* 1.14: https://helpch.at/docs/1.14/org/bukkit/potion/PotionEffectType.html
-* 1.13: https://helpch.at/docs/1.13.2/org/bukkit/potion/PotionEffectType.html
-* 1.12: https://helpch.at/docs/1.12.2/org/bukkit/potion/PotionEffectType.html
-* 1.11: https://helpch.at/docs/1.11.2/org/bukkit/potion/PotionEffectType.html
-* 1.10: https://helpch.at/docs/1.10.2/org/bukkit/potion/PotionEffectType.html
-* 1.9: https://helpch.at/docs/1.9.4/org/bukkit/potion/PotionEffectType.html
-* 1.8: https://helpch.at/docs/1.8.8/org/bukkit/potion/PotionEffectType.html
-* 1.7: https://helpch.at/docs/1.7.10/org/bukkit/potion/PotionEffectType.html
+[1.7](https://helpch.at/docs/1.7.10/org/bukkit/potion/PotionEffectType.html)
+[1.8](https://helpch.at/docs/1.8.8/org/bukkit/potion/PotionEffectType.html)
+[1.9](https://helpch.at/docs/1.9.4/org/bukkit/potion/PotionEffectType.html)
+[1.10](https://helpch.at/docs/1.10.2/org/bukkit/potion/PotionEffectType.html)
+[1.11](https://helpch.at/docs/1.11.2/org/bukkit/potion/PotionEffectType.html)
+[1.12](https://helpch.at/docs/1.12.2/org/bukkit/potion/PotionEffectType.html)
+[1.13](https://helpch.at/docs/1.13.2/org/bukkit/potion/PotionEffectType.html)
+[1.14](https://helpch.at/docs/1.14/org/bukkit/potion/PotionEffectType.html)
+[1.15](https://helpch.at/docs/1.15/org/bukkit/potion/PotionEffectType.html)
+[1.16](https://helpch.at/docs/1.16.5/org/bukkit/potion/PotionEffectType.html)
+[1.17](https://helpch.at/docs/1.17.1/org/bukkit/potion/PotionEffectType.html)
+[1.18](https://helpch.at/docs/1.18/org/bukkit/potion/PotionEffectType.html)
+[1.19](https://helpch.at/docs/1.19/org/bukkit/potion/PotionEffectType.html)
+[1.20](https://helpch.at/docs/1.20/org/bukkit/potion/PotionEffectType.html)
+[1.21](https://helpch.at/docs/1.21/org/bukkit/potion/PotionEffectType.html)
+[latest](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)
 
 # Configuration
 In the `effects` section, list all effects that you want to be available to ServerSelectorX. All effects have to be listed here, regardless of whether players need to get the effect on join or not. Effects listed here can be given on join and using the `toggleeffect` action.
