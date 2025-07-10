@@ -27,6 +27,7 @@ Set `material` to one of the following:
 
 * `head:self` or `head:auto` for player's own head
 * `head:texture:<base64 texture value>` for head with custom texture
+* `head:url:<mojang texture url>` for head with custom texture
 * `head:uuid:<player uuid>` for player head by uuid, corresponding head texture is retrieved from Mojang API
 * `head:arc-hdb:<name>` for a head from Arcaniax' head database plugin (paid)
 * `head:silent-hdb:<name>` for a head from TheSilentPro's head database plugin (free)
