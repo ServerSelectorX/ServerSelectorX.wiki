@@ -15,7 +15,8 @@
 [Installation](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions)<br>
 
 ### Installing SSX-Connector 
-[Installing SSX-Connector](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector)<br>
+[Installing SSX-Connector v2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector)<br>
+[Installing SSX-Connector v3](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX%E2%80%90Connector-v3)<br>
 [Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)<br>
 
 ### Configuration
