@@ -1,4 +1,6 @@
-This guide assumes that you are the panel administrator. If not, contact your server host. 
+* This guide is for ServerSelectorX-Premium 2.1.4-3.1.8 with SSX-Connector 2.1.2-2.2.3
+* For ServerSelectorX 4.x.x with SSX-Connector 3.x.x, please go [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX%E2%80%90Connector-v3)
+* This guide assumes that you are the panel administrator. If not, contact your server host. 
 
 This guide has a lot of different IP addresses and steps. Many people mix them up and wonder why it is not working. Please read this *entire* wiki page carefully and follow the instructions *exactly*
 
