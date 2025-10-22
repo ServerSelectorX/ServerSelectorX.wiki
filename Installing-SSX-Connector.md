@@ -1,4 +1,5 @@
-* This guide is for ServerSelectorX-Premium 2.1.4-3.1.0 with ServerSelectorX-Connector 2.1.2. It may be inaccurate for older or newer versions.
+* This guide is for ServerSelectorX-Premium 2.1.4-3.1.8 with SSX-Connector 2.1.2-2.2.3
+* For ServerSelectorX 4.x.x with SSX-Connector 3.x.x, please go [here](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX%E2%80%90Connector-v3)
 
 ## Introduction
 SSX-Connector is responsible for sending information about a server to ServerSelectorX. This is required to display whether the server is online, how many players are online, and anything else you want to show.
