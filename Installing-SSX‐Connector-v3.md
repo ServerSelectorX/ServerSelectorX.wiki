@@ -1,5 +1,7 @@
 The first step is to generate a unique id for your network. You can use any password generator for this. I would recommend generating a 30 characters long alphanumeric password. For example: `WWIPr3BezEjR9TXeKa2agDYOczWHYq`
 
+ServerSelectorX uses an external server to exchange data. The network identifier ensures data sent by SSX-Connector can only be received by you. If you have the necessary technical skills, you can [host this external server yourself](https://github.com/ServerSelectorX/PlaceholderServer/).
+
 ## SSX-Connector setup
 
 SSX-Connector should be installed on all servers that you want to send players to.
