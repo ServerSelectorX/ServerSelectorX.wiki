@@ -1,1 +1,35 @@
-TODO
+The first step is to generate a unique id for your network. You can use any password generator for this. I would recommend generating a 30 characters long alphanumeric password. For example: `WWIPr3BezEjR9TXeKa2agDYOczWHYq`
+
+## SSX-Connector setup
+
+SSX-Connector should be installed on all servers that you want to send players to.
+
+1. Install the plugin in the `plugins` folder.
+2. If you've upgraded from a previous version, first delete the `SSX-Connector` folder.
+3. (Re)start your server.
+4. Edit `plugins/SSX-Connector/config.yml`
+  1. Set `network-id` to the previously generated network id.
+  2. Set `server-name` to the name of the server you've just installed SSX-Connector on, exactly as specified in your BungeeCord configuration. TIP: run `/glist` in game to check server names.
+5. Run /ssxc reload
+6. Wait 10 seconds
+7. Run /ssxc status. You should see something like:
+   ```
+   Data send history:
+     https://ssx1.rslot.nl: Pinged successfully 1036ms ago.
+   ```
+
+## ServerSelectorX setup
+
+ServerSelectorX should be installed your lobby servers. It can also be installed on other servers, if you want to have menus there.
+
+1. If you have upgraded from a previous version, delete `plugins/ServerSelectorX/config/api.yml`
+2. Edit `plugins/ServerSelectorX/config/server.yml`. Set `network-id` to your generated network id.
+3. Run `/ssx reload`
+4. Wait 10 seconds
+5. Run `/ssx status`. You should see something like:
+   ```
+   https://ssx1.rslot.nl SUCCESS
+
+   myserver1: max, online, version
+   myserver2: max, online, version
+   ```
