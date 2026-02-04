@@ -19,6 +19,7 @@ SSX-Connector should be installed on all servers that you want to add in your se
    https://ssx1.rslot.nl: working (2799ms ago)
    https://ssx2.kwiknet.nl: working (2798ms ago)
    ```
+   It is not a problem if some servers are down, as long as one is working. It can happen that a server goes down temporarily.
 
 ## ServerSelectorX setup
 
