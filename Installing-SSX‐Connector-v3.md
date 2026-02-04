@@ -4,7 +4,7 @@ ServerSelectorX uses an external server to exchange data. If you have the necess
 
 ## SSX-Connector setup
 
-SSX-Connector should be installed on all servers that you want to send players to.
+SSX-Connector should be installed on all servers that you want to add in your server selector menu (usually all servers).
 
 1. Install the plugin in the `plugins` folder.
 2. If you've upgraded from a previous version, first delete the `SSX-Connector` folder.
