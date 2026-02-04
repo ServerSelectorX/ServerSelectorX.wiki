@@ -16,8 +16,8 @@ SSX-Connector should be installed on all servers that you want to add in your se
 6. Wait 10 seconds
 7. Run /ssxc status. You should see something like:
    ```
-   Data send history:
-     https://ssx1.rslot.nl: Pinged successfully 1036ms ago.
+   https://ssx1.rslot.nl: working (2799ms ago)
+   https://ssx2.kwiknet.nl: working (2798ms ago)
    ```
 
 ## ServerSelectorX setup
