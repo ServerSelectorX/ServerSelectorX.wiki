@@ -22,7 +22,7 @@ SSX-Connector should be installed on all servers that you want to add in your se
 
 ## ServerSelectorX setup
 
-ServerSelectorX should be installed your lobby servers. It can also be installed on other servers, if you want to have menus there.
+ServerSelectorX should be installed for your lobby servers. It can also be installed on other servers, if you want to have menus there.
 
 1. If you have upgraded from a previous version, delete `plugins/ServerSelectorX/config/api.yml`
 2. Edit `plugins/ServerSelectorX/config/server.yml`. Set `network-id` to your generated network id.
