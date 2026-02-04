@@ -1,6 +1,6 @@
-The first step is to generate a unique id for your network. You can use any password generator for this. I would recommend generating a 30 characters long alphanumeric password. For example: `WWIPr3BezEjR9TXeKa2agDYOczWHYq`
+The first step is to generate a unique id for your network. You can use any password generator for this. I would recommend generating a 30 characters long alphanumeric password. For example: `WWIPr3BezEjR9TXeKa2agDYOczWHYq` (don't use this one!). The network identifier ensures data sent by SSX-Connector remains private.
 
-ServerSelectorX uses an external server to exchange data. The network identifier ensures data sent by SSX-Connector can only be received by you. If you have the necessary technical skills, you can [host this external server yourself](https://github.com/ServerSelectorX/PlaceholderServer/).
+ServerSelectorX uses an external server to exchange data. If you have the necessary technical skills, you can [host this external server yourself](https://github.com/ServerSelectorX/PlaceholderServer/), but there's not really an advantage in doing so.
 
 ## SSX-Connector setup
 
