@@ -36,3 +36,13 @@ ServerSelectorX should be installed for your lobby servers. It can also be insta
    myserver1: max, online, version
    myserver2: max, online, version
    ```
+
+## Installing addons for more placeholders
+Addons provide more placeholders, mainly placeholders from other plugins. You should only install addons you'll actually use and remove addons if you no longer use them, to reduce performance impact. Addons do not work on Sponge, only on Spigot.
+
+1. Download the [latest addons archive](https://github.com/ServerSelectorX/Connector-Addons/archive/v3.zip)
+2. Addons consist of a `.class` file and optionally a `.yml` file. You can ignore any other files, unless you know what they are for and need them. The `README.md` file contains information on how to write an addon.
+3. Look through the list of addons to see if you want to install any on your server. For those addons, drag the `.class` file, and `.yml` file if they have one, to the `plugins/SSX-Connector/addons` folder. Again, make sure to only install addons you actually need. **Do not simply copy the entire directory contents**.
+4. Run `/ssxc reload`
+5. Use `/ssxc addons` to check if the addons were installed successfully. Use `/ssxc placeholders <addon>` to see which placeholders the addon has added.
+6. Change configuration files for addons to your liking, and use `/ssxc reload` to reload.
